@@ -13,6 +13,9 @@ relaterade-dokument:
 - STR-206 - Meningsfull tillvaro som social rättighet
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E3):** Äldre ramverk för arkitektonisk frihet, hållbar teknik och gemenskapsdriven stadsutveckling. Läs med STR-249 och STR-222; rättsliga, ekologiska och ekonomiska villkor behöver undersökas per plats. Ingen särskild teknik, upplåtelseform eller gemenskap förutsätts.
+
+
 ### Inledning
 Bostäder och stadsutveckling är avgörande faktorer för samhällenas framtida hållbarhet och för medborgarnas välbefinnande. Fjärilspartiet ser dessa områden som centrala för att skapa en meningsfull och inkluderande tillvaro som respekterar individens valfrihet och miljön. I detta ramverk fokuserar vi på att utveckla flexibla och resilienta bostadsmiljöer som möjliggör självbestämmande val inom arkitektur och teknik.
 

@@ -167,7 +167,12 @@
     "STR-244",
     "TAK-304",
     "STR-217",
-    "TAK-403"
+    "TAK-403",
+    "STR-242",
+    "STR-247",
+    "STR-249",
+    "TAK-402",
+    "STR-241"
   ],
   "overrides": {
     "STR-010": {
@@ -321,7 +326,15 @@
       "note": "Den äldre arbetsmallen är ett möjligt stöd, inte en obligatorisk process eller pågående verksamhet. STR-110 v2.0 ersätter antagandet att varje reform måste gå genom en pilot; använd dess kort när osäkerhet och risk motiverar det. STR-213 och STR-250 anger mandat, ansvar och prövning."
     },
     "STR-242": {
-      "function": "Policyankare"
+      "function": "Policyankare – trygghet och rättvisa",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "TAK-402",
+        "STR-213",
+        "STR-110",
+        "STR-217"
+      ]
     },
     "STR-243": {
       "function": "Policyankare – vård och omsorg",
@@ -367,13 +380,29 @@
       ]
     },
     "STR-247": {
-      "function": "Policyankare"
+      "function": "Policyankare – migration och integration",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-209",
+        "STR-241",
+        "STR-249",
+        "STR-244"
+      ]
     },
     "STR-248": {
       "function": "Policyankare"
     },
     "STR-249": {
-      "function": "Policyankare"
+      "function": "Policyankare – bostäder och livsmiljö",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-222",
+        "TAK-401",
+        "TAK-404",
+        "STR-246"
+      ]
     },
     "STR-250": {
       "function": "Demokratiskt policyankare",
@@ -726,6 +755,70 @@
         "STR-244"
       ],
       "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade"
+    },
+    "TAK-402": {
+      "function": "Fördjupning – rättvisa och rättssäkerhet",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-242",
+        "STR-103",
+        "STR-206",
+        "STR-213"
+      ]
+    },
+    "STR-209": {
+      "function": "Fördjupning – delaktighet och sammanhållning",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-247",
+        "STR-241",
+        "STR-207",
+        "STR-208"
+      ]
+    },
+    "STR-241": {
+      "function": "Fördjupning – humanitärt skydd och tillgång",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-247",
+        "STR-209",
+        "STR-245",
+        "STR-206"
+      ]
+    },
+    "STR-222": {
+      "function": "Fördjupning – stadsutveckling och livsmiljö",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-249",
+        "TAK-401",
+        "STR-206",
+        "STR-402"
+      ]
+    },
+    "TAK-401": {
+      "note": "Äldre ramverk för arkitektonisk frihet, hållbar teknik och gemenskapsdriven stadsutveckling. Läs med STR-249 och STR-222; rättsliga, ekologiska och ekonomiska villkor behöver undersökas per plats. Ingen särskild teknik, upplåtelseform eller gemenskap förutsätts.",
+      "relatedReading": [
+        "STR-249",
+        "STR-222",
+        "STR-218"
+      ],
+      "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade"
+    },
+    "TAK-404": {
+      "note": "Historisk SCI-demonstration och mekanismskiss, inte verifierad juridisk vägledning, genomförd dialog, beslutat pilotprojekt eller finansierad reform. Uppgifter om aktiva perspektivinsamlingar, laglighet, projekt i Upplands Väsby, kommunexempel och Finland är inte verifierade; exakta bonustrappor, prisvillkor och skatteundantag ska inte användas som åtaganden. STR-249 är nyare policyankare.",
+      "relatedReading": [
+        "STR-249",
+        "STR-222",
+        "STR-250"
+      ],
+      "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
+      "editorialStatus": "historiskt",
+      "successor": "STR-249"
     }
   }
 }

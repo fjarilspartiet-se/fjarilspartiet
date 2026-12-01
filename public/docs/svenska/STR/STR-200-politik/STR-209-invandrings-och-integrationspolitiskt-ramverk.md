@@ -1,203 +1,48 @@
 # STR-209
 ---
 dokumentid: STR-209
-titel: Invandrings- och integrationspolitiskt ramverk
-version: 1.0
-senast-uppdaterad: 2024-10-29
+titel: Delaktighet, kulturell mångfald och social sammanhållning
+version: 2.0
+status: Utkast för diskussion – konsolidering av trygghet och inkludering H8-E3
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och teknisk samordnare
+roll: Grundare
 relaterade-dokument:
-  - TAK-102 # Svenskt politiskt integrationsramverk
-  - STR-207 # Ramverk för religiös och andlig mångfald
-  - STR-208 # Ramverk för alternativa livsstilar
-  - TAK-204 # Svensk utbildningsintegration
+  - STR-247
+  - STR-241
+  - STR-207
+  - STR-208
+  - STR-244
+  - STR-249
+  - TAK-403
+  - STR-231
+  - STR-250
 ---
 
-# Invandrings- och Integrationspolitiskt Ramverk  
-## Fjärilspartiet
+# Delaktighet, kulturell mångfald och social sammanhållning
 
-### Sammanfattning
+## Gemenskap utan likriktning
 
-Detta ramverk presenterar ett systembaserat tillvägagångssätt för invandring och integration som främjar social sammanhållning samtidigt som kulturell mångfald respekteras. Vår policy betonar aktivt deltagande, interkulturell interaktion och evidensbaserade lösningar för att bygga ett inkluderande samhälle som gynnar både invandrare och värdsamhällen.
+Den tidigare integrationsvisionens tvåvägsperspektiv bevaras. Människor kan behöva lära sig språk, förstå institutioner och finna nya relationer; institutioner och andra invånare kan behöva undanröja hinder, lyssna och förändra arbetssätt. Det är inte samma sak som att alla måste ändra sina värderingar eller välja samma livsstil.
 
-### Grundprinciper
+Gemensamma rättigheter och skyldigheter behöver kunna förenas med kulturell och existentiell mångfald. Konflikter om konkreta handlingar, diskriminering, våld eller tvång ska kunna hanteras sakligt och rättssäkert. Varken kulturbakgrund eller ett anspråk på gemenskap får åsidosätta individens skydd. Se STR-207 och STR-208. Den som vill leva stillsamt, utan föreningsliv eller politiskt deltagande, ska också få göra det.
 
-1. **Systemförståelse**
-   - Erkännande av invandring som en del av sammanhängande globala mönster
-   - Balancerad hänsyn till både möjligheter och utmaningar
-   - Fokus på evidensbaserade lösningar
-   - Regelbunden utvärdering och anpassning av policy
+## Fem bevarade områden
 
-2. **Aktiv integration**
-   - Deltagande i samhället samtidigt som kulturell identitet bibehålls
-   - Betoning på gemensamma medborgerliga värderingar
-   - Tvåvägsprocess som involverar både invandrar- och värdsamhällen
-   - Fokus på att bygga relationer över kulturella gränser
+| Område | Möjliga sätt att minska hinder |
+|---|---|
+| Bostäder och närmiljö | Överkomliga bostäder, fungerande service, tillgängliga gemensamma platser och möjligheter att flytta frivilligt |
+| Utbildning och språk | Svenskundervisning, undervisning efter behov, flerspråkighet och tolktillgång där motiverat |
+| Arbete | Validering, rimliga arbetsvillkor, kontakter, entreprenörskap och skydd mot diskriminering |
+| Demokratiskt deltagande | Begriplig information, tillgängliga dialoger och inflytande enligt legitim beslutsordning |
+| Kultur och relationer | Föreningar, bibliotek, konst, gemensamma projekt och möten utan krav på deltagande |
 
-3. **Social sammanhållning**
-   - Förebyggande av parallella samhällen genom aktivt engagemang
-   - Skapande av gemensamma utrymmen och upplevelser
-   - Interkulturell dialog och förståelse
-   - Byggande av förtroende mellan samhällen
+Möjligheten att delta ska skiljas från ett krav att göra det. Tillgång till stöd är inte ett betyg i integration. Relationer med landsmän kan vara värdefulla, liksom nya relationer över gränser. Det finns inte en enda önskvärd sammansättning av människors privata nätverk.
 
-### Policyområden
+## Social sammanhållning som relation och institution
 
-#### 1. Bosättning och boende
-**Mål:**
-- Förebyggande av geografisk segregation
-- Skapa olika och blandade bostadsområden
-- Säkerställa lika tillgång till service
-- Främja gemenskapsinteraktion
+Förtroende kan bygga på att service är tillgänglig, beslut begripliga, lagar tillämpas rättssäkert och människor kan mötas under trygga villkor. Gemensam problemlösning är en möjlig väg, men ingen ska behöva representera en hel kultur eller religion. Civilsamhälle och trossamfund kan bidra frivilligt utan att ersätta det offentligas uppgifter eller bli förmedlare av tvång. Barn ska inte behöva tolka åt vuxna i känsliga ärenden.
 
-**Implementering:**
-- Blandade bostadsutvecklingskrav
-- Utformning av offentliga platser för social interaktion
-- Lika investeringar i infrastruktur över olika områden
-- Utveckling av gemenskapscentra i alla områden
+## Uppföljning och öppna frågor
 
-#### 2. Utbildning och språk
-**Mål:**
-- Möjliggöra full delaktighet i samhället
-- Stödja tvåspråkig utveckling
-- Bygga interkulturell förståelse
-- Förebyggande av segregering i utbildningen
-
-**Implementering:**
-- Omfattande svenska språkkurser
-- Modersmålsstöd
-- Policy för blandade skolor för att förebygga segregation
-- Utveckling av interkulturell kompetens
-- Vuxenutbildning och yrkesutbildning
-- Föräldraengagemangsprogram
-
-#### 3. Arbetsmarknadsintegration
-**Mål:**
-- Möjliggöra ekonomisk självförsörjning
-- Utnyttja invandrares färdigheter och erfarenhet
-- Förhindra diskriminering på arbetsplatsen
-- Stödja entreprenörskap
-
-**Implementering:**
-- Färdighetsbedömnings- och erkännandeprogram
-- Riktade utbildningsinitiativ
-- Genomdrivande av antidiskrimineringsåtgärder
-- Stöd för entreprenörskap
-- Program för arbetsplatsintegration
-- Mentorprogram
-
-#### 4. Medborgerligt deltagande
-**Mål:**
-- Uppmuntra aktivt medborgarskap
-- Bygga demokratisk delaktighet
-- Utveckla samhällsledarskap
-- Främja interkulturellt samarbete
-
-**Implementering:**
-- Program för lokal demokrati
-- Ledarskapsutvecklingsinitiativ
-- Stöd för integrationsfokuserade organisationer
-- Forum för interkulturell dialog
-- Program för medborgerlig utbildning
-- Finansiering av samhällsprojekt
-
-#### 5. Kulturbyggande
-**Mål:**
-- Skapa möjligheter för interaktion
-- Bygga ömsesidig förståelse
-- Fira mångfald
-- Stärka sociala band
-
-**Implementering:**
-- Interkulturella evenemang och festivaler
-- Gemensamma samhällsplatser
-- Program för kulturellt utbyte
-- Gemensamma samhällsprojekt
-- Initiativ för att dela berättelser
-- Samarbete inom konst och kultur
-
-### Mätning och utvärdering
-
-#### 1. Framgångsindikatorer
-- Mätvärden för integrationsresultat
-- Mått på social sammanhållning
-- Ekonomiskt deltagande
-- Utbildningsresultat
-- Språkkunskaper
-- Medborgerligt deltagande
-- Mått på interkulturell interaktion
-- Bostadsintegration
-
-#### 2. Utvärderingsmetoder
-- Regelbunden datainsamling och analys
-- Mekanismer för samhällsfeedback
-- Samarbeten med akademisk forskning
-- Internationella jämförelsestudier
-- Långsiktiga spårningssystem
-- Konsekvensbedömningar
-
-### Implementeringsramverk
-
-#### 1. Styrningsstruktur
-- Tvärsektoriell samordning
-- Samarbete mellan lokal och nationell nivå
-- Samrådsgrupper i samhället
-- Expertkonsultationsgrupper
-- Regelbunden översyn av policy
-
-#### 2. Resurstilldelning
-- Hållbara finansieringsmodeller
-- Jämn resursfördelning
-- Investering i förebyggande arbete
-- Stöd till lokala initiativ
-- Innovationsfinansiering
-- Kapacitet för krishantering
-
-#### 3. Partnerskap
-- Samarbete med invandrarorganisationer
-- Engagemang med näringslivet
-- Partnerskap med utbildningsinstitutioner
-- Samarbete med civilsamhället
-- Internationellt kunskapsutbyte
-- Forskarsamarbeten
-
-### Kontinuerlig förbättring
-
-#### 1. Översynsprocess
-- Årlig policyutvärdering
-- Samråd med samhället
-- Evidensöversikt
-- Analys av internationella bästa praxis
-- Policyanpassning
-- Förbättring av implementering
-
-#### 2. Innovation och utveckling
-- Pilotprojekt
-- Utforskande av nya metoder
-- Användning av teknologi
-- Internationellt samarbete
-- Forskning och utveckling
-- Delning av bästa praxis
-
-### Krishantering
-
-#### 1. Krisrespons
-- Snabb responskapacitet
-- Tillhandahållande av nödbostäder
-- Tillgång till sjukvård
-- Fortsatt utbildning
-- Stöd till gemenskapen
-- Säkerhetsåtgärder
-
-#### 2. Anpassningsåtgärder
-- Flexibel kapacitetsjustering
-- Resursomfördelning
-- Anpassning av tjänster
-- Samhällsengagemang
-- Kommunikationssystem
-- Aktivering av stödnätverk
-
-### Slutsats
-
-Detta ramverk representerar ett omfattande tillvägagångssätt för invandring och integration som främjar social sammanhållning samtidigt som mångfald respekteras. Genom systematisk implementering och kontinuerlig utvärdering strävar vi efter att bygga ett inkluderande samhälle som drar nytta av sin mångfald och samtidigt upprätthåller starka sociala band och gemensamma medborgerliga värderingar.
-
-Framgången för detta tillvägagångssätt beror på hållbart engagemang, tillräcklig resurstilldelning och aktivt deltagande från alla delar av samhället. Regelbunden översyn och anpassning säkerställer att ramverket förblir effektivt och lyhört för förändrade behov och omständigheter.
+Följ konkreta hinder, erfarenheter och institutionella resultat. Kontrollera om stöd når även personer utan starka nätverk, om åtgärder tränger undan andra och om deltagande verkligen är frivilligt. Undvik att samla detaljer om människors tro, familj och relationer enbart för att mäta integration. Val av bosättningspolitik, utbildningsinsatser och arbetsmarknadsmodeller hör till STR-247, STR-249 och STR-244. Äldre organisatoriska modeller och tidslinjer har ersatts; inga nya effektpåståenden görs.

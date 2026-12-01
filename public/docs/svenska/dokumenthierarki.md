@@ -33,7 +33,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-206 – Frihet, trygghet och mänsklig blomstring (utkast)
 - STR-207 – Existentiell öppenhet och religiös, andlig och metafysisk mångfald (utkast)
 - STR-208 – Ramverk för alternativa livsstilar
-- STR-209 – Invandrings- och integrationspolitiskt ramverk
+- STR-209 – Delaktighet, kulturell mångfald och social sammanhållning (utkast)
 - STR-210 – Demokratiskt deltagande för barn och ungdomar
 - STR-211 – Vägar till Sjukdomsbekämpning genom Teknologi och Social Utveckling
 - STR-212 – Överflöd och knapphet – vad som kan bli rikligt och vad som inte kan (utkast)
@@ -46,7 +46,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-219 – Ramverk för etisk beskattning (historiskt)
 - STR-220 – Datasuveränitet och digital autonomi
 - STR-221 – AI-etik och utvecklingsriktlinjer
-- STR-222 – Ramverk för hållbar och hälsosam stadsutveckling
+- STR-222 – Levande och tillgängliga stadsdelar – natur, gemenskap och vardagsfrihet (utkast)
 - STR-223 – Frihet att lära – bildning och livslångt lärande (utkast)
 - STR-224 – Helhet i hälsa – vård, livsvillkor och frivilligt existentiellt stöd (utkast)
 - STR-225 – Digital systemintegration
@@ -65,15 +65,15 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-238 – Hearts och Leaves – möjliga former för erkännande och ersättning (utkast)
 - STR-239 – Samisk medbestämmande och bioregionala autonoma zoner
 - STR-240 – GGF-integration översikt
-- STR-241 – Strategi för inkludering av statslösa och nomadiska grupper
-- STR-242 – Adaptiv trygghets- och brottsförebyggande strategi (utkast)
+- STR-241 – Mänsklig värdighet och tillgång till grundläggande hjälp (utkast)
+- STR-242 – Trygghet och brottsförebyggande arbete – skydd, ansvar och förebyggande (utkast)
 - STR-243 – Hälsa, vård och omsorg – trygghet, kontinuitet och handlingsförmåga (utkast)
 - STR-244 – Lärande och utbildning – en gemensam grund som bär friheten (utkast)
 - STR-245 – Grundtrygghet och frihet genom livets skiften (utkast)
 - STR-246 – En möjliggörande ekonomi – resurser, skatter och gemensamma åtaganden (utkast)
-- STR-247 – Adaptiv migrations- och integrationspolitik (utkast)
+- STR-247 – Migration och integration – värdighet, ansvar och mottagningskapacitet (utkast)
 - STR-248 – Adaptiv klimat- och energipolitik (utkast)
-- STR-249 – Adaptiv bostadspolitik (utkast)
+- STR-249 – Bostäder och livsmiljö – tillgång, överkomlighet och långsiktighet (utkast)
 - STR-250 – Adaptiv demokrati- och inflytandepolitik (utkast)
 - STR-251 – Observatörsmångfald och samhällets förmåga att se sig självt (utkast)
 
@@ -136,9 +136,9 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 ### TAK-400 – Samhälle
 
 - TAK-401 – Bostäder och stadsutveckling - ramverk
-- TAK-402 – Rättsreform och social rättvisa
+- TAK-402 – Rättvisa, rättssäkerhet och återanpassning (utkast)
 - TAK-403 – Kultur, skapande och levande kulturarv (utkast)
-- TAK-404 – Lokal bostadspolicy – En synoptisk policycykel
+- TAK-404 – Lokal bostadspolicy – En synoptisk policycykel (historiskt)
 
 ### TAK-500 – Lokal utveckling
 

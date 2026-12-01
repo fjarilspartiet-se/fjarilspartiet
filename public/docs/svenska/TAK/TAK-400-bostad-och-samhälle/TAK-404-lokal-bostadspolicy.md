@@ -9,6 +9,9 @@ roll: Grundare ochu utvecklingssamordnare
 relaterade-dokument:
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E3):** Historisk SCI-demonstration och mekanismskiss, inte verifierad juridisk vägledning, genomförd dialog, beslutat pilotprojekt eller finansierad reform. Uppgifter om aktiva perspektivinsamlingar, laglighet, projekt i Upplands Väsby, kommunexempel och Finland är inte verifierade; exakta bonustrappor, prisvillkor och skatteundantag ska inte användas som åtaganden. STR-249 är nyare policyankare.
+
+
 # **Fjärilspartiet: Lokal bostadspolicy – En synoptisk policycykel**
 
 *Version 1.0 | Demo av 21st Century Policy Making*
