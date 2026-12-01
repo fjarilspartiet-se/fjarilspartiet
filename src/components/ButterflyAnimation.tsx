@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { AnimatedButterfly } from './AnimatedButterfly';
 
 interface ButterflyAnimationProps {
@@ -12,60 +12,33 @@ export const ButterflyAnimation: React.FC<ButterflyAnimationProps> = ({
   enabled = true,
   maxButterflies = 2,
   minInterval = 120000, // 2 minutes
-  maxInterval = 480000,  // 8 minutes
+  maxInterval = 480000, // 8 minutes
 }) => {
   const [butterflies, setButterflies] = useState<number[]>([]);
-  const [nextId, setNextId] = useState(0);
+  const nextId = useRef(0);
 
   const handleAnimationComplete = useCallback((id: number) => {
     setButterflies(prev => prev.filter(butterflyId => butterflyId !== id));
   }, []);
 
-  // Clear all butterflies immediately when disabled
   useEffect(() => {
     if (!enabled) {
       setButterflies([]);
-    }
-  }, [enabled]);
-
-  useEffect(() => {
-    if (!enabled) {
       return;
     }
 
-    let initialTimeout: NodeJS.Timeout;
-    let spawnInterval: NodeJS.Timeout;
-
+    let timeout: ReturnType<typeof setTimeout>;
     const spawnButterfly = () => {
-      setButterflies(prev => {
-        if (prev.length < maxButterflies) {
-          const id = nextId;
-          setNextId(current => current + 1);
-          return [...prev, id];
-        }
-        return prev;
-      });
+      // Do not update another state from inside a state updater.
+      // A ref keeps IDs unique without restarting this effect on every spawn.
+      const id = nextId.current++;
+      setButterflies(prev => prev.length < maxButterflies ? [...prev, id] : prev);
+      timeout = setTimeout(spawnButterfly, minInterval + Math.random() * (maxInterval - minInterval));
     };
 
-    // Only start spawning if enabled
-    if (enabled) {
-      initialTimeout = setTimeout(spawnButterfly, 3000);
-
-      spawnInterval = setInterval(() => {
-        setButterflies(current => {
-          if (current.length < maxButterflies) {
-            spawnButterfly();
-          }
-          return current;
-        });
-      }, minInterval + Math.random() * (maxInterval - minInterval));
-    }
-
-    return () => {
-      if (initialTimeout) clearTimeout(initialTimeout);
-      if (spawnInterval) clearInterval(spawnInterval);
-    };
-  }, [enabled, maxButterflies, minInterval, maxInterval, nextId]);
+    timeout = setTimeout(spawnButterfly, 3000);
+    return () => clearTimeout(timeout);
+  }, [enabled, maxButterflies, minInterval, maxInterval]);
 
   if (!enabled) return null;
 

@@ -20,6 +20,7 @@ export const AnimatedButterfly: React.FC<AnimatedButterflyProps> = ({
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
+    let frameId: number;
     const generatePath = () => {
       const viewportWidth = window.innerWidth;
       const viewportHeight = window.innerHeight;
@@ -88,7 +89,7 @@ export const AnimatedButterfly: React.FC<AnimatedButterflyProps> = ({
         const currentY = startY + (endY - startY) * easedProgress + floatOffset;
         
         // Rotation should primarily follow movement direction
-        const directionAngle = Math.atan2(endY - startY, endX - startX) * (180 / Math.PI) + 120;
+        const directionAngle = Math.atan2(endY - startY, endX - startX) * (180 / Math.PI) + 121.24;
         
         // Add subtle floating rotation but keep it secondary to direction
         const floatRotation = Math.sin(elapsed / 1800) * 8; // Subtle floating
@@ -99,13 +100,14 @@ export const AnimatedButterfly: React.FC<AnimatedButterflyProps> = ({
         
         setPosition({ x: currentX, y: currentY, rotation });
         
-        requestAnimationFrame(animate);
+        frameId = requestAnimationFrame(animate);
       };
       
-      requestAnimationFrame(animate);
+      frameId = requestAnimationFrame(animate);
     };
 
     animateButterfly();
+    return () => cancelAnimationFrame(frameId);
   }, [id, onAnimationComplete]);
 
   const butterflyStyle: React.CSSProperties = {
@@ -122,8 +124,8 @@ export const AnimatedButterfly: React.FC<AnimatedButterflyProps> = ({
   };
 
   return (
-    <div style={butterflyStyle}>
-      <ButterflyLogo className="w-full h-full" />
+    <div style={butterflyStyle} aria-hidden="true">
+      <ButterflyLogo className="w-full h-full" isFlying />
     </div>
   );
 };
