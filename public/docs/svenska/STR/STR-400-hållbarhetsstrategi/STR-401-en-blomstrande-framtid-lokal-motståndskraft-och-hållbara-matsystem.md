@@ -1,118 +1,59 @@
 # STR-401
 ---
 dokumentid: STR-401
-titel: En blomstrande framtid - lokal motståndskraft och hållbara matsystem
-version: 1.0
-senast-uppdaterad: 2024-10-29
+titel: En blomstrande framtid – mat, jord och robusta försörjningskedjor
+version: 2.0
+status: Utkast för diskussion – konsolidering av klimat, natur och försörjning H8-E4
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och teknisk samordnare
+roll: Grundare
 relaterade-dokument:
-  - STR-208 # Ramverk för alternativa livsstilar
-  - TAK-202 # Forsknings- och utvecklingsramverk
-  - STR-301 # Internationell strategi
-  - TAK-102 # Svenskt politiskt integrationsramverk
-  - OPS-201 # Konkreta åtgärdsplaner
+  - STR-400
+  - STR-402
+  - STR-403
+  - STR-248
+  - TAK-501
+  - TAK-502
+  - STR-246
+  - STR-245
+  - STR-222
 ---
 
-# En blomstrande framtid: Lokal motståndskraft och hållbara matsystem
-### Fjärilspartiets policyramverk
+# En blomstrande framtid – mat, jord och robusta försörjningskedjor
 
-**Introduktion**
+## Mat är mer än en handelsvara
 
-Fjärilspartiet ser en hållbar framtid där samhällen stärks genom lokala matsystem, ekologiskt ansvarstagande och inkluderande samarbete. Genom praktiska och framåtblickande initiativ som gemensamma mat- och skogsträdgårdar, permakultur och samarbeten på grannskapsnivå tror vi att vi kan bygga resilienta samhällen som värnar om miljön och främjar välbefinnande för alla.
+En måltid förbinder oss med jord, vatten, växter, djur, människor och kunskap. Alla behöver tillgång till tillräcklig, säker och näringsrik mat, även de som saknar tid, mark eller möjlighet att själva odla. Jordbrukare och andra som bär försörjningen behöver rimliga villkor och långsiktig möjlighet att förvalta sina verksamheter.
 
-Detta policy-dokument utgör grunden för Fjärilspartiets arbete inom lokal produktion, hållbara matsystem och samhällsengagemang och positionerar dessa som hörnstenar i vårt arbete för ett regenerativt samhälle.
+Lokal odling, skogsträdgårdar, permakultur och regenerativa metoder är värdefulla idéspår från det tidigare dokumentet. De kan komplettera professionellt jordbruk, förädling och handel, men behöver inte ersätta dem.
 
----
+## Fyra funktioner i ett robust matsystem
 
-## 1. Bygga lokal motståndskraft genom hållbara matsystem
+| Funktion | Frågor att undersöka |
+|---|---|
+| Produktion | Jordhälsa, skörd, vatten, pollinatörer, djurvälfärd, insatsvaror och lönsamhet |
+| Förädling och distribution | Lager, transporter, kylkedjor, energi, arbetskraft, förpackning och reservlösningar |
+| Faktisk tillgång | Pris, näringsbehov, tillgängliga butiker och måltider även vid inkomstbortfall |
+| Långsiktig återväxt | Bördiga jordar, varierade livsmiljöer, kompetens, generationsskiften och mindre avfall |
 
-### Syfte
-Att stärka samhällen till att producera och konsumera mat lokalt, minska beroendet av globala leveranskedjor, sänka koldioxidutsläpp och öka livsmedelssäkerheten.
+Självförsörjningsgrad är inte samma sak som krisberedskap. En lokalt producerad vara kan vara beroende av importerade insatsvaror, el, diesel, utsäde, reservdelar eller en enda förädlingsanläggning. En fungerande handel kan sprida risk mellan områden, men koncentrerade leverantörer och långa beroendekedjor kan skapa sårbarhet. Jordbruksverkets arbete med beredskapslager av spannmål och insatsvaror är ett befintligt exempel att kartlägga innan nya lager föreslås. Följ hela kedjan, även tillgång hos hushåll utan egna lager eller transportmöjligheter.
 
-### Policyhöjdpunkter
-- **Främja gemensamma mat- och skogsträdgårdar:** Uppmuntra kommuner att avsätta offentlig mark för gemensamt förvaltade skogsträdgårdar, där invånare kan odla och skörda färska, ekologiska råvaror.
-- **Stöd för lokala jordbrukare och urban odling:** Erbjud incitament för lokala jordbrukare och småskaliga urbana odlingsinitiativ, stöd marknader för lokalt producerade livsmedel och minska mattransporter.
-- **Ekoutbildning och kompetensdelning:** Införa samhällsverkstäder om hållbart jordbruk, trädgårdsodling och permakultur, vilket skapar en kunnig och resilient befolkning som kan stödja lokala matnätverk.
+## Jordhälsa och ekologiska metoder
 
-### Implementeringsstrategi
-- **Bidrag och resurser:** Avsätt medel för att hjälpa samhällen att utveckla och underhålla lokala matprojekt.
-- **Utbildningspartnerskap:** Samarbeta med skolor, universitet och ideella organisationer för att genomföra praktiska lärandeprogram inom hållbart jordbruk.
-- **Markanvändningspolicyer:** Verka för policyer som möjliggör att urbana områden avsätter övergiven eller outnyttjad mark för matproduktion.
+Undersök växtföljd, fånggrödor, agroforestry, integrerat växtskydd, näringsåterföring, vattenhushållning, vall, ekologisk odling och andra metoder efter plats och gröda. Följ faktisk skörd, resursanvändning, jordstruktur, näringsläckage, biologisk mångfald, växthusgaser och lantbrukets ekonomi. Kolinlagring i mark behöver bedömas över tid med osäkerhet, risk för återförlust och referensbana; den får inte automatiskt räknas som permanent kompensation för fossila utsläpp. En metodetikett är inget bevis för bättre resultat. Bedöm också eventuell ökad markanvändning om avkastningen förändras.
 
----
+## Lokala möjligheter
 
-## 2. Permakultur och regenerativt jordbruk
+Kommuner och andra markägare kan undersöka gemensamma odlingar, mat- och skogsträdgårdar, odlingslotter, lokala marknader, förädlingskooperativ och lärandemiljöer. Kontrollera jordföroreningar, vatten, markkonflikter, tillgänglighet, driftansvar och faktisk efterfrågan. Ett mindre odlingsprojekt kan ha stora sociala och pedagogiska värden utan att bära en orts kaloribehov. Deltagande ska vara frivilligt; underhåll kan behöva avlönad tid. Upphandling och ekonomiska stöd måste prövas mot gällande regler och likvärdig tillgång, inte en automatisk preferens för geografiskt ursprung.
 
-### Syfte
-Att främja jordbruksmetoder som är självförsörjande, resurseffektiva och som främjar biologisk mångfald, vilket skapar ekosystem som kan förnya sig själva och stödja framtida generationer.
+## Mat, djur och hälsa
 
-### Policyhöjdpunkter
-- **Anamma permakulturprinciper:** Integrera permakulturens designprinciper i gemensamma trädgårdar, med fokus på symbiotiska växtförhållanden, effektiv vattenanvändning och organisk jordförvaltning.
-- **Främja mångfald och växtrotation:** Uppmuntra diversifierad plantering och växtrotation som metoder för att bibehålla jordhälsa och naturlig skadedjurskontroll, vilket minskar behovet av syntetiska gödningsmedel och bekämpningsmedel.
-- **Initiativ för regenerativt jordbruk:** Stödja initiativ som rehabiliterar jordens hälsa, återställer naturliga kolförråd och ökar vattenhållningsförmågan på jordbruksmark.
+Mer växtbaserad mat och alternativa proteiner kan undersökas utifrån klimat, djurvälfärd, näring, pris, kultur, tillgänglighet och markanvändning. Betesmarker och vissa djurhållningsformer kan samtidigt fylla ekologiska och försörjningsmässiga funktioner; det upphäver inte ansvar för enskilda djurs välfärd. STR-403 utvecklar etiken. Ingen kosthållning ska bli ett villkor för människors värdighet eller tillgång till mat. Näringsrekommendationer kräver eget kvalificerat underlag. Lokal eller ekologisk mat är inte i sig en garanti för bättre hälsa eller lägre livscykelutsläpp.
 
-### Implementeringsstrategi
-- **Utbildningsprogram för permakultur:** Lansera samhällsprogram som lär ut permakulturdesign och implementering, vilket främjar regenerativa metoder på lokal nivå.
-- **Subventioner och erkännande:** Erbjud subventioner för jordbruk som anammar regenerativa metoder, tillsammans med ett erkännandeprogram som firar framstående hållbara gårdar.
-- **Initiativ för jordhälsa:** Arbeta med jordforskare och miljömyndigheter för att övervaka och förbättra jordkvaliteten genom datainsamling och samhällsengagemang.
+## Svinn, kretslopp och ekonomiska villkor
 
----
+Förebygg svinn i produktion, handel och hushåll; omfördela säker överskottsmat och undersök återföring av näring där det kan göras säkert. Undvik att skapa verksamheter beroende av fortsatt stort svinn. Jämför effektivare logistik och minskad förbrukning med investeringar i lokal kapacitet. Stöd till omställning kan behövas där nyttan för samhället inte ger rimlig ersättning till producenten. Undvik att betala flera gånger för samma effekt. Grundtrygghet och tillgång till mat kan också kräva ekonomiska eller sociala insatser, inte enbart mer produktion.
 
-## 3. Klimatfördelar av Lokal Produktion och Minskat Svinn
+## Underlag och prövning
 
-### Syfte
-Att minska den miljöpåverkan som matproduktion och distribution har genom att betona lokala matnätverk och minimera svinn.
-
-### Policyhöjdpunkter
-- **Program för att minska matsvinn:** Stöd policyer som minimerar matsvinn i varje led av försörjningskedjan, inklusive omfördelning av överskottsmat och incitament för företag med nollavfall.
-- **Gemensam kompostering och utbildning om avfall:** Utveckla gemensamma komposteringsanläggningar och utbildningsinitiativ för att minska matsvinn och främja kompostering.
-- **Energi- och miljöbesparingar genom lokal produktion:** Lyfta fram och främja de energibesparingar som uppnås genom lokal matproduktion, vilket minskar behovet av transporter och förpackningar.
-
-### Implementeringsstrategi
-- **Incitament för matsvinnsminskning:** Inför skatteförmåner eller bidrag för lokala företag som visar på betydande minskningar i matsvinn.
-- **Samhällsverkstäder och verktyg:** Organisera verkstäder om kompostering och avfallsminskning och tillhandahålla verktyg som gemensamma kompostkärl och appar för att spåra avfall.
-- **Lokala försörjningskedjor:** Bygg partnerskap med lokala leverantörer, uppmuntra företag att skaffa ingredienser från lokala producenter och jordbrukare.
-
----
-
-## 4. Ekonomiska och hälsomässiga fördelar med lokal, ekologisk mat
-
-### Syfte
-Att förbättra folkhälsan, stimulera den lokala ekonomin och främja social rättvisa genom att stödja tillgång till prisvärd, lokalt producerad, ekologisk mat.
-
-### Policyhöjdpunkter
-- **Prisvärd tillgång till färsk mat:** Säkerställ att samhällen har tillgång till färsk, hälsosam mat genom att stödja bondemarknader, matkooperativ och subventionerade färskmatsprogram för låginkomstfamiljer.
-- **Främja ekologisk och naturlig odling:** Uppmuntra övergången till ekologiska metoder genom att erbjuda utbildning, resurser och ekonomiskt stöd till små jordbrukare och nya jordbruksprojekt.
-- **Samhällshälsoprogram:** Samarbeta med hälsovårdsorganisationer för att främja fördelarna med en hälsosam kost, och lyfta fram rollen som lokal, ekologisk mat spelar för att minska kroniska sjukdomar och främja välbefinnande.
-
-### Implementeringsstrategi
-- **Subventioner för ekologisk övergång:** Erbjud finansiellt stöd och resurser för att hjälpa jordbrukare att övergå till ekologiska metoder.
-- **Samhällshälsosatsningar:** Samarbeta med lokala hälsovårdstjänster för att driva hälso- och näringsverkstäder som främjar lokalt producerad, ekologisk mat.
-- **Lokala marknader och matkooperativ:** Hjälp till att etablera bondemarknader och samhällsägda matkooperativ för att skapa mer tillgängliga platser för att köpa färsk, lokalproducerad mat.
-
----
-
-## 5. Samhällsengagemang och sociala effekter
-
-### Syfte
-Att bygga starka, sammanhållna samhällen som arbetar tillsammans mot gemensamma mål inom livsmedelssäkerhet, miljöhälsa och ekonomisk motståndskraft.
-
-### Policyhöjdpunkter
-- **Intergenerationella program:** Uppmuntra deltagande från både unga och äldre samhällsmedlemmar i trädgårdsodling och matproduktion, för att skapa en känsla av gemenskap och kunskapsutbyte.
-- **Kompetensdelning och volontärmöjligheter:** Utveckla plattformar för kompetensdelning och volontärarbete, vilket gör det möjligt för individer att bidra med sin kunskap, sina färdigheter och sin tid till samhällsprojekt.
-- **Samarbetsbaserad beslutsfattande:** Involvera samhällsmedlemmar i beslutsprocesserna kring lokala matsystem och hållbarhetsprojekt, vilket säkerställer att policyer speglar lokala behov och preferenser.
-
-### Implementeringsstrategi
-- **Volontärprogram:** Skapa en plattform där individer kan volontära i roller i gemensamma trädgårdar, matdistribution och utbildningsprogram.
-- **Samhällsmarknadsplats för kompetensdelning:** Utveckla en marknadsplats inom Fj
-
-ärilspartiets nätverk där individer kan erbjuda sina färdigheter och lära sig av varandra i lokala projekt.
-- **Regelbundna medborgarmöten:** Håll återkommande medborgarmöten där invånarna kan bidra med feedback och bli involverade i utvecklingen av samhällsprojekt.
-
----
-
-**Slutsats**
-
-Fjärilspartiets policyramverk erbjuder en tydlig, inspirerande vision för ett hållbart och resilient samhälle. Genom att integrera lokala matsystem, permakultur, ekologiskt jordbruk och samhällsengagemang tror vi att vi kan bygga en värld som är hållbar, rättvis och blomstrande. Låt oss skapa en framtid där samarbete, respekt för naturen och ansvar för framtida generationer leder vägen mot en grönare, mer levande planet.
-
+[Jordbruksverket, beredskapslager av spannmål och insatsvaror](https://jordbruksverket.se/beredskap/sveriges-livsmedelsberedskap/beredskapslager-av-spannmal-och-insatsvaror), kontrollerad 2026-12-01, ger en ingång till befintligt arbete. [IPBES Nexus Assessment (2024)](https://www.ipbes.net/nexus-assessment) belyser samband och avvägningar mellan mat, natur, vatten, klimat och hälsa. Dessa är bakgrund, inte verifiering av de lokala projektförslagen. Jämför befintliga alternativ och pröva osäkra mekanismer i relevant skala. Inga skörde-, hälso- eller besparingsprognoser fastställs här.

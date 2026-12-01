@@ -1,72 +1,54 @@
 # STR-402
 ---
 dokumentid: STR-402
-titel: Klimatresiliens och biologisk mångfald - ramverk
-version: 1.0
-senast-uppdaterad: 2024-10-30
+titel: Klimatanpassning, vatten och biologisk mångfald
+version: 2.0
+status: Utkast för diskussion – konsolidering av klimat, natur och försörjning H8-E4
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och hållbarhetssamordnare
+roll: Grundare
 relaterade-dokument:
-- STR-401 - En blomstrande framtid - Lokal motståndskraft och hållbara matsystem
-- STR-400 - Hållbarhetsstrategi
-- TAK-200 - Utvecklingsramverk
-- TAK-300 - Hälso- och välfärdsramverk
+  - STR-400
+  - STR-248
+  - STR-401
+  - STR-403
+  - STR-222
+  - STR-236
+  - STR-239
+  - STR-218
+  - STR-251
 ---
 
-#### **Introduktion**
-Detta dokument beskriver Fjärilspartiets ramverk för klimatresiliens och biologisk mångfald, med målet att skapa ett robust, hållbart samhälle som respekterar och förstärker den naturliga miljön. Vi erkänner att ett sammanhållet klimat- och biodiversitetsarbete är avgörande för vårt långsiktiga välbefinnande och för planetens ekologiska balans.
+# Klimatanpassning, vatten och biologisk mångfald
 
-#### **Mål och riktlinjer för klimatresiliens**
+## Skydda livets förutsättningar
 
-1. **Förbättrad samhällsresiliens**
- - Integrera klimatanpassade strategier i samhällsplanering och infrastruktur.
- - Uppmuntra initiativ för att minska sårbarheten hos våra urbana och rurala samhällen.
+En skog, våtmark eller kustmiljö är inte bara ett kolförråd eller en nyttighet för människor. Livsmiljöer bär många relationer, arter och processer som inte enkelt kan återskapas. Den här texten behandlar skydd, återhämtning och anpassning; utsläppsminskning och energisystem behandlas i STR-248.
 
-2. **Utveckling av förnybar energi**
- - Öka investeringarna i förnybara energikällor med målet att uppnå en energineutralitet senast 2035.
- - Implementera incitament för privatpersoner och företag att övergå till förnybar energi.
+Klimatanpassning behöver omfatta både människor och andra livsformer. IPCC:s syntes 2023 beskriver växande klimatrisker och gränser för anpassning. IPBES nexusbedömning 2024 visar varför natur, vatten, mat, hälsa och klimat behöver bedömas tillsammans. Det finns ingen garanti för att en viss naturbaserad åtgärd fungerar på varje plats.
 
-3. **Främjande av klimatsmart jordbruk**
- - Stödja jordbruksmetoder som minskar utsläpp, bevarar markkvalitet och främjar biologisk mångfald.
- - Stödja övergången till regenerativt jordbruk som återställer ekosystem och markbiologi.
+## Prioriteringar som behöver samverka
 
-4. **Klimatkommunikation och utbildning**
- - Utveckla nationella och lokala utbildningsinitiativ som ökar förståelsen för klimatförändringarnas effekter.
- - Engagera samhället genom transparens och pålitliga källor kring klimatdata.
+| Område | Möjliga åtgärder och avvägningar |
+|---|---|
+| Arter och livsmiljöer | Skydda viktiga miljöer och ekologisk konnektivitet; följ tillstånd, inte enbart skyddad areal. |
+| Vatten | Värna dricksvatten, grundvatten, avrinningsområden och vattenkvalitet; samordna uttag och föroreningar. |
+| Skog och mark | Bevara gamla skogar, jordhälsa och död ved där relevant; jämför brukningsmetoder, produktion och långsiktiga effekter. |
+| Kust, hav och vattendrag | Bedöm vandringsvägar, fiskbestånd, näringsbelastning och kumulativa ingrepp. |
+| Klimatrisker | Planera för värme, torka, översvämning, brand och erosion utifrån lokala risker och samhällsviktig verksamhet. |
 
-#### **Skydd och restaurering av biologisk mångfald**
+Skydda intakta och svårersättliga miljöer innan vi förlitar oss på restaurering. Begränsa skada vid nödvändiga ingrepp, återställ det som kan återställas och behandla kvarvarande skada öppet. En kompensationsåtgärd kan inte antas vara likvärdig bara för att ett index eller arealmått blir lika stort. Irreversibla förluster kräver särskild förhandsprövning.
 
-1. **Skyddade områden och ekosystemrestaurering**
- - Prioritera att identifiera och utöka skyddade naturområden, inklusive kritiska livsmiljöer för hotade arter.
- - Implementera planer för restaurering av förstörda eller förlorade ekosystem.
+## Naturbaserade och tekniska åtgärder
 
-2. **Inhemska arter och biologisk mångfald**
- - Främja inhemsk biodiversitet genom bevarande och restaurering av naturliga livsmiljöer.
- - Motverka invasionen av främmande arter som hotar inhemska ekosystem.
+Våtmarksrestaurering, gröna stråk, skuggande träd, variation i odlingslandskapet och bättre vattenhållning är möjliga insatser. De kan också behöva kompletteras med exempelvis vatteninfrastruktur, värmeplaner eller tekniskt översvämningsskydd. Utred hydrologi, utsläpp, markanvändning, invasiva arter, skötselbehov, vem som får nytta och vem som bär risk. En skyddsvall kan flytta risken nedströms; återvätning kan förändra andra markanvändningar och olika växthusgasflöden. Jämför alternativen och följ effekten över relevant tid.
 
-3. **Hållbart nyttjande av naturresurser**
- - Skapa lagstiftning för att skydda naturresurser och främja hållbara skogsbruks- och fiskemetoder.
- - Stärka återvinningsprogram och minska avfall från konsumtion och produktion.
+## Brukande, rättigheter och ansvar
 
-#### **Ekonomiskt ramverk och finansiering**
+Jordbruk, skogsbruk, fiske, renskötsel, naturvård och friluftsliv behöver kunna rymmas i landskapet, men inte varje användning överallt. Berörda rättighetsinnehavare och urfolk ska inte behandlas som enbart en datapunkt i en nyttokalkyl. STR-239 skiljer samiskt självbestämmande från valet av bioregional organisation. Samråd, befogenheter, ersättningar och tillstånd kräver egen rättslig prövning. Avrinningsområden och arters rörelser kan motivera samordning över kommun- eller nationsgränser (STR-218).
 
-1. **Ekosystemtjänster som ekonomisk faktor**
- - Kvalificera ekosystemtjänster i ekonomiska termer för att visa deras värde för samhället.
- - Stödja ekonomiska incitament för företag att skydda och stödja biologisk mångfald.
+## Uppföljning och finansiering
 
-2. **Finansiering för klimat- och biodiversitetsinitiativ**
- - Avsätta en andel av BNP för årliga investeringar i klimat- och biodiversitetsprojekt.
- - Sätta upp en klimatfond som finansierar forskning och utveckling av hållbara lösningar och skyddsstrategier.
+Använd relevanta art- och habitatindikatorer, vattenkvalitet, riskexponering och ekologiska funktioner, kompletterade med fältkunskap och oberoende granskning. Undvik att indikatorer blir ett substitut för målet. Värdering av ekosystemtjänster kan synliggöra samhällsnytta men inte uttömma naturens värde. Finansiering av skydd, restaurering, långsiktig skötsel och ersättningar måste bedömas för hela åtagandet; en fond eller fast BNP-andel är inte förutsatt.
 
-#### **Implementering och övervakning**
-
-1. **Mätning och rapportering av klimat- och biodiversitetsdata**
- - Upprätta en nationell databas för klimat- och biodiversitetsindikatorer med årliga rapporter om framsteg.
- - Samarbeta med internationella organisationer för att samordna och jämföra klimat- och biodiversitetsdata.
-
-2. **Feedback- och revideringssystem**
- - Införa ett system för kontinuerlig feedback som kan tillämpas på nya miljöutmaningar och möjligheter.
- - Säkerställa att initiativ följer internationella riktlinjer för biologisk mångfald och klimatbestämmelser.
-
-#### **Sammanfattning**
-Fjärilspartiets ramverk för klimatresiliens och biologisk mångfald betonar att ett hållbart samhälle endast kan uppnås genom en symbios mellan människa och natur. Detta kräver systematiska, långsiktiga förändringar som stärker våra samhällen, skyddar våra ekosystem och uppmuntrar till hållbara livsstilar.
+Det tidigare målet om ”energineutralitet 2035” saknade tydlig definition. Det ersätts här inte av ett nytt egenpåhittat siffersatt mål. Utsläppsbanor, naturmål och gällande åtaganden behöver konkretiseras och följas upp i en separat prövning. Källor: [IPCC AR6 SYR (2023)](https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/) och [IPBES Nexus Assessment (2024)](https://www.ipbes.net/nexus-assessment).

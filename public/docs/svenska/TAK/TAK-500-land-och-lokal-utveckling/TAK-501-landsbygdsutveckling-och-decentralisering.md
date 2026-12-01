@@ -1,60 +1,54 @@
 # TAK-501
 ---
 dokumentid: TAK-501
-titel: Landsbygdsutveckling och decentralisering
-version: 1.0
-senast-uppdaterad: 2024-10-30
+titel: En levande landsbygd – frihet att bo, arbeta och leva
+version: 2.0
+status: Utkast för diskussion – konsolidering av klimat, natur och försörjning H8-E4
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och Strategisk Samordnare
+roll: Grundare
 relaterade-dokument:
-- STR-401 - Hållbarhetsstrategi
-- TAK-104 - Kvalitetssäkringsramverk
-- TAK-402 - Rättsreform och Social Rättvisa
+  - STR-400
+  - STR-401
+  - STR-222
+  - STR-249
+  - STR-243
+  - STR-244
+  - STR-231
+  - STR-218
+  - TAK-502
 ---
 
-### Inledning
-Fjärilspartiets ramverk för landsbygdsutveckling och decentralisering är inriktat på att stärka landsbygdens roll i samhället och minska beroendet av centraliserade resurser och beslutsfattande. Vi ser ett decentraliserat samhälle där lokalsamhällen och mindre kommuner får mer inflytande och större resurser för att utveckla lösningar anpassade till deras egna behov och utmaningar. 
+# En levande landsbygd – frihet att bo, arbeta och leva
 
-### Syfte
-Ramverket för landsbygdsutveckling och decentralisering har som mål att:
+## Rätten att forma ett liv på olika platser
 
-1. **Främja en levande landsbygd genom ekonomiskt och socialt stöd**
-2. **Stärka lokalt självbestämmande**
-3. **Skapa hållbara och självförsörjande lokalsamhällen**
-4. **Öka tillgången till grundläggande tjänster på landsbygden**
-5. **Minska urban-rural ojämlikhet och centraliserade ekonomiska beroenden**
+Landsbygden behöver inte enbart motiveras av vad den kan leverera till städerna eller totalförsvaret. Den är också hem, landskap, kultur, arbete och plats för vila. Den som vill bo kvar ska ha verkliga möjligheter att göra det, samtidigt som ingen ska förväntas stanna för samhällets skull. Att flytta ska också vara möjligt.
 
-### Centrala principer och riktlinjer
+Det äldre dokumentets ambition om lokalt självbestämmande, infrastruktur, hållbara ekonomier och kulturella miljöer bevaras. En livskraftig landsbygd behöver inte alltid innebära växande befolkning eller fullständig lokal självförsörjning.
 
-#### 1. Ekonomiska incitament för landsbygdsboende och -utveckling
-För att främja befolkningstillväxt och ekonomisk aktivitet på landsbygden kommer Fjärilspartiet att arbeta för skattelättnader, subventioner och investeringsstöd för företag och hushåll som verkar i dessa områden. Lokala företag och ekologiskt hållbara verksamheter ska ges prioriterat stöd.
+## Tillgång, inte identisk infrastruktur
 
-#### 2. Stöd till lokal infrastruktur
-För att minska avståndet till viktiga samhällstjänster behöver infrastruktur för utbildning, hälsovård, transporter och digital kommunikation utvecklas. Fjärilspartiet förespråkar riktat statligt stöd och lokala partnerskap för att förbättra vägar, bredbandsnät och andra kritiska resurser i landsbygdsområden.
+| Behov | Möjliga lösningar att jämföra |
+|---|---|
+| Vård och omsorg | Lokala mottagningar, mobila team, transporter, digitalt stöd och regional samordning |
+| Utbildning och kultur | Skolor, folkbildning, bibliotek, distansmöjligheter och fysiska mötesplatser |
+| Kommunikation | Vägar, kollektivtrafik, bredband, mobilnät och fungerande alternativa kontaktvägar |
+| Försörjning och bostad | Lokala företag, jordbruk, distansarbete, tillgängliga bostäder och kompetensförsörjning |
+| Natur och gemenskap | Levande kulturmiljöer, friluftsliv, föreningar, odling och plats för avskildhet |
 
-#### 3. Lokalt självbestämmande och decentraliserad beslutsfattning
-Vi verkar för en större överföring av beslutsfattande från statlig till lokal nivå, där varje region och kommun ges större autonomi att fatta beslut om sina egna utvecklingsstrategier. Samhällen som har en högre grad av självstyre och ekonomiska resurser tenderar att utveckla mer hållbara och relevant anpassade lösningar.
+Mät faktisk tillgång och kontinuitet, inte bara avstånd eller antal servicepunkter. Specialiserad verksamhet kan kräva större upptagningsområde; tillgänglighetsstöd, resor och digitala alternativ kan då komplettera den. Digital service får inte vara den enda vägen för dem som inte kan använda den. En nedläggning måste bedömas utifrån vad som faktiskt finns på plats efteråt, inklusive följder för närliggande verksamheter och människor som inte har bil.
 
-#### 4. Hållbara och ekologiska jordbruksmetoder
-Landsbygdsutveckling är beroende av en hållbar jordbrukssektor. Vi kommer att främja metoder som regenerativt jordbruk, permakultur och lokal matproduktion. Dessa metoder bidrar till biologisk mångfald och minskad miljöpåverkan, vilket är avgörande för långsiktig landsbygdsresiliens.
+## Lokalt handlingsutrymme och ekonomisk bärkraft
 
-#### 5. Stöd till sociala och kulturella initiativ
-För att bevara och revitalisera kulturarv och skapa social sammanhållning på landsbygden behövs stöd till kulturella initiativ, mötesplatser och lokala traditioner. Fjärilspartiet vill främja lokal kultur genom stöd till föreningar, kulturskapare och evenemang som stärker gemenskapen.
+Undersök lokal beslutanderätt, kommunal samverkan, kapacitetsstöd, offentlig service, skatteinstrument och investeringsstöd efter det faktiska hindret. Ett mindre kommunalt mandat utan finansiering, personal eller möjlighet till rättelse är inte mer verklig frihet. Följ STR-218. Lokal närhet kan kombineras med nationella skydd, gemensam finansiering och professionell kompetens.
 
-#### 6. Lokala ekonomier och kretsloppsekonomi
-Vi strävar efter att stärka lokala ekonomier och förespråkar en övergång till kretsloppsekonomi i landsbygdskommuner. Det innebär att resurser utnyttjas mer effektivt, avfall minimeras och produktionen anpassas efter lokala förutsättningar och behov.
+Regionala skattelättnader kan vara ett alternativ, men jämför med direkt stöd, gemensamma investeringar och förändrade servicevillkor. Bedöm vilka som får nyttan, lokal pris- och lönebildning, undanträngning, gränsdragning och rättsliga villkor. Ingen exakt zonindelning eller skattesats fastställs. Naturresurser och energianläggningar kan skapa både lokala kostnader och nationell nytta. Pröva hur nyttor, ansvar och inflytande kan fördelas utan att betala bort rättigheter eller ekologiska gränser.
 
-### Implementering och utvärdering
+## Olika orter, olika livsvillkor
 
-#### Uppföljning och utvärdering
-För att säkerställa att målen uppnås kommer vi att inrätta regelbundna utvärderingar av decentraliseringsåtgärder och landsbygdsutvecklingsinitiativ. Indikatorer som befolkningsutveckling, ekonomisk aktivitet, och tillgång till samhällstjänster i landsbygdskommuner kommer att följas upp.
+Landsbygd är inte en enda miljö. Tätortsnära landsbygd, skärgårdar, bruksorter, jordbruksbygder och mycket glest befolkade områden har olika förutsättningar. Förutsätt inte en enda idealform. Samiskt självbestämmande och andra berördas rättigheter behöver hanteras på egen grund. Lokala initiativ kan stödjas utan krav på att invånare arbetar ideellt för att få grundläggande service.
 
-#### Lokalsamhällesdialog och samverkan
-En viktig del av implementeringen är samverkan med landsbygdens aktörer. Genom regelbundna möten och dialog med kommuner, näringsliv och civilsamhälle säkerställs att politiken möter verkliga behov och anpassas utifrån lokala förutsättningar.
+## Samband med nationell beredskap
 
-#### Regionala partnerskap
-Fjärilspartiet kommer att stödja skapandet av regionala nätverk och partnerskap för att stärka samarbete mellan närliggande kommuner och regioner. Genom att dela resurser och expertis kan dessa samhällen bättre hantera gemensamma utmaningar.
-
----
-
-**Genom detta ramverk för landsbygdsutveckling och decentralisering hoppas Fjärilspartiet skapa ett levande Sverige där lokalsamhällen blomstrar och människor har möjlighet att leva, utvecklas och bidra till ett hållbart samhälle oavsett var de bor.**
+Fungerande lokala nätverk, jordbruk, reparationskompetens och decentraliserad kapacitet kan vara värdefulla vid kriser. TAK-502 behandlar den särskilda frågan om robust försörjning. Men det civila livets värde är större än dess beredskapsnytta. Följ tillgång, livskvalitet, ekonomi, miljö och faktisk robusthet, inte enbart befolkningstillväxt. Det finns inga här beslutade projekt, stödprogram eller kvantifierade effekter.

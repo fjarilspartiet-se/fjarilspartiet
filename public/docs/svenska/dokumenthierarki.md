@@ -72,7 +72,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-245 – Grundtrygghet och frihet genom livets skiften (utkast)
 - STR-246 – En möjliggörande ekonomi – resurser, skatter och gemensamma åtaganden (utkast)
 - STR-247 – Migration och integration – värdighet, ansvar och mottagningskapacitet (utkast)
-- STR-248 – Adaptiv klimat- och energipolitik (utkast)
+- STR-248 – Klimat och energi – utsläppsminskning, systemfunktion och trygg försörjning (utkast)
 - STR-249 – Bostäder och livsmiljö – tillgång, överkomlighet och långsiktighet (utkast)
 - STR-250 – Adaptiv demokrati- och inflytandepolitik (utkast)
 - STR-251 – Observatörsmångfald och samhällets förmåga att se sig självt (utkast)
@@ -89,10 +89,10 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 
 ### STR-400 – Hållbarhet
 
-- STR-400 – Hållbarhetsstrategi
-- STR-401 – En blomstrande framtid - lokal motståndskraft och hållbara matsystem
-- STR-402 – Klimatresiliens och biologisk mångfald - ramverk
-- STR-403 – Etiskt ramverk för relation till djur, växter och natur
+- STR-400 – En levande värld – ekologisk bärkraft, omsorg och försörjning (utkast)
+- STR-401 – En blomstrande framtid – mat, jord och robusta försörjningskedjor (utkast)
+- STR-402 – Klimatanpassning, vatten och biologisk mångfald (utkast)
+- STR-403 – Etik i praktiken – djur, växter och natur (utkast)
 
 ### STR-500 – Digitalt samhälle
 
@@ -142,8 +142,8 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 
 ### TAK-500 – Lokal utveckling
 
-- TAK-501 – Landsbygdsutveckling och decentralisering
-- TAK-502 – Rätten att stanna – Sveriges billigaste försäkring mot nästa kris
+- TAK-501 – En levande landsbygd – frihet att bo, arbeta och leva (utkast)
+- TAK-502 – Rätten att stanna – lokal livskraft och nationell försörjningsberedskap (utkast)
 
 ## Operativa riktlinjer (OPS)
 

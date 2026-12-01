@@ -1,174 +1,56 @@
 # STR-403
 ---
 dokumentid: STR-403
-titel: Etiskt ramverk för relation till djur, växter och natur
-version: 1.0
-senast-uppdaterad: 2024-11-13
+titel: Etik i praktiken – djur, växter och natur
+version: 2.0
+status: Utkast för diskussion – konsolidering av klimat, natur och försörjning H8-E4
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och teknisk samordnare
+roll: Grundare
 relaterade-dokument:
-  - STR-400 # Hållbarhetsstrategi
-  - STR-401 # En blomstrande framtid - lokal motståndskraft och hållbara matsystem
-  - STR-402 # Klimatresiliens och biologisk mångfald ramverk
-  - STR-103 # Etik för jämvikt och sammanlänkning
-  - STR-212 # Ramverk för global ekonomisk jämlikhet och resurs-överflöd
-  - TAK-501 # Landsbygdsutveckling och decentralisering
+  - STR-103
+  - STR-400
+  - STR-401
+  - STR-402
+  - STR-248
+  - STR-246
+  - STR-236
+  - STR-239
 ---
 
-# Etiskt ramverk för relation till djur, växter och natur
-## Ett holistiskt perspektiv på förvaltarskap och samexistens
+# Etik i praktiken – djur, växter och natur
 
-### 1. Grundläggande principer
+## Egenvärde och ansvar
 
-#### 1.1 Inneboende värde
-- Alla livsformer har ett inneboende värde oberoende av mänsklig nytta
-- Även icke-organisk natur har ett värde som går bortom resursexploatering
-- Ekosystem har ett egenvärde som helheter
-- Biologisk mångfald är ett fundamentalt värde att skydda
+Vi kan betrakta ett djur som en varelse med egna behov, ett träd som del av en levande väv och ett berg som något mer än en fyndighet. Det är möjligt att göra detta utan att tillskriva alla samma erfarenheter eller samma rättsliga ställning. STR-103 är den etiska grunden. Här får den praktisk innebörd.
 
-#### 1.2 Förvaltarskap och ansvar
-- Människan har ett särskilt ansvar som medveten varelse
-- Skyldighet att minimera skada och lidande
-- Aktivt arbete för att återställa skadade ekosystem
-- Långsiktigt perspektiv över generationer
+Minimera onödigt lidande, respektera ekologiska sammanhang och undvik svårersättlig skada. Människor behöver samtidigt mat, bostäder, vård och material. Konflikter mellan djurs välfärd, arters fortlevnad, markanvändning och mänskliga behov ska inte döljas under ordet harmoni. Ett ingrepp behöver ett legitimt syfte, en bedömning av alternativ och ansvar för följderna. Egenvärde betyder att naturen inte alltid är utbytbar mot pengar eller mänsklig nytta.
 
-### 2. Djurskydd och djurrätt
+## Djurskydd och djurhållning
 
-#### 2.1 Industriell djurhållning
-- **Omedelbara åtgärder**
-  - Förbud mot burhållning
-  - Krav på utevistelse
-  - Strängare regler för transport
-  - Obligatorisk bedövning vid all slakt
-  - Maxgränser för besättningsstorlek
+Den tidigare textens långtgående ambition att minska lidandet i industriell djurhållning är bevarad. Undersök bindande krav på levnadsmiljö, möjlighet till arttypiskt beteende, hälsa, transporter, hantering och avlivning. Burhållning, utevistelse, besättningsstorlek och bedövning vid slakt är konkreta reformfrågor från originalet, inte fastställda nya regler. Bedöm djurens faktiska välfärd, smittskydd, arbetsmiljö, kostnad, kontroll, importeffekter och omställningsvillkor. Ett bättre svenskt mått kan dölja förskjuten skada om produktionen flyttar utan motsvarande skydd.
 
-- **Långsiktig omställning**
-  - Utfasning av industriell djurhållning
-  - Stöd för övergång till växtbaserad produktion
-  - Utveckling av alternativa proteinkällor
-  - Omställningsstöd för lantbrukare
+En långsiktig minskning av onödigt utnyttjande av djur, bättre växtbaserade alternativ och omställningsstöd för lantbrukare är möjliga riktningar. Vissa former av djurhållning kan fylla andra funktioner i landskapet; bedöm dem separat, utan att förväxla ekologisk nytta med djurvälfärd. Viltförvaltning och invasiva arter kan kräva ingrepp även när respekt för enskilda djur är vägledande. Sök mindre skadliga, verksamma alternativ och följ följder för både individer och ekosystem.
 
-#### 2.2 Djurförsök
-- **Strikt reglering**
-  - Tillåts endast när inga alternativ finns
-  - Krav på omfattande etisk prövning
-  - Maximalt fokus på 3R-principen (Replace, Reduce, Refine)
-  - Ökat stöd för utveckling av alternativa testmetoder
+## Djurförsök och medicinska behov
 
-- **Implementering**
-  - Standardiserade utvärderingsprotokoll
-  - Transparent rapportering
-  - Regelbunden översyn
-  - Internationell samordning
+Bevara 3R-inriktningen från originalet: ersätta, minska och förfina djurförsök. Förslag omfattar stöd för alternativa metoder, kvalificerad etisk prövning, välfärdskrav och transparent redovisning där skyddsvärda uppgifter beaktas. Bedöm medicinskt eller vetenskapligt syfte, tillgängliga alternativ och faktisk nytta; ett generellt påstående att alla försök redan kan ersättas vore inte underbyggt. Konkreta regler för forskning och behandling behöver verifieras separat.
 
-### 3. Växtliv och biodiversitet
+## Skog, odling och mineraler
 
-#### 3.1 Jordbruk
-- **Hållbara metoder**
-  - Främjande av ekologisk odling
-  - Permakultur och agroforestry
-  - Skydd av pollinatörer
-  - Bevarande av traditionella sorter
+| Område | Möjliga åtgärder |
+|---|---|
+| Jordbruk | Mångfald, pollinatörsmiljöer, växtföljd, försiktighet med bekämpningsmedel och vattenhushållning. |
+| Skogsbruk | Skydd av svårersättliga miljöer, hänsynsytor, kontinuitetsskogsbruk och jämförelse av andra brukningsmetoder. |
+| Gruvdrift | Alternativ och behovsprövning, vatten- och markskydd, säkerställd efterbehandling och kostnadsansvar. |
+| Exploatering | Undvik, begränsa och återställ skada; bedöm kumulativa effekter, korridorer och kvarvarande förlust. |
 
-- **Regleringar**
-  - Begränsningar av monokultur
-  - Kontroll av bekämpningsmedel
-  - Skydd av jordkvalitet
-  - Vattenhushållning
+Det tidigare generella förbudet mot kalhyggen bevaras som ett historiskt reformalternativ att bedöma mot selektiva begränsningar, områdesskydd och andra brukningsvillkor. Olika skogstyper och arter kräver olika förutsättningar. Skydd av svårersättliga miljöer är inte samma fråga som optimal metod på all produktionsmark. Mineralutvinning för exempelvis elnät eller medicinteknik behöver jämföras med minskad efterfrågan, återvinning och alternativa material. Ett klimatargument är inte en automatisk frisedel från naturhänsyn eller berördas rättigheter.
 
-#### 3.2 Skogsbruk
-- **Grundprinciper**
-  - Förbud mot kalhyggen
-  - Krav på kontinuitetsskogsbruk
-  - Skydd av gamla skogar
-  - Bevarande av död ved
+## Styrmedel och röst för det som saknar röst
 
-- **Implementering**
-  - Certifieringssystem
-  - Ersättning för ekosystemtjänster
-  - Stöd för omställning
-  - Utbildningsprogram
+Miljöavgifter, skatter, ersättning för naturvård, återställningssäkerheter och regler kan fylla olika uppgifter. Skilj ersättning för faktiskt arbete från en prislapp på naturens hela värde. Styrmedel behöver ha ett identifierat syfte, ansvarig aktör, finansiering, möjlighet till rättelse och uppföljning. Skydd som är avgörande för livsmiljöer ska inte automatiskt försvinna när en kortsiktig kostnadskalkyl försämras.
 
-### 4. Mineralutvinning och markexploatering
+I beslut kan naturens intressen synliggöras genom ekologisk kompetens, berörda grupper, oberoende granskning och långsiktiga bedömningar. Eventuell juridisk representation för naturen är en separat reformfråga; det är inte nödvändigt att först avgöra en metafysisk fråga för att kunna skydda en våtmark. Urfolks rättigheter har en egen grund och får inte ersättas med en allmän naturrepresentation.
 
-#### 4.1 Gruvdrift
-- **Miljökrav**
-  - Omfattande miljökonsekvensbeskrivningar
-  - Strikt efterbehandlingsansvar
-  - Krav på cirkulära processer
-  - Skydd av grundvatten
-
-- **Ekonomiska instrument**
-  - Mineralavgifter som speglar verklig kostnad
-  - Obligatoriska återställningsfonder
-  - Incitament för återvinning
-  - Kompensation till lokalsamhällen
-
-#### 4.2 Exploatering
-- **Planering**
-  - Ekologisk kompensation
-  - Skydd av värdefulla biotoper
-  - Bevarande av spridningskorridorer
-  - Hänsyn till ekosystemtjänster
-
-- **Genomförande**
-  - Minimering av fragmentering
-  - Restaurering av skadade områden
-  - Integration av grön infrastruktur
-  - Långsiktig uppföljning
-
-### 5. Forskning och utveckling
-
-#### 5.1 Prioriterade forskningsområden
-- Alternativ till djurförsök
-- Hållbara odlingsmetoder
-- Ekosystemrestaurering 
-- Miljöövervakning och analys
-
-#### 5.2 Kunskapsöverföring
-- Utbildningsprogram för olika målgrupper
-- Stöd till praktiska demonstrationsprojekt
-- Internationellt kunskapsutbyte
-- Dokumentation av traditionell kunskap
-
-### 6. Ekonomiska styrmedel
-
-#### 6.1 Avgifter och skatter
-- Miljöskadlig verksamhet
-- Resursuttag
-- Markanvändning
-- Utsläpp och föroreningar
-
-#### 6.2 Stöd och ersättningar
-- Ekosystemtjänster
-- Omställningsåtgärder
-- Hållbara brukningsmetoder
-- Bevarande av biologisk mångfald
-
-### 7. Uppföljning och kontroll
-
-#### 7.1 Övervakning
-- Systematisk miljöövervakning
-- Djurskyddskontroller
-- Biologisk inventering
-- Miljökvalitetsmätningar
-
-#### 7.2 Utvärdering
-- Regelbunden effektbedömning
-- Vetenskaplig granskning
-- Samhällsekonomiska analyser
-- Anpassning av styrmedel
-
-### 8. Internationellt samarbete
-
-#### 8.1 Konventioner och avtal
-- Aktivt deltagande i internationella forum
-- Stöd för skärpta globala regelverk
-- Kunskapsdelning och kapacitetsbyggande
-- Gemensamma forskningsprogram
-
-#### 8.2 Gränsöverskridande skydd
-- Skydd av migrerande arter
-- Bevarande av världsarv
-- Hantering av invasiva arter
-- Samordnad miljöövervakning
+Denna text uttrycker en etisk orientering och en uppsättning reformalternativ. Den fastställer varken laglighet, kostnad eller effekt hos de äldre förbudsförslagen. Prioritera riktad prövning där det behövs, utan att låta osäkerhet om varje detalj undantränga välmotiverat skydd.

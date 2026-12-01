@@ -168,11 +168,29 @@ export default function SolutionsPage() {
 
           {/* Hållbarhet Section */}
           <div className={`transition-opacity duration-300 ${activeTab === 'hallbarhet' ? 'opacity-100' : 'opacity-0 hidden'}`}>
+            <div className="mb-8 rounded-lg border border-green-200 bg-green-50 p-5">
+              <h3 className="text-xl font-semibold mb-2">Nyare underlag om en levande värld</h3>
+              <p className="mb-3">Naturens egenvärde, klimat, energi, matsystem och landsbygd behöver förstås tillsammans utan att målkonflikter försvinner. Lokala initiativ kan komplettera regional och nationell försörjning.</p>
+              <p className="flex flex-wrap gap-3">
+                <Link href="/dokument?doc=str-400" className="underline">En levande värld</Link>
+                <Link href="/dokument?doc=str-248" className="underline">Klimat och energi</Link>
+                <Link href="/dokument?doc=str-401" className="underline">Mat och jord</Link>
+                <Link href="/dokument?doc=str-402" className="underline">Natur och vatten</Link>
+                <Link href="/dokument?doc=str-403" className="underline">Naturetik</Link>
+                <Link href="/dokument?doc=tak-501" className="underline">Landsbygd</Link>
+                <Link href="/dokument?doc=tak-502" className="underline">Försörjningsberedskap</Link>
+              </p>
+            </div>
+            <details className="mb-8 rounded-lg border border-gray-200 p-4">
+              <summary className="cursor-pointer font-semibold">Tidigare hållbarhetsskisser och illustrationer</summary>
+              <p className="my-4">Det äldre materialet är idéhistoria. Effektpåståenden och metodval är inte nygranskade. Lokal produktion är inte automatiskt mer hållbar eller robust.</p>
             <ContentSection
               id="hallbarhet"
               title={HALLBARHET_CONTENT.title}
               contents={HALLBARHET_CONTENT.sections}
             />
+
+            </details>
 
             {/* Hållbarhet Curiosity Card */}
             <div className="mb-12">

@@ -172,7 +172,14 @@
     "STR-247",
     "STR-249",
     "TAK-402",
-    "STR-241"
+    "STR-241",
+    "STR-248",
+    "STR-400",
+    "STR-401",
+    "STR-402",
+    "STR-403",
+    "TAK-501",
+    "TAK-502"
   ],
   "overrides": {
     "STR-010": {
@@ -206,8 +213,15 @@
       "knowledgeStatus": "Äldre illustrationer eller designantaganden; ej nyvaliderade"
     },
     "TAK-502": {
-      "note": "Kostnadskalkylen behöver kontrolleras och civilpliktsförslaget omprövas (FP-H4-F11).",
-      "function": "Reformförslag"
+      "function": "Fördjupning – försörjningsberedskap och landsbygd",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "TAK-501",
+        "STR-401",
+        "STR-248",
+        "STR-246"
+      ]
     },
     "STR-001": {
       "function": "Filosofi och vision",
@@ -391,7 +405,15 @@
       ]
     },
     "STR-248": {
-      "function": "Policyankare"
+      "function": "Policyankare – klimat och energi",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-400",
+        "STR-402",
+        "STR-401",
+        "STR-246"
+      ]
     },
     "STR-249": {
       "function": "Policyankare – bostäder och livsmiljö",
@@ -819,6 +841,61 @@
       "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
       "editorialStatus": "historiskt",
       "successor": "STR-249"
+    },
+    "STR-400": {
+      "function": "Policyöversikt – ekologisk bärkraft och försörjning",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-101",
+        "STR-103",
+        "STR-248",
+        "STR-401"
+      ]
+    },
+    "STR-401": {
+      "function": "Fördjupning – matsystem och livsmedelsberedskap",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-400",
+        "STR-402",
+        "STR-403",
+        "STR-248"
+      ]
+    },
+    "STR-402": {
+      "function": "Fördjupning – natur, vatten och klimatanpassning",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-400",
+        "STR-248",
+        "STR-401",
+        "STR-403"
+      ]
+    },
+    "STR-403": {
+      "function": "Fördjupning – naturetik och djurvälfärd",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-103",
+        "STR-400",
+        "STR-401",
+        "STR-402"
+      ]
+    },
+    "TAK-501": {
+      "function": "Fördjupning – landsbygd och lokal utveckling",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-400",
+        "STR-401",
+        "STR-222",
+        "STR-249"
+      ]
     }
   }
 }

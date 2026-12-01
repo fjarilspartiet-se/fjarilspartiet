@@ -1,95 +1,66 @@
 # STR-400
 ---
 dokumentid: STR-400
-titel: Hållbarhetsstrategi
-version: 1.0
-senast-uppdaterad: 2024-10-30
+titel: En levande värld – ekologisk bärkraft, omsorg och försörjning
+version: 2.0
+status: Utkast för diskussion – konsolidering av klimat, natur och försörjning H8-E4
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och Strategiansvarig
+roll: Grundare
 relaterade-dokument:
-- STR-401 - En blomstrande framtid - lokal motståndskraft och hållbara matsystem
-- STR-402 - Klimatresiliens och biologisk mångfald - ramverk
-- TAK-300 - Hälso- och välfärdsramverk
-- OPS-205 - Säkerhetsramverk
-- STR-300 - Internationell strategi
+  - STR-101
+  - STR-103
+  - STR-248
+  - STR-401
+  - STR-402
+  - STR-403
+  - TAK-501
+  - TAK-502
+  - STR-246
+  - STR-218
 ---
 
-## Inledning
-Fjärilspartiets hållbarhetsstrategi är en övergripande ram för att förstå och hantera de sammanlänkade utmaningar och möjligheter som vår planet och vårt universum erbjuder. Den utgår från ett holistiskt synsätt där ingen del är mindre viktig än en annan. Vi beaktar helheten – från lokala ekosystem till kosmiska perspektiv – och strävar efter att säkerställa att alla sektorer samverkar för att främja en långsiktig hållbarhet och välmående för alla levande varelser.
+# En levande värld – ekologisk bärkraft, omsorg och försörjning
 
-### Övergripande mål
-- **Systemisk harmoni**: Bygga samhällets system i samklang med naturens ekosystem.
-- **Interplanetärt ansvar**: Förbereda för framtida möjligheter inom rymdforskning och interplanetära samarbeten, med fokus på hållbara och etiska beslut.
-- **Social och ekonomisk jämlikhet**: Främja social rättvisa och resursjämlikhet inom och mellan samhällen.
-- **Vetenskaplig och teknologisk framsynthet**: Använda vetenskap och teknik för att stödja biologisk mångfald, klimatanpassning och mänskligt välmående.
+## Jorden är inte bara vår omgivning
 
----
+Vi lever inte vid sidan av naturen. Våra kroppar, vår mat, vårt vatten och våra samhällen är delar av en levande värld. Men skogen, havet och de andra varelserna behöver inte enbart motiveras genom vad de gör för oss. Den etiska orienteringen i STR-103 sträcker sig också till det icke-levande: berg, vatten, landskap och de sammanhang där liv kan uppstå och fortsätta.
 
-## Del 1: Ekologisk och klimatmässig hållbarhet
+Ett samhälle behöver både kunna försörja människor och lämna utrymme för andra livsformer. Det är inte alltid en harmonisk relation. Mark, energi, vatten, mineraler och tid kan vara knappa, även när kunskap och kreativitet växer. Vår ambition är att minska onödigt lidande och irreversibel skada, värna biologisk mångfald och utveckla robusta former av försörjning utan att föreskriva en enda livsstil.
 
-### STR-401 - En blomstrande framtid: lokal motståndskraft och hållbara matsystem
-Denna del fokuserar på att skydda och stärka biologisk mångfald samt skapa robusta, lokala matsystem. Den innefattar strategier för att främja ekologisk återhämtning, biologisk mångfald och klimatanpassade jordbrukssystem.
+## Fem sammanhängande uppgifter
 
-**Målsättningar:**
-1. **Biologisk mångfald och ekosystemrestaurering**
- - Återställning av skogar, våtmarker och andra kritiska ekosystem.
- - Skydd av hotade arter och strategier för att motverka biodiversitetsförlust.
+| Uppgift | Fördjupning |
+|---|---|
+| Begränsa klimatpåverkan och säkra energi | STR-248 |
+| Skydda och återställa livsmiljöer, vatten och ekologiska samband | STR-402 |
+| Tillgodose människors matbehov och förvalta jordens bördighet | STR-401 |
+| Ta ansvar för djur, växter och icke-levande natur | STR-403 |
+| Skapa livskraftiga orter och robust försörjning i hela landet | TAK-501 och TAK-502 |
 
-2. **Lokala och hållbara matsystem**
- - Skapa robusta lokala matsystem genom urbana odlingsinitiativ, matförädlingskooperativ och hållbart jordbruk.
- - Utveckling av regenerativa jordbrukstekniker som skyddar och berikar jordkvaliteten.
+IPBES nexusbedömning (2024) ger en vetenskaplig bakgrund till att studera biologisk mångfald, vatten, mat, hälsa och klimat tillsammans. Den innebär inte att varje åtgärd ger samverkansvinster. Klimatpolitik får inte automatiskt tränga undan naturvärden, matproduktion eller mänskliga rättigheter. Omvänt får lokala önskemål inte ensamma avgöra frågor där följderna är gränsöverskridande.
 
-3. **Anpassningsbara lokalsamhällen**
- - Främja klimatanpassningsstrategier som stärker lokalsamhällen.
- - Stötta lokala initiativ för klimatmedveten stadsplanering och hållbart byggande.
+## Från hushållning till regenerering
 
----
+Undvik i första hand onödig resursanvändning och skada. Underhåll, reparation, återanvändning, materialåtervinning och renare produktion kan minska behovet av ny utvinning. Men kretslopp är inte slutna utan förluster: energi, kvalitet och material kan gå förlorade. Bedöm verkligt resursuttag över livscykeln, inte enbart återvinningsgrad.
 
-## Del 2: Social, teknologisk och kosmisk hållbarhet
+Återställning av våtmarker, jordar, skogar och vattendrag kan ge flera värden. De behöver bedömas per plats, med hänsyn till bland annat utsläpp, vattenflöden, livsmiljöer och berörda människor. Regenerering är en riktning, inte en metodetikett som garanterar goda resultat. Ibland är det bästa att låta en miljö vara i fred. Ett förstört gammalt ekosystem kan inte förutsättas vara utbytbart mot nyanlagd natur.
 
-### Social hållbarhet: Resursdelning och global sammanhållning
-Fokus på social hållbarhet innebär att främja social rättvisa och skapa strukturer för jämlik resursfördelning. Detta inkluderar att skapa en global medborgarrörelse som strävar efter fred och rättvisa och att säkerställa rättvis resursfördelning inom och mellan länder.
+Resursfrigörelse i STR-246 gäller även ekologiska resurser. Minskad förbrukning kan ge utrymme för återhämtning eller andra behov. Den är inte automatiskt en offentlig besparing. Effektivisering kan också följas av ökad total konsumtion; följ därför den absoluta påverkan där det är relevant.
 
-**Målsättningar:**
-1. **Global jämlikhet**
- - Förespråka ett internationellt resursfördelningssystem som minimerar ekonomiska klyftor mellan nationer.
- - Stöd för internationella avtal som främjar hållbar resursanvändning och fördelning.
+## Gemensamma gränser och lokalt handlingsutrymme
 
-2. **Socialt rättvisa system**
- - Säkerställa att alla medborgare har tillgång till grundläggande rättigheter som utbildning, hälsa och bostäder.
- - Stödja initiativ som motverkar diskriminering och främjar socialt inkluderande samhällen.
+Använd funktionell subsidiaritet (STR-218): lokala erfarenheter, urfolks och andra berördas rättigheter, professionell kunskap och regional eller internationell samordning behövs i olika kombinationer. Ekologiska gränser kan motivera samverkan över administrativa gränser utan att en ny bioregional organisation måste införas (STR-236 och STR-239).
 
-### Teknologisk hållbarhet: Framtidsfokuserade innovationer
-Teknologi spelar en nyckelroll i att stödja hållbarhet, men den bör utvecklas och tillämpas ansvarsfullt. Vi ser teknologi som en bro till framtida hållbarhet snarare än en lösning som ersätter naturliga processer.
+Inför större ingrepp: definiera syfte och alternativ, bedöm kumulativa och gränsöverskridande konsekvenser, ange vilka värden som inte får bytas bort i en kalkyl, och säkerställ mandat, finansiering, uppföljning och återställningsansvar. Vid risk för irreversibel skada behövs försiktighet före ingreppet; ett pilotförsök är inte alltid reversibelt.
 
-**Målsättningar:**
-1. **Hållbara och etiska tekniker**
- - Stödja forskning och innovation inom områden som energieffektiv teknik, förnybar energi och koldioxidminskande teknologier.
- - Prioritera tekniska lösningar som är både miljövänliga och socialt förankrade, med hänsyn till långsiktiga konsekvenser.
+## En större horisont
 
-2. **Rymdforskning och interplanetära möjligheter**
- - Främja ansvarsfulla och hållbara utforskningsinitiativ som förbereder mänskligheten för framtida interplanetära samarbeten och resursanvändning.
- - Utveckla etiska riktlinjer för eventuella framtida interaktioner med andra civilisationer och biosfärer.
+Den ursprungliga hållbarhetsstrategin hade ett kosmiskt perspektiv. Det får finnas kvar som en etisk horisont: mänsklig verksamhet bortom jorden väcker frågor om förorening, resurshushållning, möjliga biosfärer och ansvar inför det okända. Det är inte ett påstående om att andra civilisationer finns eller att rymdresurser kommer att lösa jordens problem. Jordens livsvillkor är här den praktiska politikens utgångspunkt.
 
-### Kosmisk integration: En hållbar mänsklighet i ett större sammanhang
-Fjärilspartiet erkänner vikten av att beakta vår plats i universum och att tillämpa hållbara och etiska principer även på kosmisk nivå. Vi förespråkar ett ansvarsfullt och utforskande förhållningssätt till vår galax och universum.
+## Kunskapsunderlag och öppna val
 
-**Målsättningar:**
-1. **Kosmisk medvetenhet**
- - Integrera perspektiv som sträcker sig bortom planetens gränser i hållbarhetsstrategin för att förbereda oss för framtida kontakter med andra former av liv.
- - Utveckla utbildningsprogram som främjar en kosmisk medvetenhet och ansvarstagande hos framtida generationer.
+- [IPBES, Nexus Assessment (2024)](https://www.ipbes.net/nexus-assessment): samband och avvägningar mellan klimat, natur, vatten, mat och hälsa.
+- [IPCC, AR6 Synthesis Report (2023)](https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/): klimatets vetenskapliga bakgrund.
 
-2. **Interplanetära etikramverk**
- - Upprätta etiska ramverk som styr mänsklighetens relation till kosmos och eventuella framtida utomjordiska relationer.
- - Säkerställa att mänskligheten upprätthåller en ansvarsfull hållning gentemot alla former av liv vi kan möta.
-
----
-
-## Sammanfattning och framtida steg
-Fjärilspartiets hållbarhetsstrategi sträcker sig över planetära, sociala, teknologiska och kosmiska områden. Genom att integrera ett systemiskt och holistiskt synsätt hoppas vi skapa en framtid där mänskligheten lever i harmoni med sin omgivning, både på och bortom jorden. Nästa steg inkluderar att förverkliga dessa mål genom nationella och internationella samarbeten, teknologiska innovationer och ett starkt engagemang för hållbara och rättvisa principer. 
-
-**Förslag på implementeringssteg:**
-- Etablera konkreta partnerskap med forskningsinstitut och internationella organisationer.
-- Utveckla utbildnings- och kommunikationsprogram för att öka medvetenhet och förståelse för en holistisk hållbarhet.
-- Främja politiska reformer som stödjer de mål och strategier som formulerats här.
-
+Dessa översikter stödjer problembeskrivningens allmänna utgångspunkter, inte varje föreslagen svensk åtgärd. Konkreta mål, styrmedel, kostnader och ansvar behöver fortfarande bedömas. Detta är ett förslag till sammanhållande policyorientering, inte ett antaget program.
