@@ -14,6 +14,9 @@ relaterade-dokument:
   - OPS-205 # Säkerhetsramverk
 ---
 
+> **Redaktionell läsanvisning (H8-E6, 2026-12-01):** Historisk tids- och verksamhetsplan från 2024. Inga första hundra dagar, piloter, registreringar eller medlemsdatabaser är förutsatta i nuvarande fröstadium. STR-200 beskriver den samlade politiska orienteringen; framtida organisation avgörs separat.
+
+
 # Konkreta Åtgärdsplaner  
 ## Fjärilspartiet - Genomförandestrategi
 

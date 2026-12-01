@@ -13,6 +13,9 @@ relaterade-dokument:
   - STR-208 # Ramverk för alternativa livsstilar
 ---
 
+> **Redaktionell läsanvisning (H8-E6, 2026-12-01):** Tidigare planeringsskiss från 2024. Den beskriver möjliga organisations- och samarbetsformer, inte etablerade relationer, valförberedelser eller rättsligt verifierade procedurer. STR-303 förtydligar rådighet; organisation och eventuellt grundande behandlas i H8-F.
+
+
 # Svenskt Politiskt Integrationsramverk
 ## Fjärilspartiet - Integrationsstrategi
 

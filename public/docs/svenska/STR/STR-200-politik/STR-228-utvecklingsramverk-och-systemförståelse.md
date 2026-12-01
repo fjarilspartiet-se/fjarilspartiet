@@ -13,6 +13,9 @@ relaterade-dokument:
   - STR-215 # Mystik och kontemplation
 ---
 
+> **Redaktionell läsanvisning (H8-E6, 2026-12-01):** Utvecklingsmodeller kan öppna perspektiv, men är inte fastställda hierarkier eller grund för rättigheter, inflytande eller bedömning av individers värde. Se STR-227 och STR-207; systemisk diagnos utgår från STR-213. Ingen viss utvecklingsväg förutsätts.
+
+
 ### Introduktion
 
 Fjärilspartiet använder flera ramverk för att förstå mänsklig och samhällelig utveckling, inklusive spiral dynamics och andra utvecklingspsykologiska modeller. Detta dokument beskriver hur vi tillämpar dessa insikter för att skapa inkluderande och effektiva lösningar.

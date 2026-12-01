@@ -2,7 +2,7 @@
 ---
 dokumentid: STR-304
 titel: Globalt konstitutionellt ramverk och etisk styrning
-version: 2.1
+version: 2.2
 status: Utkast för diskussion – omarbetning efter strukturell granskning
 senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
@@ -16,6 +16,9 @@ relaterade-dokument:
   - STR-306 # Global ekonomisk rättvisa och resursfördelning
   - STR-220 # Datasuveränitet och digital autonomi
   - OPS-400 # Internationella samarbetsmekanismer
+  - STR-200
+  - STR-503
+  - STR-505
 ---
 
 > **Redaktionell läsanvisning (H8-D, 2026-12-01):** Globala funktioner behöver egna legitima former för representation, ansvar och prövning. Att undvika en global omröstningsapp eller långa kedjor av sammanfattade preferenser innebär inte att global samordning kan legitimeras utan berördas inflytande. Pröva avtal, regional samordning, standarder och befintliga institutioner före nya befogenheter; ange efterlevnad, resurser och skydd mot maktmissbruk. Se STR-213 och STR-218. Textens globala finansierings- och rättighetsförslag är inte gällande rätt.
@@ -42,13 +45,13 @@ Ett globalt organ får inte tillskriva sig mandat bara genom att påstå sig rep
 
 ## 2. Vad vi tagit bort ur version 1.0
 
-**Direkt global röstning.** §2.3 i version 1.0 föreskrev direktröstning om globala policyer via DidiS och flytande demokrati på global nivå. Borttaget, av skälen i avsnitt 1. DidiS behåller sin roll på kommunal och regional nivå, där kanalen faktiskt bär.
+**Direkt global röstning.** §2.3 i version 1.0 föreskrev direktröstning om globala policyer via DidiS och flytande demokrati på global nivå. Borttaget, av skälen i avsnitt 1. DidiS är ett möjligt verktyg för avgränsade funktioner, inte en etablerad eller i sig legitim beslutsordning.
 
 **Globala folkomröstningar om konstitutionella principer.** Samma problem, förvärrat av att en enda global fråga med en enda formulering aggregerar bort just den variation som gör svaret meningsfullt.
 
 **Fastagsatta faser med årtal.** 2025–2030, 2030–2040, 2040–2050. Vi är förbi halva den första perioden och nästan inget i den har inträffat. Kalenderfaser förutsätter att förändringen driver sig själv. Ersatta av villkorade steg (avsnitt 12), enligt samma logik som STR-213.
 
-**Kosmisk etik och utomjordiska civilisationer.** Vi behåller det som är närliggande och verkligt – omloppsbanan som allmänning, rymdskrot, resursutvinning i rymden – och tar bort principer för kontakt med utomjordiskt liv. De kostar mer i trovärdighet än de tillför i vägledning, och den som avfärdar hela dokumentet på grund av dem har inte helt fel att göra det.
+**Kosmisk etik och utomjordiska civilisationer.** Vi behåller det som är närliggande och verkligt – omloppsbanan som allmänning, rymdskrot, resursutvinning i rymden – och tar bort principer för kontakt med utomjordiskt liv. De större existentiella frågorna hör hemma i etiska och utforskande texter som STR-400, inte i den aktuella institutionella designen.
 
 **"Blockchain-verifiering" som princip.** Kravet på verifierbar spårbarhet står kvar. Kravet på en särskild teknik gör det inte.
 
@@ -60,7 +63,7 @@ Ett globalt organ får inte tillskriva sig mandat bara genom att påstå sig rep
 
 En vanlig svaghet i visioner om global styrning är att listan över globala frågor växer tills den omfattar nästan allt. Vi behöver ett test som håller emot.
 
-**Testet:** en fråga hör hemma på global nivå bara om konsekvenserna av ett beslut i väsentlig grad bärs av människor som inte deltog i det, *och* ingen lägre nivå kan förhindra att de gör det.
+**Testet:** gemensamma globala funktioner kan behövas om konsekvenser eller kritiska beroenden överskrider lägre nivåers räckvidd eller kapacitet. Pröva avtal, horisontell samverkan, regionala lösningar, gemensamma standarder och stöd innan befogenheter överförs. Bedöm också legitimitet, rättigheter och samordningskostnad.
 
 Frågor som passerar testet: atmosfärens sammansättning och klimatet, pandemier och biologiska hot, havens tillstånd bortom nationella zoner, omloppsbanor och rymdskrot, kärnvapen, de mest kapabla AI-systemens utveckling, gränsöverskridande finansiell smitta, och den grundläggande fördelningen av resurser mellan världens delar.
 
@@ -70,7 +73,7 @@ Listan är avsiktligt kortare än i version 1.0. Ett globalt ramverk som gör f�
 
 ## 4. Fyra funktioner för en global nivå
 
-**Förvaltning av gemensamma allmänningar.** Atmosfär, hav bortom nationella zoner, djuphav, omloppsbanor, genetiska resurser, och grundläggande kunskap och digital infrastruktur. Här finns en verklig förvaltningsuppgift som ingen annan nivå kan bära, och intäkter från användningen av dessa allmänningar är en av få finansieringskällor som inte är beroende av enskilda staters välvilja.
+**Förvaltning av gemensamma allmänningar.** Atmosfär, hav bortom nationella zoner, djuphav, omloppsbanor, genetiska resurser, och grundläggande kunskap och digital infrastruktur. Här kan gemensamma förvaltningsuppgifter behövas. Intäkter från användning kan vara en finansieringsmöjlighet om legitima regler, faktisk efterlevnad och intäktsförvaltning finns.
 
 **Protokoll och miniminivåer.** Standarder som gör att system hänger ihop över gränser, och golv under vilka ingen får falla: kroppslig integritet, skydd mot förtryck och exploatering, grundläggande försörjning. Protokollnivån behöver inte hög upplösning nedifrån för att fungera – det är dess styrka.
 
@@ -98,7 +101,7 @@ Vi behåller version 1.0:s uppdelning, som håller.
 
 **Kulturella uttryck** – språk, seder, konstnärliga traditioner, styrningsmodeller, sociala praktiker – förblir autonoma inom det golvet.
 
-Vad vi lägger till är en ärlighet om vem som formulerat golvet. De universella rättigheter vi lutar oss mot bär en historia och en geografi. Att säga att de ändå ska gälla överallt är ett värdeval, inte en neutral observation, och vi gör det valet med öppna ögon: vi tror att skyddet mot att bli torterad, såld eller tystad är giltigt oavsett var det formulerades. Men vi låtsas inte att det är ett tekniskt konstaterande, och vi räknar med att den som utsätts för golvets tillämpning kommer att uppleva den som utifrån kommande. Det är ett skäl att hålla golvet lågt och smalt, inte att avstå från det.
+Vad vi lägger till är en ärlighet om vem som formulerat golvet. De universella rättigheter vi lutar oss mot bär en historia och en geografi. Att säga att de ändå ska gälla överallt är ett värdeval, inte en neutral observation, och vi gör det valet med öppna ögon: vi tror att skyddet mot att bli torterad, såld eller tystad är giltigt oavsett var det formulerades. Men vi låtsas inte att det är ett tekniskt konstaterande, och vi behöver ta på allvar hur de berörda förstår och påverkar tillämpningen. Det är ett skäl att avgränsa det gemensamma ansvaret utan att undergräva skyddet.
 
 ## 7. Mental suveränitet
 
@@ -108,13 +111,13 @@ Detta avsnitt behålls i sak från version 1.0, eftersom det handlar om verkliga
 
 **Rättigheterna:** kognitiv frihet (tankefrihet utan övervakning, kontroll över egna neurala data), informationell självbestämmanderätt (kontroll över insamling och användning av persondata, insyn i algoritmiska system som påverkar en), och neurala rättigheter (informerat samtycke som krav för neurala gränssnitt, förbud mot tvingande neuroteknik).
 
-**Skyddet:** juridiskt genom konstitutionellt skydd och strikt ansvar för kränkningar; tekniskt genom decentraliserade identitets- och datasystem; och genom utbildning i vad som faktiskt påverkar en.
+**Skyddet:** juridiskt genom konstitutionellt skydd och strikt ansvar för kränkningar; tekniskt genom lämplig dataminimering, säkerhet och ändamålsbegränsning (centraliserad eller distribuerad teknik måste bedömas efter funktion); och genom utbildning i vad som faktiskt påverkar en.
 
-Detta hör till de få områden där ett globalt golv är både angeläget och realistiskt, eftersom teknikerna utvecklas i ett fåtal jurisdiktioner och sprids överallt. Ett förbud som gäller i tio länder är verkningsfullt om de tio är där systemen byggs.
+Gränsöverskridande utveckling och spridning kan motivera gemensamma skydd, men räckvidd och efterlevnad behöver utredas. Se STR-220, STR-503 och STR-505.
 
 ## 8. Global AUBI och gemensamma allmänningar
 
-Intäkter från användningen av globala allmänningar – utsläppsutrymme, havsresurser, omloppsbanor, resursutvinning – kan finansiera en global grundtrygghet, med belopp anpassade efter lokala levnadskostnader och lokalt utformade utbetalningsvägar.
+Intäkter från användningen av globala allmänningar är en möjlig finansieringskälla för gemensamma uppgifter, inklusive grundtrygghet. Intäkternas storlek, variation, fördelning, verklig köpkraft och tjänstekapacitet behöver prövas. Ingen finansierad global basinkomst är fastställd; STR-306 behandlar alternativ och begränsningar.
 
 Vi behåller förslaget och skärper redovisningen av vad som är osäkert. Finansieringen förutsätter att någon kan ta ut avgifter av dem som använder allmänningarna, vilket förutsätter det som avsnitt 9 handlar om. Automatiseringsskatter och globala transaktionsskatter förutsätter dessutom att tillräckligt många jurisdiktioner deltar för att undvikande inte ska vara lönsamt.
 
@@ -124,7 +127,7 @@ Det gör inte förslaget fel. Det gör det beroende av en förutsättning vi int
 
 Detta är det svagaste ledet i vår globala politik, och vi lyfter fram det i stället för att låta det ligga i fotnoterna.
 
-Varje bindande globalt arrangemang förutsätter att någon kan påföra kostnader på den som inte deltar. Version 1.0 beskrev vad ramverket skulle innehålla och hur det skulle spridas genom förebilder och frivilliga allianser, men förklarade aldrig varför en tillräckligt mäktig koalition skulle bildas, hålla ihop över tid, och vara villig att bära kostnaden för att verkställa mot en motsträvig stormakt. Den koalitionen antogs. Den förklarades inte.
+Bindande globala arrangemang behöver trovärdig efterlevnad bland dem som omfattas. Det kan bygga på ömsesidiga nyttor, förtroende, verifiering, tvistlösning och i vissa fall lagenliga konsekvenser. Utanförstående och avtalsbrott är skilda frågor. Version 1.0 beskrev vad ramverket skulle innehålla och hur det skulle spridas genom förebilder och frivilliga allianser, men förklarade aldrig varför en tillräckligt mäktig koalition skulle bildas, hålla ihop över tid, och vara villig att bära kostnaden för att verkställa mot en motsträvig stormakt. Den koalitionen antogs. Den förklarades inte.
 
 Vi ser tre hederliga hållningar, och vi tar inte ännu ställning mellan dem:
 
@@ -134,7 +137,7 @@ Vi ser tre hederliga hållningar, och vi tar inte ännu ställning mellan dem:
 
 **Ingen verkställighet ännu.** Vi erkänner att ramverket beskriver vad som borde gälla när en koalition finns, och att vårt arbete tills dess är att bidra till att den bildas. Fördel: ärligt. Nackdel: det gör dokumentet till en beskrivning av ett mål snarare än en väg dit.
 
-Vår nuvarande bedömning lutar mot en kombination av de två första för de frågor där de fungerar, och den tredje hållningen som ärlig beskrivning av läget i övrigt. Men vi har inte en teori för hur koalitionen bildas, och det är en verklig lucka. Den som vill kritisera vår globala politik bör börja här.
+De tre hållningarna är möjliga analysalternativ. Frivilligt efterlevda åtaganden kan också ha betydelse. Vilken kombination som är rimlig beror på funktion, legitimitet och faktiska följder. Men vi har inte en teori för hur koalitionen bildas, och det är en verklig lucka. Den som vill kritisera vår globala politik bör börja här.
 
 ## 10. Legitimitet kan inte härledas ur struktur
 
@@ -186,9 +189,8 @@ Version 1.0:s beskrivning av parallella globala demokratiska strukturer som "eta
 
 STR-218 bär den funktionella subsidiaritetsprincipen; avsnitt 5 behandlar dess globala tillämpning. STR-250 behandlar demokratisk legitimitet. STR-218 bär kanaluppdelningen; avsnitt 1 och 4 är dess globala konsekvens. STR-213 bär övergångsteorin; avsnitt 12 följer dess villkorade logik.
 
-STR-301, STR-303, STR-305 och STR-306 behöver samma omarbetning. STR-306:s globala ekonomiska demokratiråd behöver egen prövning av mandat, representation och ansvar. STR-011 v3.1 är den nyare internationella orienteringen; konkreta institutioner är öppna frågor.
+STR-301 är historiskt. STR-303 bär rådighet, STR-305 fred och STR-306 global ekonomi. STR-011 v3.2 bär den internationella visionen. STR-200 ger den samlade orienteringen; konkreta institutioner, mandat och finansiering är öppna frågor.
 
 ---
 
-**Dokumentstatus:** Utkast för diskussion. Ersätter version 1.0 i sin helhet.
-**Nästa steg:** OPS-105 (DidiS), därefter STR-306 och STR-011.
+**Dokumentstatus:** Utkast för diskussion. Version 2.2 synkroniserar tidigare version 2.1 med H8-D–E6. Legitimitet och koalitionsbildning är ännu öppna frågor.

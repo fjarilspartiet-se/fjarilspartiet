@@ -149,6 +149,10 @@
   },
   "featured": [
     "STR-101",
+    "STR-200",
+    "STR-107",
+    "STR-212",
+    "STR-303",
     "STR-001",
     "STR-103",
     "STR-104",
@@ -251,7 +255,7 @@
     },
     "STR-011": {
       "function": "Filosofi och vision",
-      "note": "Internationell vision, inte beslutad eller pågående verksamhet. Den nya övergripande styrningsarkitekturen (STR-213) utgår från minsta tillräckliga samordning, legitimt mandat, skydd och faktisk verkställighet. GGF och andra ramverk är självständiga inspirations- och prövningskällor."
+      "note": "Riktad konsistensrevision i H8-E6. Syfte och huvudsaklig struktur bevarade; demokrati, verkställighet, rådighet och ekonomiska hänvisningar samordnade med nyare underlag."
     },
     "STR-102": {
       "function": "Utforskande filosofi",
@@ -485,8 +489,8 @@
       "note": "Texten dokumenterar en tidigare idé om svensk GGF-implementering. Fjärilspartiet är ett självständigt initiativ, inte en nationell gren med uppdrag att genomföra GGF. Ramverken kan inspirera och prövas ömsesidigt, inte överföras automatiskt. Tidslinjer, piloter och resultat i denna text är äldre förslag och scenarier, inte pågående verksamhet. Se STR-011 och STR-213."
     },
     "STR-304": {
-      "note": "Globala funktioner behöver egna legitima former för representation, ansvar och prövning. Att undvika en global omröstningsapp eller långa kedjor av sammanfattade preferenser innebär inte att global samordning kan legitimeras utan berördas inflytande. Pröva avtal, regional samordning, standarder och befintliga institutioner före nya befogenheter; ange efterlevnad, resurser och skydd mot maktmissbruk. Se STR-213 och STR-218. Textens globala finansierings- och rättighetsförslag är inte gällande rätt.",
-      "knowledgeStatus": "Normativt ramverk och öppna institutionella frågor; inte validerat"
+      "knowledgeStatus": "Normativt ramverk och öppna institutionella frågor; inte validerat",
+      "note": "Riktad konsistensrevision i H8-E6. Syfte och huvudsaklig struktur bevarade; demokrati, verkställighet, rådighet och ekonomiska hänvisningar samordnade med nyare underlag."
     },
     "STR-210": {
       "note": "Barn och ungas perspektiv har ett värde här och nu; deltagandeformer ska vara frivilliga, åldersanpassade och skydda integritet. Att lyssna på barn innebär inte automatiskt att en viss panel, röstregel eller digital identitet får beslutanderätt. Se STR-250. Tidigare mekanismer och juridiska förslag behöver separat prövning."
@@ -566,11 +570,16 @@
       "successor": "STR-246"
     },
     "STR-212": {
-      "note": "Resursdistinktionen bevaras som analytiskt stöd till STR-246. Rikligt är inte gränslöst: energi och beräkning har materiella och ekologiska kostnader. Omsorgens närvaro och tid har egenvärde, även när administration och vissa andra uppgifter kan effektiviseras. Effektivisering kan frigöra omsorgstid men garanterar inte lägre totala utgifter eller en viss framtida kostnadsandel.",
+      "function": "Analytisk fördjupning – olika slags knapphet",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Konceptuell distinktion, mekanismer och öppna empiriska frågor",
       "relatedReading": [
-        "STR-246"
-      ],
-      "knowledgeStatus": "Analytiska distinktioner och hypoteser; ej nyvaliderade"
+        "STR-246",
+        "STR-107",
+        "STR-306",
+        "STR-304",
+        "STR-400"
+      ]
     },
     "STR-230": {
       "note": "Äldre illustrativ text om värdeskapande. De beskrivna KMSI-effekterna och ekonomiska följderna är möjligheter, inte uppmätta effekter. Värdeskapande behöver inte vara en förutsättning för trygghet. Se STR-231, STR-238, STR-206 och STR-245.",
@@ -1050,12 +1059,15 @@
       "successor": "STR-303"
     },
     "STR-303": {
-      "note": "Rådighetstrappan är användbar som skillnad mellan eget arbete, inflytande och behörigt mandat, inte som en linjär expansionsplan. Initiativet har en aktiv grundare och inget kommunalt mandat. Flera AI-modeller är inte oberoende bekräftelse; se STR-251. Äldre fallbeskrivningar har inte nyvaliderats. STR-110 kräver inte pilot för varje åtgärd.",
-      "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
+      "function": "Fördjupning – rådighet och självständig samverkan",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ och institutionell orientering; äldre exempel ej nyverifierade",
       "relatedReading": [
-        "STR-251",
-        "STR-110",
-        "STR-306"
+        "STR-200",
+        "STR-101",
+        "STR-304",
+        "STR-306",
+        "STR-305"
       ]
     },
     "OPS-300": {
@@ -1085,6 +1097,51 @@
         "STR-505",
         "STR-251"
       ]
+    },
+    "STR-200": {
+      "function": "Samlad politisk orientering",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ syntes, illustrativa hypoteser och öppna beslut; inte verifierat reformprogram",
+      "relatedReading": [
+        "STR-101",
+        "STR-213",
+        "STR-107",
+        "STR-212",
+        "STR-303"
+      ]
+    },
+    "STR-107": {
+      "function": "Fördjupning – återkoppling och resursfrigörelse",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Konceptuell modell och hypotetiska räkneexempel, inte skattade effekter",
+      "relatedReading": [
+        "STR-200",
+        "STR-246",
+        "STR-212",
+        "STR-400",
+        "STR-401"
+      ]
+    },
+    "STR-100": {
+      "note": "Detta är en tidig idéskiss, inte en parallell grund. STR-101 bär det nya grundförslaget, STR-200 den samlade politiska orienteringen och STR-110 den proportionerliga lärandemetoden. Teknik, barnråd och pilotprogram är inte generella förutsättningar.",
+      "editorialStatus": "historiskt",
+      "successor": "STR-101",
+      "knowledgeStatus": "Historisk designskiss; inte aktuell plan eller genomförd verksamhet"
+    },
+    "STR-228": {
+      "note": "Utvecklingsmodeller kan öppna perspektiv, men är inte fastställda hierarkier eller grund för rättigheter, inflytande eller bedömning av individers värde. Se STR-227 och STR-207; systemisk diagnos utgår från STR-213. Ingen viss utvecklingsväg förutsätts."
+    },
+    "TAK-102": {
+      "note": "Tidigare planeringsskiss från 2024. Den beskriver möjliga organisations- och samarbetsformer, inte etablerade relationer, valförberedelser eller rättsligt verifierade procedurer. STR-303 förtydligar rådighet; organisation och eventuellt grundande behandlas i H8-F.",
+      "editorialStatus": "historiskt",
+      "successor": "STR-303",
+      "knowledgeStatus": "Historisk designskiss; inte aktuell plan eller genomförd verksamhet"
+    },
+    "OPS-201": {
+      "note": "Historisk tids- och verksamhetsplan från 2024. Inga första hundra dagar, piloter, registreringar eller medlemsdatabaser är förutsatta i nuvarande fröstadium. STR-200 beskriver den samlade politiska orienteringen; framtida organisation avgörs separat.",
+      "editorialStatus": "historiskt",
+      "successor": "STR-200",
+      "knowledgeStatus": "Historisk designskiss; inte aktuell plan eller genomförd verksamhet"
     }
   }
 }

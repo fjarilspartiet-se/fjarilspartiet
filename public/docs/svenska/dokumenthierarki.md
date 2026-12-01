@@ -12,19 +12,19 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-009 – Individens utveckling och självförverkligande i ett transformativt samhälle
 - STR-010 – Internationell integration och global enhetsstrategi (historiskt)
 - STR-011 – Internationell integration och global samverkan (utkast)
-- STR-100 – Inledande skiss av grundläggande ramverk
+- STR-100 – Inledande skiss av grundläggande ramverk (historiskt)
 - STR-101 – Förslag till gemensam grund – inför Fjärilspartiets möjliga grundande (utkast)
 - STR-102 – Bas i p(∞)=1
 - STR-103 – Etik för jämvikt och sammanlänkning (utkast)
 - STR-104 – Fjärilsramverket – metamorfos och korspollinering (utkast)
 - STR-105 – Bortom symboler (historiskt)
 - STR-106 – Vanliga frågor om bortom symboler (historiskt)
-- STR-107 – Regenerativa system och metoder
+- STR-107 – Regenerativa samband – från möjlighet till verklig resursfrigörelse (utkast)
 - STR-110 – Adaptiv styrningsmodell (ASM) – att pröva, lära och ompröva (utkast)
 
 ### STR-200 – Politiska strategier
 
-- STR-200 – Politisk strategi
+- STR-200 – Politisk helhet – från värderingar till möjliga reformer (utkast)
 - STR-201 – Adaptivt skatteramverk (historiskt)
 - STR-202 – Svenskt adaptivt skatteramverk (historiskt)
 - STR-203 – Adaptiv universell basinkomst (AUBI) – en möjlig reformmodell (utkast)
@@ -81,7 +81,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 
 - STR-301 – Internationell strategi (historiskt)
 - STR-302 – Individuell autonomi och utvecklingsmöjligheter som universell rättighet
-- STR-303 – Konkreta vägar till global påverkan (utkast)
+- STR-303 – Rådighet och möjliga vägar till global samverkan (utkast)
 - STR-304 – Globalt konstitutionellt ramverk och etisk styrning (utkast)
 - STR-305 – Fred, konfliktförebyggande och rättvis samverkan (utkast)
 - STR-306 – Global ekonomisk rättvisa och gemensamma resurser (utkast)
@@ -108,7 +108,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 ### TAK-100 – Organisation
 
 - TAK-101 – Juridiskt ramverk
-- TAK-102 – Svenskt politiskt integrationsramverk
+- TAK-102 – Svenskt politiskt integrationsramverk (historiskt)
 - TAK-103 – Finansiellt ramverk
 - TAK-104 – Kvalitetssäkringsramverk
 - TAK-105 – Intern demokrati och hybridstyrning
@@ -158,7 +158,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 
 ### OPS-200 – Riktlinjer
 
-- OPS-201 – Konkreta åtgärdsplaner
+- OPS-201 – Konkreta åtgärdsplaner (historiskt)
 - OPS-202 – Kommunikationsstrategi
 - OPS-203 – Extern kommunikation om individuell autonomi och utvecklingsmöjligheter
 - OPS-204 – Symbolriktlinjer

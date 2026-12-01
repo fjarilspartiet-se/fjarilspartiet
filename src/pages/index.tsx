@@ -51,7 +51,7 @@ export default function Home() {
       <div className="fp-split"><div><p>Idéerna här är inte ett demokratiskt antaget program. En framtida gemensam grund, organisation och politik får formas av de människor som väljer att delta. Det är också möjligt att idéer får liv i andra sammanhang.</p><div className="fp-actions"><Action href="/om-oss">Om initiativet</Action><Action href="/bli-medlem" secondary>Kontakt och medskapande</Action></div></div><div className="fp-aside"><h3>Metamorfosen pågår</h3><p>Vad har förändrats i idéarbetet, och varför?</p><TextLink href="/blogg/ett-fro-till-ett-parti">Ett frö till ett parti – och en öppen framtid</TextLink></div></div>
     </Section>
     <Section title="Fortsätt där du är nyfiken">
-      <div className="fp-grid fp-grid-three"><TopicCard title="Ditt eget manifest" href="/manifest"><p>Utforska dina egna värderingar och din samhällsvision. Texten behöver inte delas med någon.</p></TopicCard><TopicCard title="Idébiblioteket" href="/dokument"><p>Fördjupning, idéhistorik, öppna frågor och förslag till gemensam grund.</p></TopicCard><TopicCard title="Utforska vidare" href="/utforska"><p>Blogg, systemkartor och fristående resurser, på dina egna villkor.</p></TopicCard></div>
+      <div className="fp-grid fp-grid-three"><TopicCard title="Ditt eget manifest" href="/manifest"><p>Utforska dina egna värderingar och din samhällsvision. Texten behöver inte delas med någon.</p></TopicCard><TopicCard title="Idébiblioteket" href="/dokument"><p>Fördjupning, idéhistorik, öppna frågor och förslag till gemensam grund.</p></TopicCard><TopicCard title="Utforska vidare" href="/utforska"><p>Blogg, samhällssamband och fristående resurser, på dina egna villkor.</p></TopicCard></div>
     </Section>
   </EditorialPage>;
 }

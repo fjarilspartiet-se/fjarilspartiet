@@ -1,122 +1,66 @@
 # STR-107
 ---
 dokumentid: STR-107
-titel: Regenerativa system och metoder
-version: 1.0
-senast-uppdaterad: 2025-02-24
+titel: Regenerativa samband – från möjlighet till verklig resursfrigörelse
+version: 2.0
+status: Utkast för diskussion – samlad konsolidering H8-E6
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och visionär
+roll: Grundare
+ersätter: 1.0
 relaterade-dokument:
-  - STR-203 # Adaptiv universell basinkomst (AUBI)
-  - STR-401 # En blomstrande framtid - lokal motståndskraft
-  - STR-402 # Klimatresiliens och biologisk mångfald
-  - STR-213 # Styrningens evolution
+  - STR-200
+  - STR-246
+  - STR-212
+  - STR-400
+  - STR-401
+  - STR-213
+  - STR-110
+  - STR-245
+  - STR-243
 ---
 
-## Introduktion
+# Regenerativa samband – från möjlighet till verklig resursfrigörelse
 
-Detta dokument presenterar Fjärilspartiets syn på och strategi för regenerativa system och metoder som ett centralt verktyg för samhällsförnyelse. Regenerativa system går bortom hållbarhet genom att aktivt återuppbygga och förstärka de resurser de använder, vilket skapar positiva spiraler av förbättring och utveckling.
+Att minska problem som ständigt återkommer kan frigöra något som tidigare gick åt till att hantera dem. Tid kan bli tillgänglig för omsorg, pengar till andra uppgifter och natur till återhämtning. Det är en viktig möjlighet, men inget löfte om att alla goda åtgärder betalar sig själva.
 
-## Grundprinciper för regenerativa system
+## 1. Tre skilda uppgifter
 
-### 1. Positiva återkopplingsloopar
-- System designade för att generera mer resurser än de förbrukar
-- Självförstärkande positiva effekter
-- Naturlig tillväxt och utveckling
-- Integration med naturliga system och cykler
+Lindra det som redan gör ont. Förebygg problem som kan undvikas. Skapa goda livsvillkor och ekologiska förutsättningar som har värde i sig. Ingen uppgift är generellt överordnad de andra. Ett barn behöver stöd i dag, även om en reform av skolan skulle förbättra framtida förutsättningar. En skadad livsmiljö kan behöva vila i stället för ytterligare ingrepp.
 
-### 2. Mångfald och resiliens
-- Främjande av biologisk och social mångfald
-- Redundans och diversifiering av lösningar
-- Adaptiv kapacitet och motståndskraft
-- Lokala variationer och anpassningar
+Regenerering betyder här möjlig återhämtning eller förbättrad förmåga över tid, inte ständig tillväxt. Det finns ingen allmän princip om att ett system kan skapa mer av varje resurs än det förbrukar. Materiella flöden behöver energi och insatsvaror, ekosystem har gränser och mänsklig uppmärksamhet är begränsad. STR-212 beskriver olika slags knapphet. Att kunskap kan delas utan att förbrukas innebär inte att varje resurs är sådan.
 
-### 3. Systemisk integration
-- Sammankoppling av olika systemnivåer
-- Synergier mellan sociala och ekologiska system
-- Balans mellan effektivitet och resiliens
-- Holistisk systemdesign
+## 2. Vad som gör en kedja till en återkoppling
 
-## Tillämpningsområden
+En kedja är exempelvis bättre boendestabilitet → färre avbrott i stöd → mindre tid till att återskapa kontakten. Den blir en positiv återkoppling om den frigjorda tiden verkligen används på ett sätt som ytterligare förbättrar boendestabilitet eller kontinuitet, och om denna nya förbättring uppstår. Det kräver en faktisk mekanism och ansvarig aktör. Frigjord tid kan också väljas till vila, vilket kan vara värdefullt utan att återkopplingen fortsätter.
 
-### 1. Ekonomiska system
-- AUBI som regenerativt välfärdssystem
-- Cirkulär ekonomi och resursåtervinning
-- Lokala ekonomiska kretslopp
-- Investeringar i naturkapital
+Självförstärkande förlopp kan vara destruktiva: utebliven hjälp kan ge ökade behov och därmed ännu mindre kapacitet för tidig hjälp. Dämpande återkopplingar kan vara värdefulla, till exempel gränser som skyddar natur eller hindrar maktkoncentration. Positiv och negativ återkoppling är beskrivningar av dynamik, inte moraliska omdömen.
 
-### 2. Matproduktion och jordbruk
-- Regenerativt jordbruk och permakultur
-- Urbana matskogar och stadsodling
-- Lokala matsystem och direkthandel
-- Komposteringssystem och näringscykler
+## 3. Ett proportionerligt sätt att pröva en möjlig synergi
 
-### 3. Energisystem
-- Förnybar energiproduktion
-- Energilagring och smart distribution
-- Mikroxät och energigemenskaper
-- Energieffektivisering och återvinning
+| Uppgift | Fråga |
+|---|---|
+| Behov och baslinje | Vad skulle hända utan åtgärden? Vilket problem eller värde står i centrum? |
+| Mekanism | Vilka länkar i kedjan antas påverkas? Kan något annat förklara utfallet? |
+| Resurs | Vad används och vad kan faktiskt frigöras: pengar, tid, kompetens, energi, material eller ekologiskt utrymme? |
+| Mottagare | Vem får nyttan, vem betalar och har den frigjorda resursen rätt plats, tid och kvalitet? |
+| Motverkande samband | Vilka risker, nya behov, trösklar, återstudseffekter eller övervältringar kan uppstå? |
+| Nästa beslut | Vilka observationer motiverar fortsatt användning, ändring eller avstående? Vem har mandat? |
 
-### 4. Sociala system
-- Stärkta lokalsamhällen och grannskap
-- Kunskapsdelning och mentorskap
-- Kulturell utveckling och kreativitet
-- Demokratiskt deltagande och engagemang
+Prövningen kan vara ett kort resonemang eller en mer omfattande analys beroende på konsekvenserna. Befintlig kunskap kan räcka. För irreversibla ingrepp krävs förhandsprövning; lärande efter skadan är inte ett tillräckligt skydd. STR-110 ger metodstöd. STR-246 bär ekonomiska beräkningsfrågor.
 
-### 5. Utbildning och lärande
-- Livslångt lärande och utveckling
-- Erfarenhetsbaserad kunskapsöverföring
-- Integration av teori och praktik
-- Systemiskt tänkande och komplexitetsförståelse
+## 4. Samverkande men självständiga områden
 
-## Implementeringsstrategier
+De tidigare idéerna om AUBI, cirkularitet, lokala kretslopp, matskogar, regenerativ odling, energigemenskaper, utbildning, kultur och demokratiskt deltagande finns kvar i sina respektive policyunderlag. De kan komplettera varandra, men behöver inte införas som ett paket. Öppen kunskap, reparation och underhåll kan också ha värde utan ny organisation. Tekniska verktyg och AI får stödja verksamheter där de fungerar; mer datainsamling eller automation är inte ett mått på regenerering.
 
-### 1. Pilotprojekt och experiment
-- Testning i mindre skala
-- Utvärdering och anpassning
-- Dokumentation och kunskapsdelning
-- Skalning av framgångsrika modeller
+### Hypotetisk resursbokföring
 
-### 2. Policyutveckling
-- Stödjande regelverk och incitament
-- Integration i samhällsplanering
-- Resursmobilisering och finansiering
-- Långsiktig strategisk planering
+En åtgärd kostar 10 enheter under samma period som de antagna effekterna. Den kan undvika kostnader motsvarande 15, men endast 4 kan faktiskt sänka utgifterna i perioden. Nettobudgeteffekten är då −6 (4 − 10). Åtgärden kan ändå vara värdefull. Om regionen får de 4 medan kommunen betalar de 10 är det regionens utgifter som minskar, inte kommunens; gemensam finansiering skulle kräva ett verkligt beslut. Exemplet är detsamma som i STR-246 och ska inte adderas som en andra vinst.
 
-### 3. Kunskapsutveckling
-- Forskning och innovation
-- Praktisk erfarenhetsuppbyggnad
-- Internationellt kunskapsutbyte
-- Systematisk dokumentation
+Om en förändring i stället frigör 6 arbetstimmar kan till exempel 2 användas för kortare kö, 2 för bättre kontinuitet och 2 för återhämtning. Dessa användningar är illustrativa. De 6 timmarna får inte samtidigt räknas som borttagen bemanning eller tre separata nyttor om 6 timmar vardera. Ny efterfrågan, fasta kostnader, kompetens och omställning påverkar om utrymmet faktiskt uppstår.
 
-## Mätning och utvärdering
+## 5. När ett samband inte håller
 
-### 1. Regenerativa indikatorer
-- Ekosystemhälsa och biodiversitet
-- Social sammanhållning och välmående
-- Ekonomisk resiliens och fördelning
-- Kulturell utveckling och kreativitet
+Om ett antaget samband uteblir ska det kunna korrigeras utan att hela visionen överges. Om förebyggande arbete först synliggör fler behov, är det inte nödvändigtvis ett misslyckande. Om en förbättring bara flyttar en skada till en annan plats, grupp eller tid har den inte säkert minskat den totala skadan. En effektivare resursanvändning kan följas av ökad konsumtion. Följ relevanta följder och var beredd att ompröva både medel och antaganden. Det finns inget här fastställt empiriskt mått på den regenerativa potentialen för svensk ekonomi.
 
-### 2. Systemeffekter
-- Direkta och indirekta effekter
-- Långsiktiga konsekvenser
-- Oavsiktliga följdeffekter
-- Systemiska synergier
-
-## Framtidsutveckling
-
-### 1. Teknologisk integration
-- AI och automatisering för regenerativa system
-- Digital övervakning och optimering
-- Smart systemintegration
-- Teknologisk demokratisering
-
-### 2. Skalning och spridning
-- Från lokalt till globalt
-- Kunskapsöverföring och anpassning
-- Institutionell utveckling
-- Internationellt samarbete
-
-## Slutsats
-
-Regenerativa system och metoder utgör en central del av Fjärilspartiets vision om samhällsförnyelse. Genom att aktivt främja och implementera regenerativa lösningar kan vi skapa positiva utvecklingsspiraler som stärker både människor och miljö. Detta kräver långsiktigt tänkande, systemförståelse och aktivt engagemang på alla nivåer i samhället.
+Omsorg om helheten kan även vara att inte optimera mer. Frigjord tid får bli fri tid, och frigjord natur får förbli natur.

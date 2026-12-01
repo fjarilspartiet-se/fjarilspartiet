@@ -14,6 +14,9 @@ relaterade-dokument:
   - OPS-101 # Partiets operations plattform - skiss
 ---
 
+> **Redaktionell läsanvisning (H8-E6, 2026-12-01):** Detta är en tidig idéskiss, inte en parallell grund. STR-101 bär det nya grundförslaget, STR-200 den samlade politiska orienteringen och STR-110 den proportionerliga lärandemetoden. Teknik, barnråd och pilotprogram är inte generella förutsättningar.
+
+
 **Tankar om hur ett "övergångsfokuserat parti" kan se ut:**
 
 **Grundläggande ramverk**  
