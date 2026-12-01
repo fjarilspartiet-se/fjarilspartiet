@@ -1,57 +1,50 @@
 ---
-title: "Pollinerare, inte bulldozer — vår fjäril bland Sveriges blompartier"
-description: "Nästan alla partier bär en blomma. Vi är en fjäril — och vill verka som en pollinerare som hjälper hela ängen att blomstra. Dessutom: var med och forma vår logotyp."
+title: "Pollinerare, inte bulldozer – vår fjäril bland Sveriges blompartier"
+description: "Fjärilen bär pollen mellan blommorna. Vad skulle ömsesidigt lärande kunna betyda i svensk politik – och för Fjärilspartiets egen framtid?"
 date: "2026-06-01"
 author: "Fjärilspartiet"
 tags: ["fjärilen", "strategi", "logotyp", "medskapande"]
 featured: false
 ---
 
-I vårt tidigare inlägg utforskade vi fjärilens visdom: hur subtilitet, nyfikenhet och tusen små vingslag kan förändra ett landskap mer genomgripande än någon bulldozer. Idag vill vi bjuda in dig att ta ett steg tillbaka och se på hela ängen.
+*Reviderad den 1 december 2026. Texten beskriver en ambition för initiativet, inte en redan etablerad partiorganisation.*
 
-Lägg märke till något: nästan alla partier i Sveriges riksdag bär en blomma i sin symbol. Socialdemokraternas röda ros. Centerns fyrklöver. Miljöpartiets maskros. Vänsterns nejlika. Sverigedemokraternas blåsippa. En hel äng av politiska identiteter, var och en med sin egen färg, form och doft.
+I [ett tidigare inlägg](/blogg/forandra-pa-fjarilars-vis) utforskade jag fjärilens visdom: hur subtilitet, nyfikenhet och tusen små vingslag kan förändra ett landskap. Idag vill jag bjuda in dig att se på hela ängen.
 
-Buketten har till och med tunnats ut med åren. Både Liberalerna och Kristdemokraterna har bytt sina blommor — blåklinten och vitsippan — mot en avskalad bokstav. Och Moderaterna, ensam bland riksdagspartierna, har aldrig burit någon blomma alls; bara ett blått M.
+Flera svenska partier bär en blomma eller en växt i sin symbol. Rosor, klöver, maskrosor och nejlikor. En äng av politiska identiteter, var och en med sin egen färg, form och doft.
 
-Och så finns vi. En fjäril.
+Och så finns idén om en fjäril.
 
-Det är lätt att missta fjärilen för ännu en aktör som vill synas, ännu en blomma som vill vara vackrast. Men en fjäril är ingen blomma. Den rotar sig inte på en enda plats. Den försöker inte växa sig större än sina grannar. Den gör något annat — något som hela ängen behöver.
+Det är lätt att missta fjärilen för ännu en aktör som vill synas, ännu en blomma som vill vara vackrast. Men en fjäril är ingen blomma. Den förflyttar sig mellan dem. Den möter olika delar av ängen och bär något med sig från varje möte.
 
-## En bärare av pollen, inte av programförklaringar
+## Att både ge och ta emot pollen
 
-Fjärilens kraft ligger inte i att konkurrera med blommorna om näring, utan i att förflytta sig mellan dem. Den dricker nektar från en, bär med sig pollen till nästa, och utan att någonsin försöka ta över bidrar den till att hela ängen blir rikare, mer motståndskraftig, mer levande.
+Jag skulle vilja att Fjärilspartiet kunde verka på ett liknande sätt i svensk politik. Inte bara genom att föra ut egna idéer, utan genom att lyssna efter sådant som andra redan har förstått.
 
-Så vill vi verka i svensk politik. Inte som ännu ett parti som skriker högst eller håller hårdast i sin egen färg, utan som en pollinerare — en som bär idéer, insikter och praktiska lösningar mellan partier, mellan människor, mellan olika sätt att se världen.
+I olika politiska traditioner finns värdefulla erfarenheter av frihet, gemensamt ansvar, trygghet, kontinuitet, naturens betydelse och människors möjlighet att forma sin vardag. De behöver inte alltid kunna förenas, men de förtjänar att mötas utan att först avfärdas på grund av vilken blomma de kommer ifrån.
 
-Vårt mål är inte att alla ska bli fjärilspartister. Vårt mål är att hela det demokratiska ekosystemet ska bli bättre på att upptäcka problem i tid, bättre på att pröva lösningar i liten skala, och bättre på att sprida det som faktiskt fungerar — oavsett vilken blomma som från början bar fröet.
+Korspollinering handlar också om att våga låta sig förändras. Om en idé från ett annat parti visar sig vara bättre än en idé i Fjärilspartiets bibliotek, hoppas jag att den får förändra biblioteket. Och om en tanke härifrån får liv någon annanstans behöver det inte stå Fjärilspartiet på den.
 
-Det är därför vår devis är: *Hjälper Sverige att blomstra.* Inte "hjälper Fjärilspartiet att blomstra". Utan Sverige. Hela ängen.
+Det är därför devisen är: *Hjälper Sverige att blomstra.* Inte "hjälper Fjärilspartiet att blomstra". Utan Sverige. Hela ängen.
 
-## En logotyp som inte är färdig — och det är meningen
+Det utesluter inte att ett framtida parti behöver ta ställning, stå upp för rättigheter och ibland vara i tydlig opposition. En fjäril kan inspirera vårt sätt att mötas, men den är inte en fullständig modell för politiskt ansvar.
 
-Vår fjärilssymbol är det visuella hjärtat i den här tanken. Den nuvarande logotypen fångar grundidén, men precis som med allt vi gör betraktar vi den som en levande skiss — något som får växa, prövas och förfinas.
+## Ett parti som inte är färdigt – och det är meningen
 
-Vi har en animerad version av fjärilen, men den känns ännu inte riktigt som den milda, prövande, nästan svävande rörelse vi drömmer om. Kanske kan vingslagen bli mer organiska. Kanske kan animationen antyda pollenkorn som lossnar och landar i ny mark. Kanske finns det en helt annan visuell ingång som vi inte ens tänkt på.
+Fjärilspartiet är än så länge ett frö till ett parti, med en aktiv grundare och ett omfattande idébibliotek. Det är ännu inte registrerat som parti. Det som finns är förslag och visioner, inte gemensamt antagen politik.
 
-Det är här du kommer in.
+Det gäller även fjärilssymbolen. Den nuvarande logotypen fångar grundidén, men jag vill gärna se den som en levande skiss. Kanske kan den animerade fjärilens vingslag bli mer organiska. Kanske kan rörelsen antyda pollen som landar i ny mark. Kanske finns det en helt annan visuell ingång som jag inte ens tänkt på.
 
-## Vill du vara med och forma vår fjäril?
+Men medskapandet behöver inte stanna vid logotypen. Vad skulle ett framtida Fjärilsparti kunna stå för? Vilka idéer behöver omprövas? Vad saknas? Vad är värt att bevara?
 
-Vi bjuder in dig — oavsett om du är illustratör, animatör, formgivare, hobbykonstnär eller helt enkelt någon med en idé och en skissbok — att bidra till vår logotyp och dess animation. Det kan handla om att:
+## Vill du vara med och forma fjärilen?
 
-- föreslå en ny variation av fjärilssymbolen — lekfull, abstrakt, stilren, vad som helst
-- skapa en animationsloop som bättre fångar känslan av en pollinerande fjäril: lätt, nyfiken, ständigt i rörelse men aldrig hetsig
-- designa en version där fjärilen möter blommor eller pollen — ett visuellt berättande av vår roll i ekosystemet
-- ta fram en helt ny animerad logotyp för webben, för videor eller som digital delningskultur
+Du får gärna bidra med en skiss, en animation, en fråga eller ett helt annat perspektiv på vad initiativet skulle kunna bli. Du behöver inte vara formgivare, politiskt aktiv eller överens med allt som finns på hemsidan.
 
-Precis som vår kod är öppen vill vi att vårt visuella uttryck ska vara öppet för kreativ pollinering. Alla bidrag publiceras och diskuteras öppet, med målet att de som tillsammans bäst fångar vår idé lyfts fram — med tydligt erkännande till den som skapat dem.
-
-Skicka dina skisser, animationer eller idéer till [fjarilspartiet@gmail.com](mailto:fjarilspartiet@gmail.com), eller dela dem i vårt community på [Discord](https://discord.gg/GxSxaYANU4). Om du vill dyka ner i den befintliga logotypfilen och animeringen för att bygga vidare, finns allt tillgängligt i vårt [öppna repo](https://github.com/fjarilspartiet-se/fjarilspartiet).
+På [kontaktsidan](/kontakt) finns en väg att höra av sig. Om ett kreativt bidrag någon gång ska publiceras behöver vi först komma överens om det, inklusive hur upphovspersonen ska erkännas.
 
 ## En fråga att bära med sig
 
-Vilket pollen tycker du att vår fjäril ska bära? Vilka idéer, vilka frågor, vilka sätt att se på samhället är så viktiga att de förtjänar att spridas mellan partierna, mellan människorna, mellan blommorna i vår gemensamma äng?
+Vilket pollen tycker du att fjärilen ska bära? Vilka idéer, vilka frågor, vilka sätt att se på samhället är så viktiga att de förtjänar att spridas mellan människor, partier och gemenskaper?
 
-Och hur skulle den rörelsen se ut — om du fick ge den form?
-
-Vi ser fram emot att se vad som växer ur din fantasi. Välkommen att pollinera med oss.
+Och vilket pollen skulle fjärilen själv behöva ta emot?
