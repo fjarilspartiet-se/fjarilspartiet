@@ -41,14 +41,14 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-214 – AUBI - Ekonomisk analys och finansiering (historiskt)
 - STR-215 – Mystik och kontemplation - ramverk
 - STR-216 – Enteogener och psykedelisk forskning
-- STR-217 – Ungas ekonomiska och demokratiska rättigheter
+- STR-217 – Barns och ungas trygghet, självbestämmande och inflytande (utkast)
 - STR-218 – Integrerad flernivådemokrati (utkast)
 - STR-219 – Ramverk för etisk beskattning (historiskt)
 - STR-220 – Datasuveränitet och digital autonomi
 - STR-221 – AI-etik och utvecklingsriktlinjer
 - STR-222 – Ramverk för hållbar och hälsosam stadsutveckling
-- STR-223 – Transformation av utbildningssystemet - Frihet och individualisering
-- STR-224 – Vision för framtidens integrerade hälsovård
+- STR-223 – Frihet att lära – bildning och livslångt lärande (utkast)
+- STR-224 – Helhet i hälsa – vård, livsvillkor och frivilligt existentiellt stöd (utkast)
 - STR-225 – Digital systemintegration
 - STR-226 – Ramverk för etiskt försvar och konflikthantering
 - STR-227 – Ramverk för utvecklingspsykologi och samhällsförbättring
@@ -67,8 +67,8 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-240 – GGF-integration översikt
 - STR-241 – Strategi för inkludering av statslösa och nomadiska grupper
 - STR-242 – Adaptiv trygghets- och brottsförebyggande strategi (utkast)
-- STR-243 – Adaptiv vård- och hälsopolitik (utkast)
-- STR-244 – Adaptiv skol- och utbildningspolitik (utkast)
+- STR-243 – Hälsa, vård och omsorg – trygghet, kontinuitet och handlingsförmåga (utkast)
+- STR-244 – Lärande och utbildning – en gemensam grund som bär friheten (utkast)
 - STR-245 – Grundtrygghet och frihet genom livets skiften (utkast)
 - STR-246 – En möjliggörande ekonomi – resurser, skatter och gemensamma åtaganden (utkast)
 - STR-247 – Adaptiv migrations- och integrationspolitik (utkast)
@@ -120,24 +120,24 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 
 - TAK-201 – Utbildnings- och träningsramverk
 - TAK-202 – Forsknings- och utvecklingsramverk
-- TAK-203 – Utbildningspolitiskt ramverk
+- TAK-203 – Utbildningspolitiskt ramverk (historiskt)
 - TAK-204 – Svensk utbildningsintegration
 - TAK-205 – Självbestämmande och personlig utveckling inom utbildning
 
 ### TAK-300 – Hälsa
 
-- TAK-300 – Hälso- och välfärdsramverk
+- TAK-300 – Hälso- och välfärdsramverk (historiskt)
 - TAK-301 – Hälsofrämjande insatser
 - TAK-302 – Sjukvårdsramverk
 - TAK-303 – Tillgänglig och holistisk vård
-- TAK-304 – Psykisk hälsa och välbefinnande
+- TAK-304 – Psykisk hälsa, lidande och meningsfulla livsvillkor (utkast)
 - TAK-305 – Självbestämmande och personlig utveckling som hälsokomponent
 
 ### TAK-400 – Samhälle
 
 - TAK-401 – Bostäder och stadsutveckling - ramverk
 - TAK-402 – Rättsreform och social rättvisa
-- TAK-403 – Ramverk för kulturell innovation och bevarande
+- TAK-403 – Kultur, skapande och levande kulturarv (utkast)
 - TAK-404 – Lokal bostadspolicy – En synoptisk policycykel
 
 ### TAK-500 – Lokal utveckling
@@ -163,7 +163,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - OPS-203 – Extern kommunikation om individuell autonomi och utvecklingsmöjligheter
 - OPS-204 – Symbolriktlinjer
 - OPS-205 – Säkerhetsramverk
-- OPS-206 – Utbildning implementeringsriktlinjer
+- OPS-206 – Utbildning implementeringsriktlinjer (historiskt)
 - OPS-207 – Exempel på utbildningsprojekt
 - OPS-208 – Krishantering och resiliensstrategier
 - OPS-209 – Adaptiv policyutveckling och feedbackmekanismer

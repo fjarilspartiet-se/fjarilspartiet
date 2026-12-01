@@ -195,12 +195,26 @@ export default function SolutionsPage() {
 
           {/* Utbildning Section */}
           <div className={`transition-opacity duration-300 ${activeTab === 'utbildning' ? 'opacity-100' : 'opacity-0 hidden'}`}>
+            <div className="mb-8 rounded-lg border border-green-200 bg-green-50 p-5">
+              <h3 className="text-xl font-semibold mb-2">Nyare underlag om lärande och livsvillkor</h3>
+              <p className="mb-3">En gemensam kunskapsgrund, stöd som når fram och utrymme för lek och självständigt utforskande genom hela livet. Skolans organisation och metodval är öppna frågor.</p>
+              <p className="flex flex-wrap gap-3">
+                <Link href="/dokument?doc=str-244" className="underline">Skola och utbildning</Link>
+                <Link href="/dokument?doc=str-223" className="underline">Frihet att lära</Link>
+                <Link href="/dokument?doc=str-217" className="underline">Barn och unga</Link>
+                <Link href="/dokument?doc=tak-403" className="underline">Kultur och skapande</Link>
+              </p>
+            </div>
+            <details className="mb-8 rounded-lg border border-gray-200 p-4">
+              <summary className="cursor-pointer font-semibold">Tidigare utbildningsskisser och illustrationer</summary>
+              <p className="my-4">Det äldre innehållet bevaras som idéhistoria. Metodval, forskningshänvisningar och effektpåståenden är inte nygranskade eller antagen politik.</p>
             <ContentSection
               id="utbildning"
               title={UTBILDNING_CONTENT.title}
               contents={UTBILDNING_CONTENT.sections}
             />
             <EvidenceCard items={UTBILDNING_CONTENT.evidence} />
+            </details>
           </div>
 
           {/* References Section - Only show if there are references for the active tab */}

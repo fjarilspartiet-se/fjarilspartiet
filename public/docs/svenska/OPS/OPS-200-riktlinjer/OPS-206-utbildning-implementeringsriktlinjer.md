@@ -14,6 +14,9 @@ relaterade-dokument:
   - TAK-205 # Meningsfullhet inom utbildning
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E2):** Historisk procedurskiss för särskilt finansierade lärandeprojekt, inte en modell för all utbildning eller fritt lärande. Lärandeplan, framstegsrapport och samhällsnytta får inte vara generella inträdeskrav till trygghet eller lärande.
+
+
 # Riktlinjer för Implementering av Utbildningspolicy
 ## Detaljerade Processer och Procedurer
 

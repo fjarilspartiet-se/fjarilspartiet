@@ -162,7 +162,12 @@
     "STR-231",
     "STR-246",
     "STR-250",
-    "STR-251"
+    "STR-251",
+    "STR-243",
+    "STR-244",
+    "TAK-304",
+    "STR-217",
+    "TAK-403"
   ],
   "overrides": {
     "STR-010": {
@@ -319,10 +324,26 @@
       "function": "Policyankare"
     },
     "STR-243": {
-      "function": "Policyankare"
+      "function": "Policyankare – vård och omsorg",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-224",
+        "TAK-304",
+        "STR-206",
+        "STR-213"
+      ]
     },
     "STR-244": {
-      "function": "Policyankare"
+      "function": "Policyankare – utbildning",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-223",
+        "STR-206",
+        "STR-217",
+        "STR-210"
+      ]
     },
     "STR-245": {
       "function": "Policyankare – grundtrygghet",
@@ -525,6 +546,186 @@
         "STR-246"
       ],
       "knowledgeStatus": "Vision och möjliga effekter"
+    },
+    "STR-224": {
+      "function": "Fördjupning – helhet och existentiell hälsa",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-243",
+        "TAK-304",
+        "STR-206",
+        "STR-207"
+      ]
+    },
+    "TAK-304": {
+      "function": "Fördjupning – psykisk hälsa",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-243",
+        "STR-224",
+        "STR-206",
+        "STR-205"
+      ]
+    },
+    "STR-223": {
+      "function": "Fördjupning – lärandets frihet",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-244",
+        "STR-206",
+        "STR-231",
+        "STR-205"
+      ]
+    },
+    "STR-217": {
+      "function": "Fördjupning – barns livsvillkor",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-210",
+        "STR-250",
+        "STR-244",
+        "STR-245"
+      ]
+    },
+    "TAK-403": {
+      "function": "Policyfördjupning – kultur",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-206",
+        "STR-207",
+        "STR-223",
+        "STR-231"
+      ]
+    },
+    "STR-211": {
+      "note": "Vision om att förebygga och behandla sjukdom, inte en prognos om att sjukdom kan elimineras. Teknikspåren är inte nygranskade effektbelägg eller medicinska rekommendationer. STR-243 och STR-224 ger den nyare vårdorienteringen.",
+      "relatedReading": [
+        "STR-243",
+        "STR-224"
+      ],
+      "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade"
+    },
+    "STR-215": {
+      "note": "Kontemplation och mystik är möjliga frivilliga livsvägar. Varken ekonomisk trygghet, skolgång eller vård får kräva sådan praktik, personlig utveckling eller tro. AUBI är en möjlig reformmodell. Läs med STR-207 och STR-224.",
+      "relatedReading": [
+        "STR-207",
+        "STR-224",
+        "STR-245"
+      ],
+      "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade"
+    },
+    "STR-216": {
+      "note": "Äldre forsknings- och reformidéer, inte behandlingsråd, belägg för säkerhet eller effekt, eller aktuell rättslig vägledning. Forskning och eventuell medicinsk användning kräver separat kunskaps-, etik-, säkerhets- och rättslig bedömning. Ingen rekommendation om egen användning.",
+      "relatedReading": [
+        "STR-243",
+        "STR-224",
+        "STR-207"
+      ],
+      "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade"
+    },
+    "STR-227": {
+      "note": "Utforskande modeller, inte etablerad grund för rangordning av människor eller samhällen. Spiral Dynamics och EDT ska inte avgöra rättigheter, vård, skolstöd eller mandat. AI-genererade fall i bilaga 2 saknar verifierade referenser enligt bilagans egen rubrik; de är inte belägg för framgång. Referenslistan är inte nygranskad.",
+      "relatedReading": [
+        "STR-206",
+        "STR-244",
+        "STR-251"
+      ],
+      "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade"
+    },
+    "TAK-300": {
+      "note": "Äldre övergripande välfärds- och organisationsskiss. STR-243 och STR-224 ersätter dess styrande funktion; AUBI, tekniska plattformar och tidslinjer är inte förutsättningar för vården. Bevaras för idéhistoriken.",
+      "relatedReading": [
+        "STR-243",
+        "STR-224"
+      ],
+      "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
+      "editorialStatus": "historiskt",
+      "successor": "STR-243"
+    },
+    "TAK-301": {
+      "note": "Möjliga preventiva insatser, inte fastställt program. Prioritera efter behov, kunskap, risk och resurser, utan att minska nödvändig behandling på antagandet om framtida besparingar.",
+      "relatedReading": [
+        "STR-243",
+        "STR-246"
+      ],
+      "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade"
+    },
+    "TAK-302": {
+      "note": "Äldre sjukvårdsramverk. Läs konkreta förslag tillsammans med STR-243: tillgänglighet efter behov, klinisk kompetens, kontinuitet, tydligt ansvar och faktisk kapacitet. Ingen ny granskning av detaljer eller finansiering.",
+      "relatedReading": [
+        "STR-243",
+        "STR-224"
+      ],
+      "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade"
+    },
+    "TAK-303": {
+      "note": "Helhetssyn betyder inte att alla behandlingsmetoder är likvärdiga eller att patientens hela liv ska kartläggas. Kliniska anspråk kräver egen kunskaps- och riskbedömning. Frivilligt existentiellt stöd får inte ersätta vård.",
+      "relatedReading": [
+        "STR-224",
+        "STR-243",
+        "TAK-304"
+      ],
+      "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade"
+    },
+    "TAK-305": {
+      "note": "Självbestämmande och frivillig personlig utveckling är möjligheter, inte behandlingskrav eller villkor för stöd. Bevara respekt för patienten även när hon behöver långvarig hjälp eller inte vill sätta utvecklingsmål. Äldre forskningspåståenden är inte nygranskade.",
+      "relatedReading": [
+        "TAK-304",
+        "STR-206",
+        "STR-224"
+      ],
+      "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade"
+    },
+    "TAK-203": {
+      "note": "Äldre övergripande utbildningsskiss; STR-244 och STR-223 ersätter dess policyfunktion. Gemensam kunskapsgrund, undervisning och likvärdigt stöd gäller barn; frivilligt självstyrt vuxenlärande är en annan funktion.",
+      "relatedReading": [
+        "STR-244",
+        "STR-223"
+      ],
+      "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
+      "editorialStatus": "historiskt",
+      "successor": "STR-244"
+    },
+    "TAK-204": {
+      "note": "Möjliga samarbeten med utbildningsinstitutioner, inte existerande avtal eller verifierad rätt till finansiering. Skilj formell utbildning och finansieringsprövning från fritt lärande. Undvik onödig framstegsövervakning.",
+      "relatedReading": [
+        "STR-223",
+        "STR-244",
+        "STR-245"
+      ],
+      "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade"
+    },
+    "TAK-205": {
+      "note": "Vision om lärandeautonomi. Gemensam kunskapsgrund, lärarledd undervisning och stöd ska finnas kvar. Fasta lärstilar och utvecklingsstadier får inte styra tillgång till undervisning; privata känslor och tro ska inte behöva redovisas. Forskningspåståenden och metodval är inte nyvaliderade.",
+      "relatedReading": [
+        "STR-244",
+        "STR-223",
+        "STR-206"
+      ],
+      "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade"
+    },
+    "OPS-206": {
+      "note": "Historisk procedurskiss för särskilt finansierade lärandeprojekt, inte en modell för all utbildning eller fritt lärande. Lärandeplan, framstegsrapport och samhällsnytta får inte vara generella inträdeskrav till trygghet eller lärande.",
+      "relatedReading": [
+        "STR-223",
+        "STR-244"
+      ],
+      "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
+      "editorialStatus": "historiskt",
+      "successor": "STR-223"
+    },
+    "OPS-207": {
+      "note": "Illustrativa självstyrda lärandeprojekt, inte genomförda projekt eller uppmätta effekter. Stöd och dokumentation anpassas till syfte, säkerhet och omfattning; inget allmänt krav på samhällsnytta.",
+      "relatedReading": [
+        "STR-223",
+        "STR-244"
+      ],
+      "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade"
     }
   }
 }

@@ -14,6 +14,9 @@ relaterade-dokument:
   - STR-210 # Demokratiskt deltagande för barn och ungdomar
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E2):** Äldre övergripande utbildningsskiss; STR-244 och STR-223 ersätter dess policyfunktion. Gemensam kunskapsgrund, undervisning och likvärdigt stöd gäller barn; frivilligt självstyrt vuxenlärande är en annan funktion.
+
+
 # Utbildningspolitiskt ramverk
 ## Fjärilspartiets vision för utveckling av lärande
 

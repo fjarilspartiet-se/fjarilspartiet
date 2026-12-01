@@ -10,6 +10,9 @@ relaterade-dokument:
 
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E2):** Utforskande modeller, inte etablerad grund för rangordning av människor eller samhällen. Spiral Dynamics och EDT ska inte avgöra rättigheter, vård, skolstöd eller mandat. AI-genererade fall i bilaga 2 saknar verifierade referenser enligt bilagans egen rubrik; de är inte belägg för framgång. Referenslistan är inte nygranskad.
+
+
 ### **1. Introduktion**
 Utvecklingspsykologi och samhällsförbättring är grundläggande för Fjärilspartiets strävan efter ett inkluderande, medvetet och adaptivt samhälle. Detta dokument syftar till att belysa vårt förhållningssätt till metoder som Spiral Dynamics och EDT (Ego Development Theory), deras roll i vår politik och hur vi bemöter kritik mot dem.
 

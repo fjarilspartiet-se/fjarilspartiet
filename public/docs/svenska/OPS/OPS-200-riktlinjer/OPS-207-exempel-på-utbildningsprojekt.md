@@ -13,6 +13,9 @@ relaterade-dokument:
   - TAK-204 # Svensk utbildningsintegration
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E2):** Illustrativa självstyrda lärandeprojekt, inte genomförda projekt eller uppmätta effekter. Stöd och dokumentation anpassas till syfte, säkerhet och omfattning; inget allmänt krav på samhällsnytta.
+
+
 # Exempel på Utbildningsprojekt
 ## Exempel på Självstyrda Lärandeprojekt
 

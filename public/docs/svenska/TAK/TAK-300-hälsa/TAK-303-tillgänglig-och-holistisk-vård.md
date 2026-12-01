@@ -14,6 +14,9 @@ relaterade-dokument:
   - STR-207 # Ramverk för religiös och andlig mångfald
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E2):** Helhetssyn betyder inte att alla behandlingsmetoder är likvärdiga eller att patientens hela liv ska kartläggas. Kliniska anspråk kräver egen kunskaps- och riskbedömning. Frivilligt existentiellt stöd får inte ersätta vård.
+
+
 ### **4.3.2 Tillgänglig och holistisk vård**
 
 #### Vision

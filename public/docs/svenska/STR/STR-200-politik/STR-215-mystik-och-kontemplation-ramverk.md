@@ -13,6 +13,9 @@ relaterade-dokument:
   - STR-216 # Enteogener och psykedelisk forskning
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E2):** Kontemplation och mystik är möjliga frivilliga livsvägar. Varken ekonomisk trygghet, skolgång eller vård får kräva sådan praktik, personlig utveckling eller tro. AUBI är en möjlig reformmodell. Läs med STR-207 och STR-224.
+
+
 # Mystiskt och kontemplativt utforskande i samhällsutvecklingen
 ## Ett ramverk för integration av djupare existentiellt sökande
 

@@ -13,6 +13,9 @@ relaterade-dokument:
   - TAK-303 # Tillgänglig och holistisk vård
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E2):** Självbestämmande och frivillig personlig utveckling är möjligheter, inte behandlingskrav eller villkor för stöd. Bevara respekt för patienten även när hon behöver långvarig hjälp eller inte vill sätta utvecklingsmål. Äldre forskningspåståenden är inte nygranskade.
+
+
 # Självbestämmande och personlig utveckling som hälsokomponent
 
 ## Introduktion

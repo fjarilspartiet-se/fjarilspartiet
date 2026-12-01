@@ -13,6 +13,9 @@ relaterade-dokument:
   - TAK-305 # Självbestämmande och personlig utveckling som hälsokomponent
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E2):** Möjliga preventiva insatser, inte fastställt program. Prioritera efter behov, kunskap, risk och resurser, utan att minska nödvändig behandling på antagandet om framtida besparingar.
+
+
 ### **4.3.1 Hälsofrämjande insatser**
 
 #### Vision

@@ -13,6 +13,9 @@ relaterade-dokument:
   - STR-215 # Mystik och kontemplation - ramverk
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E2):** Äldre forsknings- och reformidéer, inte behandlingsråd, belägg för säkerhet eller effekt, eller aktuell rättslig vägledning. Forskning och eventuell medicinsk användning kräver separat kunskaps-, etik-, säkerhets- och rättslig bedömning. Ingen rekommendation om egen användning.
+
+
 # Ramverk för enteogener och psykedelisk forskning
 ## Ett balanserat tillvägagångssätt för utforskning av medvetandet
 

@@ -14,6 +14,9 @@ relaterade-dokument:
   - TAK-305 # Självbestämmande och personlig utveckling som hälsokomponent
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E2):** Äldre övergripande välfärds- och organisationsskiss. STR-243 och STR-224 ersätter dess styrande funktion; AUBI, tekniska plattformar och tidslinjer är inte förutsättningar för vården. Bevaras för idéhistoriken.
+
+
 # Hälso- och välfärdsramverk
 ## Ett holistiskt tillvägagångssätt för samhällets välmående
 

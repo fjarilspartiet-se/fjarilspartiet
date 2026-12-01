@@ -14,6 +14,9 @@ relaterade-dokument:
   - TAK-102 # Svenskt politiskt integrationsramverk
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E2):** Möjliga samarbeten med utbildningsinstitutioner, inte existerande avtal eller verifierad rätt till finansiering. Skilj formell utbildning och finansieringsprövning från fritt lärande. Undvik onödig framstegsövervakning.
+
+
 # Integration med svenska utbildningssystem
 ## Ramverk för samordning och samarbete
 

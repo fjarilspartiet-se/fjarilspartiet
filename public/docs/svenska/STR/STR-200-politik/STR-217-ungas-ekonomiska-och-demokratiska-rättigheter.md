@@ -1,166 +1,49 @@
 # STR-217
 ---
 dokumentid: STR-217
-titel: Ungas ekonomiska och demokratiska rättigheter
-version: 1.0
-senast-uppdaterad: 2024-11-13
+titel: Barns och ungas trygghet, självbestämmande och inflytande
+version: 2.0
+status: Utkast för diskussion – konsolidering av livsvillkor H8-E2
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och strategisk samordnare
+roll: Grundare
 relaterade-dokument:
-  - STR-210 # Demokratiskt deltagande för barn och ungdomar
-  - STR-203 # Adaptiv universell basinkomst (AUBI)
-  - TAK-203 # Utbildningspolitiskt ramverk
-  - TAK-205 # Självbestämmande och personlig utveckling inom utbildning
+  - STR-210
+  - STR-250
+  - STR-244
+  - STR-245
+  - STR-206
+  - STR-203
+  - STR-234
 ---
 
-# Ungas ekonomiska och demokratiska rättigheter
-## Ett ramverk för stärkt ungdomsinflytande
+# Barns och ungas trygghet, självbestämmande och inflytande
 
-### 1. Gradvis demokratiskt deltagande
+## Barn är människor nu, inte bara framtida vuxna
 
-#### 1.1 Progressiv rösträtt
-**Tre nivåer av demokratiskt deltagande:**
+Barn behöver skydd, omsorg och en verklig möjlighet att bli hörda. De behöver också få leka, vila och växa utan krav på politisk aktivitet eller prestation. Vuxnas ansvar kan inte överföras till barnet genom att kalla det autonomi. Samtidigt får skydd inte bli förevändning för att aldrig lyssna.
 
-1. **13-15 år: Lokal deltaganderätt**
-   - Rösträtt i lokala ungdomsråd
-   - Deltagande i skoldemokrati
-   - Förslagsrätt i kommunala frågor
-   - Röst i specifika kommunala beslut som direkt rör unga
+## Inflytande och beslut är olika saker
 
-2. **16-17 år: Utökad rösträtt**
-   - Rösträtt i kommunalval
-   - Deltagande i kommunala folkomröstningar
-   - Möjlighet till kandidatur i ungdomsråd
-   - Full förslagsrätt i kommunala frågor
+Elevråd, ungdomsråd, tillgängliga samtal och förslagsvägar är möjliga former för meningsfullt deltagande. Ge återkoppling om vad som ändrades, vad som inte ändrades och varför. Barn måste också kunna framföra kritik enskilt och tryggt, inklusive när en vuxen i närmiljön är problemet. Det ska vara möjligt att avstå utan att förlora stöd eller rättigheter.
 
-3. **18+ år: Full rösträtt**
-   - Oförändrad nationell rösträtt
-   - Alla demokratiska rättigheter
-   - Möjlighet till politiska förtroendeuppdrag
-   - Full valbarhet
+Vem som har formell beslutanderätt måste skiljas från vem som får komma till tals. Den äldre versionen föreslog olika åldersgränser för kommunal rösträtt. Här är rösträttsålder, valbarhet och bindande deltagandemekanismer öppna rättsliga och demokratiska designfrågor; inga påståenden görs om att en kommun kan ändra dem genom pilotbeslut. STR-210 och STR-250 ger principerna för vidare prövning.
 
-#### 1.2 Skyddsmekanismer och stöd
-- Obligatorisk demokratiutbildning
-- Mentorskapsprogram för unga väljare
-- Skydd mot otillbörlig påverkan
-- Särskilda valförberedande insatser
+## Trygghet och ekonomiskt handlingsutrymme
 
-### 2. Ekonomisk autonomi för unga
+Barns faktiska behov av mat, hem, vård, utbildning, fritid och trygghet behöver bedömas oberoende av vårdnadshavares prestation. Ekonomisk stödordning ska inte straffa ett barn för att någon inte deltar i utbildning eller samhällsaktivitet. Samhället behöver samtidigt stödja vårdnadshavare och respektera legitimt omsorgsansvar.
 
-#### 2.1 Progressiv AUBI-implementation
-**Stegvis införande:**
+| Möjlig funktion | Fråga att lösa |
+|---|---|
+| Stöd till familjens grundläggande försörjning | Når stödet barnet och täcker det faktiska behov? |
+| Stöd för särskilda behov och merkostnader | Finns tillgängliga tjänster och individuell prövning? |
+| Eget, gradvis ökande ekonomiskt handlingsutrymme | Hur förenas mognad, självbestämmande och skydd mot utnyttjande? |
+| Övergång till vuxenstöd | Hur undviks avbrott i utbetalningar och omsorg? |
 
-1. **13-15 år: Grundläggande stöd**
-   - 25% av vuxen AUBI
-   - Administreras via vårdnadshavare
-   - Särskilt fokus på utbildning och utveckling
-   - Krav på ekonomiutbildning
+Den äldre AUBI-skissen med fasta andelar av vuxenbeloppet (25 respektive 50 procent) blir ett historiskt designantagande, inte en rekommenderad nivå. Jämför förbättrade barn- och familjestöd, individuella ersättningar och tjänster. Fördelning, förvaltning, skydd mot ekonomiskt tvång, barns och vårdnadshavares integritet samt gällande rätt behöver utredas innan någon ny ersättningsmodell väljs. Ekonomisk utbildning kan vara värdefull men får inte vara ett inträdeskrav till grundtryggheten.
 
-2. **16-17 år: Utökat stöd**
-   - 50% av vuxen AUBI
-   - Direkt utbetalning med visst föräldraansvar
-   - Koppling till studier eller personlig utveckling
-   - Fortsatt ekonomiutbildning
+## Stöd under livets skiften
 
-3. **18+ år: Full AUBI**
-   - 100% av vuxen AUBI
-   - Fullständigt självbestämmande
-   - Integration med övriga stödsystem
-   - Fortsatt tillgång till rådgivning
+Ge barn trygga sätt att få hjälp vid våld, ohälsa, svåra familjeförhållanden eller funktionsnedsättning. Skola, omsorg och vård behöver tydliga kontaktvägar och ansvar vid överlämningar. Barns uppgifter ska inte samlas i ett gemensamt utvecklingsregister. Stöd till barn och familjer får inte villkoras av deltagande i politiska projekt eller en viss livsåskådning. När självbestämmande och skydd står i konflikt krävs individuell, proportionerlig och rättssäker bedömning.
 
-#### 2.2 Stödfunktioner
-- Ekonomisk rådgivning anpassad för unga
-- Digitala verktyg för ekonomihantering
-- Mentorskap i ekonomiska frågor
-- Skydd mot ekonomiskt utnyttjande
-
-### 3. Utbildning och förberedelse
-
-#### 3.1 Demokratiutbildning
-**Obligatoriska element:**
-- Grundläggande demokratiförståelse
-- Kritiskt tänkande och källkritik
-- Praktisk träning i beslutsfattande
-- Förståelse för samhällssystem
-
-**Praktiska moment:**
-- Simulerade val och omröstningar
-- Deltagande i lokala beslut
-- Projektbaserat lärande
-- Samhällspåverkande aktiviteter
-
-#### 3.2 Ekonomisk utbildning
-**Kärnkompetenser:**
-- Personlig ekonomi
-- Samhällsekonomi
-- Hållbar konsumtion
-- Digital ekonomihantering
-
-**Praktiska färdigheter:**
-- Budgetering
-- Sparande och investeringar
-- Etisk konsumtion
-- Ekonomisk planering
-
-### 4. Implementation och utvärdering
-
-#### 4.1 Pilotprogram
-**Fasad implementering:**
-1. **Testfas (1 år)**
-   - Utvalda pilotkommuner
-   - Begränsat antal deltagare
-   - Omfattande utvärdering
-   - Anpassning av system
-
-2. **Regional expansion (2 år)**
-   - Utökning till flera regioner
-   - Systemoptimering
-   - Utökad utvärdering
-   - Förberedelse för nationell utrullning
-
-3. **Nationell implementation (3+ år)**
-   - Stegvis nationell utrullning
-   - Kontinuerlig utvärdering
-   - Systemanpassningar
-   - Långsiktig uppföljning
-
-#### 4.2 Utvärderingssystem
-**Nyckeltal:**
-- Deltagandenivåer
-- Ekonomiska utfall
-- Utbildningsresultat
-- Samhällspåverkan
-
-**Kvalitativa mått:**
-- Demokratisk mognad
-- Ekonomisk förståelse
-- Samhällsengagemang
-- Personlig utveckling
-
-### 5. Skyddsmekanismer och riskhantering
-
-#### 5.1 Demokratiska skydd
-- Skydd mot manipulation
-- Integritetsskydd
-- Stöd vid beslutsfattande
-- Rätt till information
-
-#### 5.2 Ekonomiska skydd
-- Begränsningar för riskfyllda transaktioner
-- Skydd mot ekonomiskt utnyttjande
-- Rådgivning och stöd
-- Övervakning av suspekta mönster
-
-### 6. Framtida utveckling
-
-#### 6.1 Kontinuerlig anpassning
-- Regelbunden översyn av åldersgränser
-- Anpassning till samhällsförändringar
-- Integration av ny teknologi
-- Uppdatering av utbildningsinnehåll
-
-#### 6.2 Internationell samordning
-- Erfarenhetsutbyte med andra länder
-- Harmonisering av system
-- Gemensam forskning
-- Best practice-utveckling
+Pröva först tillgängliga sätt att stärka barns röster och stöd. Följ faktisk tillgång och upplevd trygghet snarare än ett index för demokratisk mognad. Lyssna även på barn som är tysta, saknar nätverk eller inte vill delta, utan att förutsätta att de har samma önskemål. Barnets liv har värde här och nu.

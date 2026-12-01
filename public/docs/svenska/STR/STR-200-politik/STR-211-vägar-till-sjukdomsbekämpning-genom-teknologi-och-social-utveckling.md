@@ -15,6 +15,9 @@ relaterade-dokument:
 - STR-001 - Långsiktig Vision och Transformativa Mål
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E2):** Vision om att förebygga och behandla sjukdom, inte en prognos om att sjukdom kan elimineras. Teknikspåren är inte nygranskade effektbelägg eller medicinska rekommendationer. STR-243 och STR-224 ger den nyare vårdorienteringen.
+
+
 ### Inledning
 
 Fjärilspartiet ser sjukdomsbekämpning som en nyckel till en hållbar och hälsosam framtid för alla. Vårt arbete fokuserar på att använda avancerad teknik och social utveckling för att minska och på sikt eliminera förekomsten av sjukdomar, både fysiska och psykiska. Vi föreslår en samverkande strategi som bygger på samhällets värderingar av hälsa och välmående, och som kombinerar medicinska innovationer med insatser för social rättvisa och tillgänglighet.

@@ -1,215 +1,48 @@
 # STR-223
 ---
 dokumentid: STR-223
-titel: Transformation av utbildningssystemet - Frihet och individualisering
-version: 1.0
-senast-uppdaterad: 2024-11-13
+titel: Frihet att lära – bildning och livslångt lärande
+version: 2.0
+status: Utkast för diskussion – konsolidering av livsvillkor H8-E2
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och strategisk samordnare
+roll: Grundare
 relaterade-dokument:
-  - TAK-203 # Utbildningspolitiskt ramverk
-  - TAK-204 # Svensk utbildningsintegration
-  - TAK-205 # Självbestämmande inom utbildning
-  - STR-210 # Demokratiskt deltagande för barn och ungdomar
+  - STR-244
+  - STR-206
+  - STR-231
+  - STR-205
+  - STR-217
+  - TAK-403
+  - OPS-207
 ---
 
-# Transformation av utbildningssystemet
-## Ett ramverk för frihet och individualisering i lärande
+# Frihet att lära – bildning och livslångt lärande
 
-### 1. Grundprinciper
+## Nyfikenhetens plats i samhället
 
-#### 1.1 Radikal individualisering
-**Kärnprinciper:**
-- Barns inneboende rätt till självbestämmande
-- Respekt för individuella lärstilar och intressen
-- Frihet att välja lärandets tempo och form
-- Stöd för olika utvecklingsvägar
-- Erkännande av mångfalden av intelligenser
+Lärande är mer än förberedelse för arbete. Det kan vara glädjen att förstå ett samband, skapa något, upptäcka ett språk, lära känna naturen eller möta ett annat sätt att tänka. En skola eller ett bibliotek kan vara en plats där världen blir större.
 
-**Systemtransformation:**
-- Från ålderbaserade till kunskapsbaserade grupper
-- Från standardisering till personlig anpassning
-- Från schema till flextid
-- Från ämnen till projekt
-- Från prov till portfolio
+Den äldre visionen om radikal individualisering uttryckte en vilja att ge människor möjlighet att bli sig själva. Den viljan behöver inte betyda att alla ska lära ensamma, själva välja alla mål eller lämnas utan struktur. Gemensamma erfarenheter, kunniga lärare och tillhörighet kan bära friheten. Någon kan föredra tydliga ramar och systematisk undervisning även senare i livet.
 
-#### 1.2 Basstruktur
-**Grundläggande färdigheter:**
-- Läsning (när barnet visar intresse)
-- Skrivning (när barnet visar intresse)
-- Grundläggande matematik (praktiskt orienterad)
-- Digital kompetens (integrerad i aktiviteter)
-- Social kompetens (genom naturligt samspel)
+## En mångfald av lärandemiljöer
 
-**Valfria fördjupningar:**
-- Alla traditionella skolämnen tillgängliga
-- Praktiska färdigheter och hantverk
-- Konstnärliga uttryckssätt
-- Specialintressen och projekt
-- Självvalda utmaningar
+| Miljö eller metod | Möjligt värde | Att värna |
+|---|---|---|
+| Lärarledd undervisning och gemensam övning | Kunskap, introduktion och sammanhang | Anpassning och möjlighet att fråga |
+| Eget projekt med handledning | Fördjupning, initiativ och skapande | Stöd och tillgång till material oberoende av hemmets resurser |
+| Lek, verkstad, natur och kultur | Erfarenhet, kreativitet och relationer | Säkerhet, tillgänglighet, eget värde bortom prestation |
+| Grupparbete och samtal | Samarbete och olika perspektiv | Rätt att inte exponera privata erfarenheter |
+| Digitala resurser och analoga alternativ | Tillgänglighet och fördjupning | Integritet, tillförlitlighet, källkritik och rätt att avstå onödig teknik |
 
-### 2. Lärandemiljöer
+Flexibla grupper, ämnesövergripande projekt och individuella val kan prövas där de fyller en funktion. Generell ersättning av åldersgrupper eller klassrum föreslås inte. Social tillhörighet och stabila relationer behöver bevaras. Använd inte förmodade fasta lärstilar eller utvecklingsstadier för att sortera elever. Kunskapsbedömning kan vara varierad men behöver vara begriplig, rättvis och ge tillgång till fortsatt utbildning.
 
-#### 2.1 Fysiska rum
-**Flexibla utrymmen:**
-- Öppna lärmiljöer
-- Specialiserade verkstäder
-- Tysta studierum
-- Sociala mötesplatser
-- Naturmiljöer
+## Livslångt lärande utan krav på nytta
 
-**Resurscenter:**
-- Bibliotek och mediatek
-- Makerspace
-- Konstnärliga ateljéer
-- Laboratorier
-- Idrottsanläggningar
+Vuxna ska kunna hitta vägar till lärande även utanför den traditionella karriären: bibliotek, folkbildning, kurser, mentorskap, öppna verkstäder, självstudier och yrkesutbildning. Kompetens kan valideras där det har ett tydligt syfte. Personer som vill återgå till studier efter sjukdom eller omsorgsarbete kan behöva praktiskt och ekonomiskt stöd. Möjligheten att lära behöver dock inte göras till villkor för grundtrygghet (STR-245).
 
-#### 2.2 Digitala miljöer
-**Plattformar:**
-- Personliga lärportfolios
-- Samarbetsverktyg
-- Kunskapsdatabaser
-- Kommunikationsverktyg
-- Kreativa verktyg
+En ansökan om större projektfinansiering kan kräva proportionerligt underlag. Det innebär inte att fritt lärande ska kräva individuell utvecklingsplan, bevis på samhällsnytta eller ständig rapportering. Lärandeguider och mentorer är möjliga stödformer, inte ett nytt obligatoriskt yrkessystem. OPS-207:s programmering, hantverk, lokalhistoria och odlingsprojekt kan inspirera frivilliga aktiviteter. Deras utfall är inte här verifierade.
 
-### 3. Lärprocesser
+## Vilka val kan samhället öppna?
 
-#### 3.1 Individualiserat lärande
-**Personlig utveckling:**
-- Egen takt och progression
-- Självvalda projekt
-- Intressen som drivkraft
-- Naturlig motivation
-- Autentiskt lärande
-
-**Stödstrukturer:**
-- Mentorskap
-- Resursbibliotek
-- Experthandledning
-- Peer learning
-- Digital assistans
-
-#### 3.2 Gemenskapslärande
-**Socialt lärande:**
-- Frivilliga grupprojekt
-- Kunskapsdelning
-- Gemensamma utforskningar
-- Kulturellt utbyte
-- Samhällsengagemang
-
-### 4. Validering och progression
-
-#### 4.1 Kunskapsvalidering
-**Portfoliobaserad:**
-- Dokumentation av lärande
-- Praktiska demonstrationer
-- Projektresultat
-- Personliga reflektioner
-- Externa valideringar
-
-**Progression:**
-- Individuella utvecklingsvägar
-- Flexibla nivåer
-- Kontinuerlig feedback
-- Självutvärdering
-- Expertvalidering
-
-#### 4.2 Samhällsintegration
-**Övergångar:**
-- Transparent kompetensvalidering
-- Koppling till högre utbildning
-- Arbetslivsintegration
-- Internationell giltighet
-- Livslångt lärande
-
-### 5. Organisation och stöd
-
-#### 5.1 Personalroller
-**Nya lärarroller:**
-- Mentorer och handledare
-- Resursexperter
-- Projektledare
-- Lärprocessdesigners
-- Samhällskoordinatorer
-
-**Stödfunktioner:**
-- Specialpedagoger
-- Psykologer
-- Studievägledare
-- Tekniskt stöd
-- Administrativt stöd
-
-#### 5.2 Resursfördelning
-**Flexibel resursanvändning:**
-- Personanpassat stöd
-- Projektbaserad finansiering
-- Resursdelning mellan enheter
-- Samhällsintegrerade resurser
-- Teknologistöd
-
-### 6. Kvalitetssäkring
-
-#### 6.1 Utvecklingsstöd
-**Kontinuerlig utveckling:**
-- Professionell handledning
-- Kollegialt lärande
-- Forskningssamverkan
-- Internationellt utbyte
-- Systematisk utvärdering
-
-#### 6.2 Uppföljning
-**Utvärderingssystem:**
-- Individuell progression
-- Systemeffektivitet
-- Välbefinnandemätning
-- Samhällspåverkan
-- Långtidseffekter
-
-### 7. Implementation
-
-#### 7.1 Pilotprojekt
-**Testmiljöer:**
-- Frivilliga testskolor
-- Olika demografiska kontexter
-- Varierade pedagogiska modeller
-- Systematisk utvärdering
-- Kontinuerlig anpassning
-
-#### 7.2 Systemtransformation
-**Fasad övergång:**
-1. **Förberedelsefas**
-   - Personalutbildning
-   - Resursutveckling
-   - Systemdesign
-   - Samhällsdialog
-   
-2. **Pilotfas**
-   - Testverksamhet
-   - Utvärdering
-   - Anpassning
-   - Vidareutveckling
-
-3. **Expansionsfas**
-   - Gradvis utrullning
-   - Systemanpassning
-   - Kontinuerlig utvärdering
-   - Stöd för transformation
-
-### 8. Framtidssäkring
-
-#### 8.1 Adaptiv utveckling
-**Anpassningsförmåga:**
-- Flexibla strukturer
-- Kontinuerlig utvärdering
-- Snabb respons
-- Systemisk innovation
-- Framtidsberedskap
-
-#### 8.2 Samhällsintegration
-**Kopplingar:**
-- AUBI-integration
-- DidiS-koppling
-- Arbetslivsanknytning
-- Samhällsutveckling
-- Global kontext
+Tid, ekonomiska villkor, geografisk tillgänglighet, språk och funktionsförmåga påverkar vilka lärandemöjligheter som är reella. Utred dessa hinder innan nya plattformar eller utbildningsstrukturer byggs. Pröva samverkan med befintliga miljöer och skydda kompetens, resurser och långsiktig kontinuitet. Skolans gemensamma kunskaps- och trygghetsuppdrag behandlas i STR-244; vuxnas fria utforskande kan inte direkt överföras som modell för barns skolgång.

@@ -1,210 +1,49 @@
 # STR-224
 ---
 dokumentid: STR-224
-titel: Vision för framtidens integrerade hälsovård
-version: 1.0
-senast-uppdaterad: 2024-11-13
+titel: Helhet i hälsa – vård, livsvillkor och frivilligt existentiellt stöd
+version: 2.0
+status: Utkast för diskussion – konsolidering av livsvillkor H8-E2
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och strategisk samordnare
+roll: Grundare
 relaterade-dokument:
-  - TAK-301 # Hälsofrämjande insatser
-  - TAK-303 # Tillgänglig och holistisk vård
-  - TAK-304 # Psykisk hälsa och välbefinnande
-  - TAK-305 # Självbestämmande och personlig utveckling som hälsokomponent
-  - STR-207 # Ramverk för religiös och andlig mångfald
+  - STR-243
+  - TAK-304
+  - STR-206
+  - STR-207
+  - STR-215
+  - STR-245
+  - STR-246
 ---
 
-# Vision för framtidens integrerade hälsovård
-## Ett holistiskt system för mänskligt välbefinnande
+# Helhet i hälsa – vård, livsvillkor och frivilligt existentiellt stöd
 
-### 1. Grundläggande paradigmskifte
+## Att se människan utan att göra hela livet till ett vårdärende
 
-#### 1.1 Ny hälsodefinition
-**Fyra dimensioner av hälsa:**
-- Fysisk hälsa (kroppen)
-- Mental hälsa (sinnet)
-- Social hälsa (relationerna)
-- Spirituell hälsa (meningen)
+Kropp, känslor, relationer, livsvillkor och existentiella frågor kan samspela. En människa kan leva ett gott liv med sjukdom eller funktionsnedsättning, och kan lida även utan en tydlig diagnos. Hälsa är en viktig förutsättning för livet, inte ett mått på människovärde eller en skyldighet att uppnå fullkomlighet.
 
-**Integration och balans:**
-- Ömsesidigt beroende mellan dimensioner
-- Holistisk behandlingsapproach
-- Individualiserad balans
-- Dynamisk utveckling
+Den tidigare visionen föreslog integrerade hälsocenter, prevention, digitala hälsoplattformar och andlig hälsa. Här behålls deras möjliga funktioner utan att göra dem till ett färdigt system.
 
-#### 1.2 Preventiv transformation
-**Från sjukvård till hälsovård:**
-- 80% fokus på prevention
-- 20% fokus på behandling
-- Integrerad livsstilsmedicin
-- Proaktiv hälsomonitorering
+| Funktion | Möjlig bärare | Gräns |
+|---|---|---|
+| Medicinsk hjälp och rehabilitering | Kvalificerad vård och habilitering | Patientsäkerhet, relevant kunskap och samtycke inom tillämpliga regler |
+| Praktiskt och socialt stöd | Omsorg, sociala tjänster, närstående efter önskemål | Integritet och rätt till stöd även utan familj eller nätverk |
+| Förebyggande och goda livsvillkor | Många verksamheter och samhällsområden | Inte individens skuld om hälsan försämras |
+| Existentiella frågor | Vårdpersonal i sitt uppdrag, frivilliga samtal, sekulära eller religiösa gemenskaper | Inga trosprov, inga påtvingade tolkningar eller ersättning av nödvändig vård |
 
-### 2. Integrerade hälsocenter
+## Helhet som kontinuitet, inte maximal datainsamling
 
-#### 2.1 Fysisk struktur
-**Hälsocenter i varje kommun:**
-- Preventiv vård
-- Akut behandling
-- Rehabilitering
-- Hälsoutbildning
-- Gemenskapsaktiviteter
+För en person med flera behov kan en kontakt som hjälper till att få en fungerande överlämning betyda mer än ännu en ny plattform. Ett center kan vara en fysisk plats, ett nätverk eller en samordnad kontaktväg. Pröva den minst betungande fungerande formen. Bevara journalansvar, informationsgränser, valfrihet och möjlighet till analog kontakt. En gemensam digital vy får inte bli en allmän profil av människans tro, känslor och relationer.
 
-**Specialiserade zoner:**
-- Fysisk träning
-- Meditation och mindfulness
-- Samtal och terapi
-- Kulturella aktiviteter
-- Natur och trädgård
+## Existentiell öppenhet i professionell vård
 
-#### 2.2 Multidisciplinära team
-**Core team:**
-- Läkare och sjuksköterskor
-- Psykologer och terapeuter
-- Fysioterapeuter
-- Näringsterapeuter
-- Hälsocoacher
-- Spirituella vägledare
+En patient kan vilja tala om rädsla, sorg, skuld, död, mening eller tro. Ett respektfullt svar behöver inte vara en trosbekännelse eller en behandling. Det kan vara lyssnande, samtal inom professionell kompetens eller hjälp att nå en önskad samtalspartner. Offentlig vård kan göra plats för detta utan att föreskriva en livsåskådning. Även den som inte vill diskutera existentiella frågor ska få fullvärdig vård. Vårdens ansvar för klinisk bedömning kvarstår när en patient vill ha andligt stöd.
 
-### 3. Preventiva strategier
+Kontemplativa praktiker, naturvistelse, skapande och gemenskaper kan ha personligt värde utan att utgöra medicinsk behandling. Om en metod erbjuds med behandlingsanspråk måste dess effekt, risker och lämplighet bedömas separat. Inga påståenden om att andlig utveckling botar sjukdom görs här.
 
-#### 3.1 Personlig hälsokartläggning
-**Kontinuerlig uppföljning:**
-- Regelbundna hälsoscreeningar
-- Genetisk riskbedömning
-- Livsstilsanalys
-- Stressnivåmätning
-- Meningsfullhetsbedömning
+## Förebyggande utan att överge den som redan behöver hjälp
 
-**AI-stödd prediktion:**
-- Tidiga varningssystem
-- Personliga hälsoprognoser
-- Adaptiva rekommendationer
-- Preventiv intervention
+Den gamla fördelningen 80 procent prevention och 20 procent behandling utgår som styrmål. Förebyggande, lindring, behandling och omsorg behöver vägas efter behov, risk, kunskap, långsiktiga konsekvenser och resurser. Ibland är det viktigaste att lindra lidande som inte kan förebyggas eller botas. Det är inte ett misslyckande.
 
-#### 3.2 Hälsofrämjande miljöer
-**Samhällsdesign:**
-- Gröna områden
-- Rörelsefrämjande infrastruktur
-- Sociala mötesplatser
-- Tysta zoner
-- Kulturella rum
-
-### 4. Spirituell/själslig hälsa
-
-#### 4.1 Integration i vården
-**Spirituellt stöd:**
-- Existentiella samtal
-- Meditationsvägledning
-- Ceremonier och ritualer
-- Naturupplevelser
-- Kreativa uttryck
-
-**Kulturell sensitivitet:**
-- Respekt för olika traditioner
-- Integrering av urfolksvisdom
-- Mångkulturell kompetens
-- Individuell anpassning
-
-#### 4.2 Meningsskapande aktiviteter
-**Gemenskapsbaserade program:**
-- Kollektiva ritualer
-- Kulturella traditioner
-- Naturnära aktiviteter
-- Konstnärliga uttryck
-- Gemensamt berättande
-
-### 5. Digital hälsointegrering
-
-#### 5.1 Personlig hälsoplattform
-**Digitala verktyg:**
-- Hälsomonitorering
-- AI-baserad analys
-- Preventiva varningar
-- Personliga rekommendationer
-- Telemedicin
-
-**Integration:**
-- Journalsystem
-- Hälsodata
-- Livsstilsdata
-- Sociala aktiviteter
-- Spirituella praktiker
-
-#### 5.2 Community-plattform
-**Sociala funktioner:**
-- Gruppaktiviteter
-- Kunskapsdelning
-- Stödgrupper
-- Mentorskap
-- Gemenskapsevenemang
-
-### 6. Forskningsintegration
-
-#### 6.1 Holistisk forskning
-**Forskningsområden:**
-- Interaktion mellan hälsodimensioner
-- Preventiva strategier
-- Livsstilsmedicin
-- Spirituell hälsa
-- Kulturell healing
-
-**Metoder:**
-- Tvärvetenskapliga studier
-- Kvalitativ forskning
-- Systemisk analys
-- Praktikbaserad evidens
-- Participatorisk forskning
-
-### 7. Utbildning och kompetensutveckling
-
-#### 7.1 Vårdpersonalsutbildning
-**Nya kompetensområden:**
-- Holistisk medicin
-- Kulturell kompetens
-- Spirituell vägledning
-- Preventiv medicin
-- Systemtänkande
-
-#### 7.2 Samhällsutbildning
-**Hälsolitteracitet:**
-- Grundläggande hälsokunskap
-- Preventiva strategier
-- Självomvårdnad
-- Spirituell utveckling
-- Gemenskapsbyggande
-
-### 8. Implementation
-
-#### 8.1 Pilotprojekt
-**Testområden:**
-- Kommunala hälsocenter
-- Preventiva program
-- Digitala plattformar
-- Spirituella integrationer
-- Forskningsprojekt
-
-#### 8.2 Skalning
-**Nationell utrullning:**
-- Fasad implementation
-- Kontinuerlig utvärdering
-- Systemisk anpassning
-- Kompetensuppbyggnad
-- Kulturförändring
-
-### 9. Utvärdering och utveckling
-
-#### 9.1 Holistiska mätmetoder
-**Utvärderingsområden:**
-- Fysisk hälsostatus
-- Mental hälsa
-- Social sammanhållning
-- Spirituellt välbefinnande
-- Systemisk effektivitet
-
-#### 9.2 Adaptiv utveckling
-**Kontinuerlig förbättring:**
-- Datadrivet lärande
-- Brukarfeedback
-- Systemanpassning
-- Metodutveckling
-- Kulturell evolution
+Uppföljning kan omfatta tillgång, kontinuitet, säkerhet och självrapporterad livskvalitet på frivillig och integritetsskyddad grund. KMSI i STR-206 är en tanke om samhällskvaliteter, inte ett kliniskt mått eller ett villkor för stöd. Se STR-243 för organisation och STR-246 för kostnader, kapacitet och möjliga preventionsvinster.

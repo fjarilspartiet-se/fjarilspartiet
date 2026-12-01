@@ -899,10 +899,10 @@ export const documents: Document[] = [
     "lastUpdated": "2024-10-29",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Operativt underlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
     "referenceTexts": [
       "OPS-207 # Exempel på utbildningsprojekt",
       "TAK-201 # Utbildnings- och träningsramverk",
@@ -910,6 +910,12 @@ export const documents: Document[] = [
       "TAK-204 # Svensk utbildningsintegration",
       "TAK-205 # Meningsfullhet inom utbildning"
     ],
+    "note": "Historisk procedurskiss för särskilt finansierade lärandeprojekt, inte en modell för all utbildning eller fritt lärande. Lärandeplan, framstegsrapport och samhällsnytta får inte vara generella inträdeskrav till trygghet eller lärande.",
+    "relatedReading": [
+      "STR-223",
+      "STR-244"
+    ],
+    "successor": "STR-223",
     "relatedDocs": [
       "OPS-207",
       "TAK-201",
@@ -935,12 +941,17 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Operativt underlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
     "referenceTexts": [
       "OPS-206 # Utbildning implementeringsriktlinjer",
       "TAK-201 # Utbildnings- och träningsramverk",
       "TAK-203 # Utbildningspolitiskt ramverk",
       "TAK-204 # Svensk utbildningsintegration"
+    ],
+    "note": "Illustrativa självstyrda lärandeprojekt, inte genomförda projekt eller uppmätta effekter. Stöd och dokumentation anpassas till syfte, säkerhet och omfattning; inget allmänt krav på samhällsnytta.",
+    "relatedReading": [
+      "STR-223",
+      "STR-244"
     ],
     "relatedDocs": [
       "OPS-206",
@@ -2028,13 +2039,18 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
     "referenceTexts": [
       "STR-200 - Politisk strategi",
       "STR-400 - Hållbarhetsstrategi",
       "TAK-203 - Hälsostrategi",
       "OPS-300 - Teknologiska ramverk",
       "STR-001 - Långsiktig Vision och Transformativa Mål"
+    ],
+    "note": "Vision om att förebygga och behandla sjukdom, inte en prognos om att sjukdom kan elimineras. Teknikspåren är inte nygranskade effektbelägg eller medicinska rekommendationer. STR-243 och STR-224 ger den nyare vårdorienteringen.",
+    "relatedReading": [
+      "STR-243",
+      "STR-224"
     ],
     "relatedDocs": [
       "STR-200",
@@ -2188,12 +2204,18 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
     "referenceTexts": [
       "STR-206 # Individuell autonomi och personlig utveckling som social rättighet",
       "STR-207 # Ramverk för religiös och andlig mångfald",
       "STR-213 # Styrningens evolution - ett adaptivt och integrerat perspektiv",
       "STR-216 # Enteogener och psykedelisk forskning"
+    ],
+    "note": "Kontemplation och mystik är möjliga frivilliga livsvägar. Varken ekonomisk trygghet, skolgång eller vård får kräva sådan praktik, personlig utveckling eller tro. AUBI är en möjlig reformmodell. Läs med STR-207 och STR-224.",
+    "relatedReading": [
+      "STR-207",
+      "STR-224",
+      "STR-245"
     ],
     "relatedDocs": [
       "STR-206",
@@ -2219,12 +2241,18 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
     "referenceTexts": [
       "STR-206 # Individuell autonomi och personlig utveckling som social rättighet",
       "STR-207 # Ramverk för religiös och andlig mångfald",
       "STR-213 # Styrningens evolution - ett adaptivt och integrerat perspektiv",
       "STR-215 # Mystik och kontemplation - ramverk"
+    ],
+    "note": "Äldre forsknings- och reformidéer, inte behandlingsråd, belägg för säkerhet eller effekt, eller aktuell rättslig vägledning. Forskning och eventuell medicinsk användning kräver separat kunskaps-, etik-, säkerhets- och rättslig bedömning. Ingen rekommendation om egen användning.",
+    "relatedReading": [
+      "STR-243",
+      "STR-224",
+      "STR-207"
     ],
     "relatedDocs": [
       "STR-206",
@@ -2238,30 +2266,43 @@ export const documents: Document[] = [
   },
   {
     "id": "STR-217",
-    "title": "Ungas ekonomiska och demokratiska rättigheter",
+    "title": "Barns och ungas trygghet, självbestämmande och inflytande",
     "category": "STR",
     "subcategory": "STR-200",
     "path": "STR/STR-200-politik/STR-217-ungas-ekonomiska-och-demokratiska-rättigheter.md",
-    "description": "1. 13-15 år: Lokal deltaganderätt - Rösträtt i lokala ungdomsråd - Deltagande i skoldemokrati - Förslagsrätt i kommunala frågor - Röst i specifika kommunala beslut som direkt rör unga",
-    "version": "1.0",
-    "lastUpdated": "2024-11-13",
+    "description": "Barn behöver skydd, omsorg och en verklig möjlighet att bli hörda. De behöver också få leka, vila och växa utan krav på politisk aktivitet eller prestation. Vuxnas ansvar kan inte överföras till barnet genom att kalla det autonomi. Samti…",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och strategisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – konsolidering av livsvillkor H8-E2",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Fördjupning – barns livsvillkor",
+    "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
     "referenceTexts": [
-      "STR-210 # Demokratiskt deltagande för barn och ungdomar",
-      "STR-203 # Adaptiv universell basinkomst (AUBI)",
-      "TAK-203 # Utbildningspolitiskt ramverk",
-      "TAK-205 # Självbestämmande och personlig utveckling inom utbildning"
+      "STR-210",
+      "STR-250",
+      "STR-244",
+      "STR-245",
+      "STR-206",
+      "STR-203",
+      "STR-234"
+    ],
+    "relatedReading": [
+      "STR-210",
+      "STR-250",
+      "STR-244",
+      "STR-245"
     ],
     "relatedDocs": [
       "STR-210",
+      "STR-250",
+      "STR-244",
+      "STR-245",
+      "STR-206",
       "STR-203",
-      "TAK-203",
-      "TAK-205"
+      "STR-234"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -2435,30 +2476,43 @@ export const documents: Document[] = [
   },
   {
     "id": "STR-223",
-    "title": "Transformation av utbildningssystemet - Frihet och individualisering",
+    "title": "Frihet att lära – bildning och livslångt lärande",
     "category": "STR",
     "subcategory": "STR-200",
     "path": "STR/STR-200-politik/STR-223-transformation-av-utbildningssystemet-frihet-och-individualisering.md",
-    "description": "Systemtransformation: - Från ålderbaserade till kunskapsbaserade grupper - Från standardisering till personlig anpassning - Från schema till flextid - Från ämnen till projekt - Från prov till portfolio",
-    "version": "1.0",
-    "lastUpdated": "2024-11-13",
+    "description": "Lärande är mer än förberedelse för arbete. Det kan vara glädjen att förstå ett samband, skapa något, upptäcka ett språk, lära känna naturen eller möta ett annat sätt att tänka. En skola eller ett bibliotek kan vara en plats där världen b…",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och strategisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – konsolidering av livsvillkor H8-E2",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Fördjupning – lärandets frihet",
+    "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
     "referenceTexts": [
-      "TAK-203 # Utbildningspolitiskt ramverk",
-      "TAK-204 # Svensk utbildningsintegration",
-      "TAK-205 # Självbestämmande inom utbildning",
-      "STR-210 # Demokratiskt deltagande för barn och ungdomar"
+      "STR-244",
+      "STR-206",
+      "STR-231",
+      "STR-205",
+      "STR-217",
+      "TAK-403",
+      "OPS-207"
+    ],
+    "relatedReading": [
+      "STR-244",
+      "STR-206",
+      "STR-231",
+      "STR-205"
     ],
     "relatedDocs": [
-      "TAK-203",
-      "TAK-204",
-      "TAK-205",
-      "STR-210"
+      "STR-244",
+      "STR-206",
+      "STR-231",
+      "STR-205",
+      "STR-217",
+      "TAK-403",
+      "OPS-207"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -2466,32 +2520,43 @@ export const documents: Document[] = [
   },
   {
     "id": "STR-224",
-    "title": "Vision för framtidens integrerade hälsovård",
+    "title": "Helhet i hälsa – vård, livsvillkor och frivilligt existentiellt stöd",
     "category": "STR",
     "subcategory": "STR-200",
     "path": "STR/STR-200-politik/STR-224-vision-för-framtidens-integrerade-hälsovård.md",
-    "description": "Integration och balans: - Ömsesidigt beroende mellan dimensioner - Holistisk behandlingsapproach - Individualiserad balans - Dynamisk utveckling",
-    "version": "1.0",
-    "lastUpdated": "2024-11-13",
+    "description": "Kropp, känslor, relationer, livsvillkor och existentiella frågor kan samspela. En människa kan leva ett gott liv med sjukdom eller funktionsnedsättning, och kan lida även utan en tydlig diagnos. Hälsa är en viktig förutsättning för livet…",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och strategisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – konsolidering av livsvillkor H8-E2",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Fördjupning – helhet och existentiell hälsa",
+    "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
     "referenceTexts": [
-      "TAK-301 # Hälsofrämjande insatser",
-      "TAK-303 # Tillgänglig och holistisk vård",
-      "TAK-304 # Psykisk hälsa och välbefinnande",
-      "TAK-305 # Självbestämmande och personlig utveckling som hälsokomponent",
-      "STR-207 # Ramverk för religiös och andlig mångfald"
+      "STR-243",
+      "TAK-304",
+      "STR-206",
+      "STR-207",
+      "STR-215",
+      "STR-245",
+      "STR-246"
+    ],
+    "relatedReading": [
+      "STR-243",
+      "TAK-304",
+      "STR-206",
+      "STR-207"
     ],
     "relatedDocs": [
-      "TAK-301",
-      "TAK-303",
+      "STR-243",
       "TAK-304",
-      "TAK-305",
-      "STR-207"
+      "STR-206",
+      "STR-207",
+      "STR-215",
+      "STR-245",
+      "STR-246"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -2575,8 +2640,14 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
     "referenceTexts": [],
+    "note": "Utforskande modeller, inte etablerad grund för rangordning av människor eller samhällen. Spiral Dynamics och EDT ska inte avgöra rättigheter, vård, skolstöd eller mandat. AI-genererade fall i bilaga 2 saknar verifierade referenser enligt bilagans egen rubrik; de är inte belägg för framgång. Referenslistan är inte nygranskad.",
+    "relatedReading": [
+      "STR-206",
+      "STR-244",
+      "STR-251"
+    ],
     "relatedDocs": [],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -3132,32 +3203,49 @@ export const documents: Document[] = [
   },
   {
     "id": "STR-243",
-    "title": "Adaptiv vård- och hälsopolitik",
+    "title": "Hälsa, vård och omsorg – trygghet, kontinuitet och handlingsförmåga",
     "category": "STR",
     "subcategory": "STR-200",
     "path": "STR/STR-200-politik/STR-243-adaptiv-vård-och-hälsopolitik.md",
-    "description": "Det här är ett utkast, inte ett färdigt program, och vi gör inte anspråk på att ha en heltäckande lösning på vården – inget parti har det. Vad vi har är ett sätt att tänka, och ett ärligt försök att skilja det som faktiskt kan prövas och…",
-    "version": "0.1",
-    "lastUpdated": "2026-06-02",
+    "description": "En människa som söker hjälp ska kunna bli mött som människa, inte som en samling ärenden. Vård och omsorg ska lindra lidande, förebygga skada, behandla sjukdom och ge stöd att leva med de villkor som inte går att förändra. Värdighet och …",
+    "version": "0.2",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och teknisk samordnare, Fjärilspartiet",
-    "sourceStatus": "Utkast för diskussion – förslag att pröva, inte färdig politik",
-    "plannedConsolidation": "Detta dokument är tänkt att bli den policyankare mot vilken den äldre vårdkorpusen (STR-211, STR-224, TAK-300–305) gradvis stäms av och konsolideras.",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – konsolidering av livsvillkor H8-E2",
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Policyankare",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Policyankare – vård och omsorg",
+    "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
     "referenceTexts": [
-      "STR-110 # Adaptiv styrningsmodell",
-      "STR-224 # Vision för framtidens integrerade hälsovård",
-      "TAK-302 # Sjukvårdsramverk",
-      "TAK-304 # Psykisk hälsa och välbefinnande"
+      "STR-224",
+      "TAK-304",
+      "STR-206",
+      "STR-213",
+      "STR-110",
+      "STR-237",
+      "STR-246",
+      "STR-245",
+      "STR-231",
+      "TAK-302"
+    ],
+    "relatedReading": [
+      "STR-224",
+      "TAK-304",
+      "STR-206",
+      "STR-213"
     ],
     "relatedDocs": [
-      "STR-110",
       "STR-224",
-      "TAK-302",
-      "TAK-304"
+      "TAK-304",
+      "STR-206",
+      "STR-213",
+      "STR-110",
+      "STR-237",
+      "STR-246",
+      "STR-245",
+      "STR-231",
+      "TAK-302"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -3165,35 +3253,47 @@ export const documents: Document[] = [
   },
   {
     "id": "STR-244",
-    "title": "Adaptiv skol- och utbildningspolitik",
+    "title": "Lärande och utbildning – en gemensam grund som bär friheten",
     "category": "STR",
     "subcategory": "STR-200",
     "path": "STR/STR-200-politik/STR-244-adaptiv-skol-och-utbildningspolitik.md",
-    "description": "Det här är ett utkast, inte ett färdigt program, och vi gör inte anspråk på att ha lösningen på skolan. Vi lät sex AI-modeller utmana vårt skoltänkande, och utfallet var ovanligt entydigt: vår adaptiva styrning är en styrka, men vår visi…",
-    "version": "0.1",
-    "lastUpdated": "2026-06-02",
+    "description": "Barn behöver tillgång till kunskap som öppnar världen och frihet att upptäcka den. Läsning, skrivande, matematik, natur- och samhällskunskap, konst, rörelse, språk och praktiska färdigheter har olika men samverkande värden. Skolan ska oc…",
+    "version": "0.2",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och teknisk samordnare, Fjärilspartiet",
-    "sourceStatus": "Utkast för diskussion – förslag att pröva, inte färdig politik",
-    "plannedConsolidation": "Detta dokument är tänkt att bli den policyankare mot vilken den äldre utbildningskorpusen (STR-223, TAK-203–205) gradvis stäms av och konsolideras.",
-    "scope": "Detta dokument gäller den allmänna skolan. Partiets interna medlemsutbildning (TAK-201, TAK-202) är en annan sak och behandlas inte här.",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – konsolidering av livsvillkor H8-E2",
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Policyankare",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Policyankare – utbildning",
+    "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
     "referenceTexts": [
-      "STR-110 # Adaptiv styrningsmodell",
-      "STR-223 # Transformation av utbildningssystemet (vision)",
-      "TAK-203 # Utbildningspolitiskt ramverk",
-      "TAK-205 # Självbestämmande och personlig utveckling inom utbildning",
-      "STR-243 # Adaptiv vård- och hälsopolitik (samma motor/horisont-logik)"
+      "STR-223",
+      "STR-206",
+      "STR-217",
+      "STR-210",
+      "STR-110",
+      "STR-213",
+      "TAK-205",
+      "TAK-203",
+      "TAK-403"
+    ],
+    "relatedReading": [
+      "STR-223",
+      "STR-206",
+      "STR-217",
+      "STR-210"
     ],
     "relatedDocs": [
-      "STR-110",
       "STR-223",
-      "TAK-203",
+      "STR-206",
+      "STR-217",
+      "STR-210",
+      "STR-110",
+      "STR-213",
       "TAK-205",
-      "STR-243"
+      "TAK-203",
+      "TAK-403"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -4414,10 +4514,10 @@ export const documents: Document[] = [
     "lastUpdated": "2024-10-29",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
     "referenceTexts": [
       "TAK-201 # Utbildnings- och träningsramverk",
       "TAK-202 # Forsknings- och utvecklingsramverk",
@@ -4425,6 +4525,12 @@ export const documents: Document[] = [
       "TAK-205 # Meningsfullhet inom utbildning",
       "STR-210 # Demokratiskt deltagande för barn och ungdomar"
     ],
+    "note": "Äldre övergripande utbildningsskiss; STR-244 och STR-223 ersätter dess policyfunktion. Gemensam kunskapsgrund, undervisning och likvärdigt stöd gäller barn; frivilligt självstyrt vuxenlärande är en annan funktion.",
+    "relatedReading": [
+      "STR-244",
+      "STR-223"
+    ],
+    "successor": "STR-244",
     "relatedDocs": [
       "TAK-201",
       "TAK-202",
@@ -4450,13 +4556,19 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
     "referenceTexts": [
       "TAK-203 # Utbildningspolitiskt ramverk",
       "TAK-201 # Utbildnings- och träningsramverk",
       "TAK-205 # Meningsfullhet inom utbildning",
       "STR-209 # Invandrings- och integrationspolitiskt ramverk",
       "TAK-102 # Svenskt politiskt integrationsramverk"
+    ],
+    "note": "Möjliga samarbeten med utbildningsinstitutioner, inte existerande avtal eller verifierad rätt till finansiering. Skilj formell utbildning och finansieringsprövning från fritt lärande. Undvik onödig framstegsövervakning.",
+    "relatedReading": [
+      "STR-223",
+      "STR-244",
+      "STR-245"
     ],
     "relatedDocs": [
       "TAK-203",
@@ -4483,12 +4595,18 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
     "referenceTexts": [
       "STR-206 # Individuell autonomi och personlig utveckling som social rättighet",
       "TAK-203 # Utbildningspolitiskt ramverk",
       "TAK-204 # Svensk utbildningsintegration",
       "OPS-203 # Extern kommunikation om individuell autonomi och utvecklingsmöjligheter"
+    ],
+    "note": "Vision om lärandeautonomi. Gemensam kunskapsgrund, lärarledd undervisning och stöd ska finnas kvar. Fasta lärstilar och utvecklingsstadier får inte styra tillgång till undervisning; privata känslor och tro ska inte behöva redovisas. Forskningspåståenden och metodval är inte nyvaliderade.",
+    "relatedReading": [
+      "STR-244",
+      "STR-223",
+      "STR-206"
     ],
     "relatedDocs": [
       "STR-206",
@@ -4511,10 +4629,10 @@ export const documents: Document[] = [
     "lastUpdated": "2024-10-29",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och välfärdssamordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
     "referenceTexts": [
       "TAK-301 # Hälsofrämjande insatser",
       "TAK-302 # Sjukvårdsramverk",
@@ -4522,6 +4640,12 @@ export const documents: Document[] = [
       "TAK-304 # Psykisk hälsa och välbefinnande",
       "TAK-305 # Självbestämmande och personlig utveckling som hälsokomponent"
     ],
+    "note": "Äldre övergripande välfärds- och organisationsskiss. STR-243 och STR-224 ersätter dess styrande funktion; AUBI, tekniska plattformar och tidslinjer är inte förutsättningar för vården. Bevaras för idéhistoriken.",
+    "relatedReading": [
+      "STR-243",
+      "STR-224"
+    ],
+    "successor": "STR-243",
     "relatedDocs": [
       "TAK-301",
       "TAK-302",
@@ -4547,12 +4671,17 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
     "referenceTexts": [
       "TAK-302 # Sjukvårdsramverk",
       "TAK-303 # Tillgänglig och holistisk vård",
       "TAK-304 # Psykisk hälsa och välbefinnande",
       "TAK-305 # Självbestämmande och personlig utveckling som hälsokomponent"
+    ],
+    "note": "Möjliga preventiva insatser, inte fastställt program. Prioritera efter behov, kunskap, risk och resurser, utan att minska nödvändig behandling på antagandet om framtida besparingar.",
+    "relatedReading": [
+      "STR-243",
+      "STR-246"
     ],
     "relatedDocs": [
       "TAK-302",
@@ -4578,12 +4707,17 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
     "referenceTexts": [
       "TAK-301 # Hälsofrämjande insatser",
       "TAK-303 # Tillgänglig och holistisk vård",
       "TAK-304 # Psykisk hälsa och välbefinnande",
       "TAK-305 # Självbestämmande och personlig utveckling som hälsokomponent"
+    ],
+    "note": "Äldre sjukvårdsramverk. Läs konkreta förslag tillsammans med STR-243: tillgänglighet efter behov, klinisk kompetens, kontinuitet, tydligt ansvar och faktisk kapacitet. Ingen ny granskning av detaljer eller finansiering.",
+    "relatedReading": [
+      "STR-243",
+      "STR-224"
     ],
     "relatedDocs": [
       "TAK-301",
@@ -4609,13 +4743,19 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
     "referenceTexts": [
       "TAK-301 # Hälsofrämjande insatser",
       "TAK-302 # Sjukvårdsramverk",
       "TAK-304 # Psykisk hälsa och välbefinnande",
       "TAK-305 # Självbestämmande och personlig utveckling som hälsokomponent",
       "STR-207 # Ramverk för religiös och andlig mångfald"
+    ],
+    "note": "Helhetssyn betyder inte att alla behandlingsmetoder är likvärdiga eller att patientens hela liv ska kartläggas. Kliniska anspråk kräver egen kunskaps- och riskbedömning. Frivilligt existentiellt stöd får inte ersätta vård.",
+    "relatedReading": [
+      "STR-224",
+      "STR-243",
+      "TAK-304"
     ],
     "relatedDocs": [
       "TAK-301",
@@ -4630,30 +4770,43 @@ export const documents: Document[] = [
   },
   {
     "id": "TAK-304",
-    "title": "Psykisk hälsa och välbefinnande",
+    "title": "Psykisk hälsa, lidande och meningsfulla livsvillkor",
     "category": "TAK",
     "subcategory": "TAK-300",
     "path": "TAK/TAK-300-hälsa/TAK-304-psykisk-hälsa-och-välbefinnande.md",
-    "description": "Dubbelsidigt journalsystem - Patienter ges möjlighet att föra strukturerad journal över vårdupplevelser parallellt med vårdgivarens journalföring - Dokumentation av: - Bemötande och lyssnandeförmåga - Villighet att utforska grundorsaker …",
-    "version": "1.1",
-    "lastUpdated": "2024-12-29",
+    "description": "Psykiskt lidande kan ha kroppsliga, psykologiska, relationella, sociala och existentiella dimensioner. Att en människas reaktion går att förstå utifrån livssituationen innebär inte att behovet av vård upphör. Omvänt är inte varje sorg, l…",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – konsolidering av livsvillkor H8-E2",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Fördjupning – psykisk hälsa",
+    "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
     "referenceTexts": [
-      "TAK-301 # Hälsofrämjande insatser",
-      "TAK-303 # Tillgänglig och holistisk vård",
-      "TAK-305 # Självbestämmande och personlig utveckling som hälsokomponent",
-      "STR-206 # Individuell autonomi och personlig utveckling som social rättighet"
+      "STR-243",
+      "STR-224",
+      "STR-206",
+      "STR-205",
+      "STR-245",
+      "STR-207",
+      "TAK-305"
+    ],
+    "relatedReading": [
+      "STR-243",
+      "STR-224",
+      "STR-206",
+      "STR-205"
     ],
     "relatedDocs": [
-      "TAK-301",
-      "TAK-303",
-      "TAK-305",
-      "STR-206"
+      "STR-243",
+      "STR-224",
+      "STR-206",
+      "STR-205",
+      "STR-245",
+      "STR-207",
+      "TAK-305"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -4673,12 +4826,18 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; sakpåståenden och effekter ej nyvaliderade",
     "referenceTexts": [
       "STR-206 # Individuell autonomi och personlig utveckling som social rättighet",
       "STR-302 # Individuell autonomi och utvecklingsmöjligheter som universell rättighet",
       "TAK-304 # Psykisk hälsa och välbefinnande",
       "TAK-303 # Tillgänglig och holistisk vård"
+    ],
+    "note": "Självbestämmande och frivillig personlig utveckling är möjligheter, inte behandlingskrav eller villkor för stöd. Bevara respekt för patienten även när hon behöver långvarig hjälp eller inte vill sätta utvecklingsmål. Äldre forskningspåståenden är inte nygranskade.",
+    "relatedReading": [
+      "TAK-304",
+      "STR-206",
+      "STR-224"
     ],
     "relatedDocs": [
       "STR-206",
@@ -4752,21 +4911,42 @@ export const documents: Document[] = [
   },
   {
     "id": "TAK-403",
-    "title": "Ramverk för kulturell innovation och bevarande",
+    "title": "Kultur, skapande och levande kulturarv",
     "category": "TAK",
     "subcategory": "TAK-400",
     "path": "TAK/TAK-400-bostad-och-samhälle/TAK-403-ramverk-för-kulturell-innovation-och-bevarande.md",
-    "description": "",
-    "version": "1.0",
-    "lastUpdated": "2024-11-13",
+    "description": "En sång, ett hantverk, en berättelse eller en plats kan bära erfarenheter mellan människor och generationer. Kultur behöver inte motiveras genom att skapa ekonomisk tillväxt, bättre hälsoutfall eller större sammanhållning. Den kan vara l…",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och Utvecklingssamordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – konsolidering av livsvillkor H8-E2",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
-    "referenceTexts": [],
-    "relatedDocs": [],
+    "function": "Policyfördjupning – kultur",
+    "knowledgeStatus": "Normativ riktning och designhypoteser; inte empiriskt eller rättsligt validerad reform",
+    "referenceTexts": [
+      "STR-206",
+      "STR-207",
+      "STR-223",
+      "STR-231",
+      "STR-245",
+      "STR-103"
+    ],
+    "relatedReading": [
+      "STR-206",
+      "STR-207",
+      "STR-223",
+      "STR-231"
+    ],
+    "relatedDocs": [
+      "STR-206",
+      "STR-207",
+      "STR-223",
+      "STR-231",
+      "STR-245",
+      "STR-103"
+    ],
     "groupReferences": [],
     "unresolvedReferences": [],
     "unlinkedReferenceTexts": []
@@ -4882,7 +5062,12 @@ export const featuredDocumentIds: string[] = [
   "STR-231",
   "STR-246",
   "STR-250",
-  "STR-251"
+  "STR-251",
+  "STR-243",
+  "STR-244",
+  "TAK-304",
+  "STR-217",
+  "TAK-403"
 ];
 
 export const editorialLabels: Record<EditorialStatus, string> = {

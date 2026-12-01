@@ -13,6 +13,9 @@ relaterade-dokument:
   - TAK-305 # Självbestämmande och personlig utveckling som hälsokomponent
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E2):** Äldre sjukvårdsramverk. Läs konkreta förslag tillsammans med STR-243: tillgänglighet efter behov, klinisk kompetens, kontinuitet, tydligt ansvar och faktisk kapacitet. Ingen ny granskning av detaljer eller finansiering.
+
+
 ### **4.3.2 Sjukvårdsramverk**
 
 #### Vision

@@ -13,6 +13,9 @@ relaterade-dokument:
   - OPS-203 # Extern kommunikation om individuell autonomi och utvecklingsmöjligheter
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E2):** Vision om lärandeautonomi. Gemensam kunskapsgrund, lärarledd undervisning och stöd ska finnas kvar. Fasta lärstilar och utvecklingsstadier får inte styra tillgång till undervisning; privata känslor och tro ska inte behöva redovisas. Forskningspåståenden och metodval är inte nyvaliderade.
+
+
 # Självbestämmande och personlig utveckling inom utbildning
 ## Ett ramverk för transformativ pedagogik
 
