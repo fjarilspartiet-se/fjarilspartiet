@@ -307,7 +307,7 @@ export default function HelhetPage() {
 
                 <div className="flex justify-center gap-4">
                   <Link href="/bli-medlem" className="btn-primary inline-flex items-center">
-                    Bli medlem <ArrowRight className="w-4 h-4 ml-2" />
+                    Var med från början <ArrowRight className="w-4 h-4 ml-2" />
                   </Link>
                   <Link href="/kontakt" className="btn-secondary inline-flex items-center">
                     Kontakta oss <ArrowRight className="w-4 h-4 ml-2" />

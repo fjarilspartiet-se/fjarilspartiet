@@ -15,7 +15,7 @@ class MyDocument extends Document {
             dangerouslySetInnerHTML={{
               __html: JSON.stringify({
                 "@context": "https://schema.org",
-                "@type": "Organization",
+                "@type": "WebSite",
                 "name": "Fjärilspartiet",
                 "url": "https://fjarilspartiet.se",
                 "logo": "https://fjarilspartiet.se/images/logo.png",
@@ -23,7 +23,7 @@ class MyDocument extends Document {
                   "https://github.com/fjarilspartiet-se",
                   "https://discord.gg/GxSxaYANU4"
                 ],
-                "description": "Ett parti för systemisk samhällsförnyelse som utvecklar konkreta lösningar för ett blomstrande samhälle."
+                "description": "Ett politiskt initiativ i fröstadiet med idéer för ett samhälle som fungerar och är värt att leva i."
               })
             }}
           />

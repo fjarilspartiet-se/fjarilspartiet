@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { MessageCircle, Heart, Lightbulb, Download, Eye, Loader } from 'lucide-react';
+import { MessageCircle, Heart, Lightbulb, Download, Eye } from 'lucide-react';
 
 interface CuriosityCardProps {
   question: string;
@@ -32,49 +32,6 @@ const CuriosityCard: React.FC<CuriosityCardProps> = ({
       a.click();
       document.body.removeChild(a);
       URL.revokeObjectURL(url);
-    }
-  };
-
-  // State for managing submission
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [submissionStatus, setSubmissionStatus] = useState<'idle' | 'success' | 'error'>('idle');
-
-  // Option to share anonymized insights via Formspree
-  const handleShareAnonymizedInsight = async () => {
-    if (!reflection.trim()) return;
-    
-    setIsSubmitting(true);
-    setSubmissionStatus('idle');
-
-    try {
-      const response = await fetch('https://formspree.io/f/xzzgnweg', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          type: 'curiosity_reflection',
-          question: question,
-          reflection: reflection,
-          category: category,
-          timestamp: new Date().toISOString(),
-          page: window.location.pathname,
-          // Note: No personal identifying information is sent
-        }),
-      });
-
-      if (response.ok) {
-        setSubmissionStatus('success');
-        // Optionally clear the reflection after successful submission
-        setReflection('');
-      } else {
-        setSubmissionStatus('error');
-      }
-    } catch (error) {
-      console.error('Error submitting reflection:', error);
-      setSubmissionStatus('error');
-    } finally {
-      setIsSubmitting(false);
     }
   };
 
@@ -129,6 +86,7 @@ const CuriosityCard: React.FC<CuriosityCardProps> = ({
                   Dina tankar:
                 </label>
                 <textarea
+                  aria-label="Dina tankar"
                   value={reflection}
                   onChange={handleReflectionChange}
                   placeholder="Skriv ner dina tankar och reflektioner här... (sparas inte automatiskt)"
@@ -147,52 +105,14 @@ const CuriosityCard: React.FC<CuriosityCardProps> = ({
                         Ladda ner som fil
                       </button>
                       
-                      <button
-                        onClick={handleShareAnonymizedInsight}
-                        disabled={isSubmitting}
-                        className={`inline-flex items-center px-4 py-2 text-sm font-medium rounded-md transition-colors ${
-                          isSubmitting 
-                            ? 'bg-gray-400 text-white cursor-not-allowed' 
-                            : 'bg-green-600 text-white hover:bg-green-700'
-                        }`}
-                      >
-                        {isSubmitting ? (
-                          <Loader className="w-4 h-4 mr-2 animate-spin" />
-                        ) : (
-                          <Heart className="w-4 h-4 mr-2" />
-                        )}
-                        {isSubmitting ? 'Skickar...' : 'Dela anonymt (valfritt)'}
-                      </button>
                     </div>
-
-                    {/* Submission status messages */}
-                    {submissionStatus === 'success' && (
-                      <div className="bg-green-50 border border-green-200 rounded-md p-3">
-                        <p className="text-sm text-green-800">
-                          ✅ Tack för att du delar dina insikter! Din reflektion hjälper oss förbättra våra förslag.
-                        </p>
-                      </div>
-                    )}
-
-                    {submissionStatus === 'error' && (
-                      <div className="bg-red-50 border border-red-200 rounded-md p-3">
-                        <p className="text-sm text-red-800">
-                          ❌ Det uppstod ett fel när vi försökte skicka din reflektion. Försök igen senare.
-                        </p>
-                      </div>
-                    )}
                   </div>
                 )}
 
                 {/* Additional privacy info */}
                 <div className="mt-4 text-xs text-gray-500">
                   <p>
-                    💡 <strong>Tips:</strong> Spara dina reflektioner privat genom att ladda ner dem. 
-                    Vi respekterar din integritet och sparar aldrig dina personliga tankar.
-                  </p>
-                  <p className="mt-2">
-                    🤝 <strong>Anonymt delande:</strong> När du delar anonymt skickas endast din reflektion och frågan - 
-                    ingen personlig information eller IP-adress lagras.
+                    Spara reflektionen som en fil om du vill. Verktyget skickar inte texten till initiativet. Du ansvarar själv för nedladdade filer.
                   </p>
                 </div>
               </div>

@@ -133,6 +133,9 @@ export default function DocumentsPage() {
       <MainLayout>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           
+          <div className="bg-blue-50 border border-blue-100 rounded-lg p-4 mb-6 text-gray-700">
+            Dokumenten är en öppen idébank från grundarens arbete, till stor del med AI-stöd. De kommer från olika perioder och kan innehålla överlappningar, motsägelser och ofärdiga förslag. Inget dokument här är demokratiskt antagen partipolitik. Versioner och status förtydligas successivt.
+          </div>
           {selectedDoc ? (
             // Document viewer mode
             <div>

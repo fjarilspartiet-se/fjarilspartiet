@@ -132,12 +132,11 @@ export default function BlogPost({ post }: BlogPostProps) {
               <div className="bg-blue-50 rounded-lg p-6">
                 <h3 className="text-lg font-semibold mb-3">Tyckte du om detta inlägg?</h3>
                 <p className="text-gray-600 mb-4">
-                  Bli medlem i Fjärilspartiet för att få fler insikter om systemisk samhällsförnyelse 
-                  och var med och forma framtidens politik.
+                  Utforska möjligheten att vara med från början och forma idéerna tillsammans.
                 </p>
                 <div className="flex gap-4 flex-wrap">
                   <Link href="/bli-medlem" className="btn-primary">
-                    Bli medlem
+                    Var med från början
                   </Link>
                   <Link href="/blogg" className="btn-secondary">
                     Läs fler inlägg

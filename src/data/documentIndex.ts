@@ -1,5 +1,5 @@
 // Auto-generated document index
-// Last updated: 2026-08-10T09:42:26.524Z
+// Last updated: 2026-12-01T10:34:14.720Z
 
 export interface Document {
   id: string;

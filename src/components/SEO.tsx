@@ -41,8 +41,8 @@ interface SEOProps {
 }
 
 export default function SEO({
-  title = 'Fjärilspartiet - Ett parti för systemisk samhällsförnyelse',
-  description = 'Vi utvecklar konkreta lösningar för ett samhälle där alla kan blomstra. Genom systemtänkande och evidensbaserad utveckling skapar vi strukturer som fungerar för både människor och miljö.',
+  title = 'Fjärilspartiet - Ett politiskt initiativ i fröstadiet',
+  description = 'Utforska idéer om frihet, trygghet och ett fungerande samhälle. Fjärilspartiet är ett frö till ett politiskt parti.',
   canonical,
   ogImage = '/images/fjärilspartiet-og.jpg',
   noindex = false,

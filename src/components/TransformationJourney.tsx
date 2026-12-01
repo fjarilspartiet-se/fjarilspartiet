@@ -18,7 +18,7 @@ const TransformationJourney = () => {
     {
       id: 'egg',
       title: 'Äggstadiet',
-      description: 'Vi är här nu. Vi utvecklar noggrant våra ramverk, strukturer och digitala verktyg. Som ett ägg innehåller all information för fjärilens utveckling, bygger vi grunden för framtida förändring.',
+      description: 'Här befinner sig initiativet nu. Grundaren har utvecklat en vision och en idébank. Andra kan vara med och forma vad som växer fram.',
       icon: ({ className }: IconProps) => (
         <svg className={className} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
           <ellipse cx="12" cy="14" rx="8" ry="10" fill="none" stroke="currentColor" strokeWidth="1.5"/>
@@ -30,7 +30,7 @@ const TransformationJourney = () => {
     {
       id: 'larva',
       title: 'Larvstadiet',
-      description: 'Nästa steg är att växa och samla resurser. Vi kommer aktivt engagera medlemmar, testa våra idéer i praktiken och bygga starka lokala nätverk.',
+      description: 'Om fler vill delta kan gemensamma samtal, initiativ och nätverk växa fram.',
       icon: ({ className }: IconProps) => (
         <svg className={className} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
           <path d="M4 12 Q8 8 12 12 Q16 16 20 12" fill="none" stroke="currentColor" strokeWidth="1.5"/>
@@ -45,7 +45,7 @@ const TransformationJourney = () => {
     {
       id: 'pupa',
       title: 'Puppstadiet',
-      description: 'En period av djup transformation där vi implementerar våra system i större skala och omorganiserar samhällets strukturer för ökad hållbarhet och rättvisa.',
+      description: 'Ett möjligt skede där gemensamma idéer och en demokratisk organisation kan ta form, om deltagarna vill det.',
       icon: ({ className }: IconProps) => (
         <svg className={className} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
           <path d="M12 4 L12 6" fill="none" stroke="currentColor" strokeWidth="1.5"/>
@@ -59,7 +59,7 @@ const TransformationJourney = () => {
     {
       id: 'butterfly',
       title: 'Fjärilsstadiet',
-      description: 'Det fullt utvecklade stadiet där våra system aktivt bidrar till ett blomstrande samhälle, precis som fjärilen pollinerar och sprider liv.',
+      description: 'En möjlig framtid där människor bidrar till ett blomstrande samhälle, inom eller utanför en partiorganisation.',
       icon: ({ className }: IconProps) => (
         <svg className={className} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
           <line x1="12" y1="8" x2="12" y2="16" stroke="currentColor" strokeWidth="1.5"/>

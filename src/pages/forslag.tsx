@@ -202,7 +202,7 @@ export default function SolutionsPage() {
           <div className="max-w-3xl mx-auto mb-12 bg-gray-50 border border-gray-100 rounded-lg p-6">
             <h3 className="text-lg font-semibold text-[var(--color-primary)] mb-2">Öppna idéer, inte partiprodukter</h3>
             <p className="text-sm text-[var(--color-text-muted)] mb-4">
-              Några av oss har skissat på öppna verktyg i den här riktningen. De är fristående, öppna
+              Grundaren har skissat på öppna verktyg i den här riktningen. De är fristående, öppna
               projekt som vem som helst får bygga vidare på – Fjärilspartiet äger eller driver dem inte.
             </p>
             <div className="flex flex-col gap-2 text-sm">

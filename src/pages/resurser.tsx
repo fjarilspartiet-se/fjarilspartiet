@@ -1,5 +1,5 @@
 import MainLayout from '../layouts/MainLayout';
-import { Book, Network, Brain, Heart, Globe, School, Share2, Copy, Check, ArrowRight, Users, Sprout } from 'lucide-react';
+import { Book, Network, Brain, Heart, Globe, School, Share2, Copy, Check, ArrowRight, Sprout } from 'lucide-react';
 import Link from 'next/link';
 import SystemsThinkingCourse from '../components/SystemsThinkingCourse';
 import SEO from '../components/SEO';
@@ -36,10 +36,6 @@ export default function ResourcesPage() {
                   <li className="flex items-center">
                     <Brain className="w-4 h-4 text-purple-600 mr-2" />
                     AUBI och systemtänkande infografik
-                  </li>
-                  <li className="flex items-center">
-                    <Users className="w-4 h-4 text-green-600 mr-2" />
-                    &quot;Bli medlem&quot;-mallar
                   </li>
                   <li className="flex items-center">
                     <Sprout className="w-4 h-4 text-teal-600 mr-2" />
@@ -153,7 +149,7 @@ export default function ResourcesPage() {
                       <span className="font-medium">DidiS</span> - Plattform för direktdemokrati och deltagarprocesser
                     </li>
                     <li className="hover:bg-blue-50 p-2 rounded transition-colors">
-                      <span className="font-medium">DPOP</span> - Partiets operativa plattform för transparent styrning och medlemsengagemang
+                      <span className="font-medium">DPOP</span> - Fristående idéprojekt för transparent styrning och deltagande
                     </li>
                   </ul>
                   <div className="flex gap-4">
@@ -504,17 +500,9 @@ export default function ResourcesPage() {
               <h2 className="text-2xl font-bold">Studiegrupper</h2>
             </div>
             <p className="text-gray-600 mb-4">
-              Gå med i en av våra studiegrupper för att tillsammans med andra utforska 
-              och diskutera dessa ämnen. Vi organiserar både online och fysiska träffar.
+              Studiegrupper skulle kunna växa fram om flera vill utforska frågorna tillsammans. Det finns ännu ingen etablerad gruppverksamhet.
             </p>
-            <a 
-              href="https://discord.gg/GxSxaYANU4" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="btn-primary inline-flex items-center"
-            >
-              Gå med i vår Discord-community
-            </a>
+            <Link href="/kontakt" className="btn-primary inline-flex items-center">Ta kontakt</Link>
           </div>
 
 

@@ -18,9 +18,9 @@ const MainLayout = ({ children }: { children: React.ReactNode }) => {
             </div>
             
             {/* Desktop navigation */}
-            <div className="hidden sm:flex sm:space-x-8">
+            <div className="hidden xl:flex xl:space-x-4">
               <Link href="/manifest" className="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-900">
-                Manifest
+                Ditt manifest
               </Link>
               <Link href="/vision" className="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-900">
                 Vision
@@ -29,7 +29,7 @@ const MainLayout = ({ children }: { children: React.ReactNode }) => {
                 Förslag
               </Link>
               <Link href="/det-har-star-vi-for" className="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-900">
-                Var vi står
+                Politiska idéer
               </Link>
               <Link href="/helhet" className="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-900">
                 Helhet
@@ -38,7 +38,7 @@ const MainLayout = ({ children }: { children: React.ReactNode }) => {
                 Blogg
               </Link>
               <Link href="/om-oss" className="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-900">
-                Om oss
+                Om initiativet
               </Link>
               {/* Material dropdown (Dokument + Resurser) */}
               <div className="relative group inline-flex items-center">
@@ -66,17 +66,20 @@ const MainLayout = ({ children }: { children: React.ReactNode }) => {
                 Kontakt
               </Link>
               <Link href="/bli-medlem" className="btn-primary-sm">
-                Bli medlem
+                Var med från början
               </Link>
             </div>
 
             {/* Mobile menu button */}
-            <div className="sm:hidden flex items-center">
+            <div className="xl:hidden flex items-center">
               <button
+                type="button"
+                aria-expanded={isMenuOpen}
+                aria-controls="mobile-navigation"
                 onClick={() => setIsMenuOpen(!isMenuOpen)}
                 className="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100"
               >
-                <span className="sr-only">Öppna menyn</span>
+                <span className="sr-only">{isMenuOpen ? 'Stäng menyn' : 'Öppna menyn'}</span>
                 {/* Hamburger icon */}
                 <svg
                   className="h-6 w-6"
@@ -98,14 +101,13 @@ const MainLayout = ({ children }: { children: React.ReactNode }) => {
         </nav>
 
         {/* Mobile menu */}
-        {isMenuOpen && (
-          <div className="sm:hidden">
+        <div id="mobile-navigation" className={isMenuOpen ? "xl:hidden" : "hidden"}>
             <div className="pt-2 pb-3 space-y-1">
               <Link
                 href="/manifest"
                 className="block pl-3 pr-4 py-2 text-base font-medium text-gray-700 hover:bg-gray-50"
               >
-                Manifest
+                Ditt manifest
               </Link>
               <Link
                 href="/vision"
@@ -123,7 +125,7 @@ const MainLayout = ({ children }: { children: React.ReactNode }) => {
                 href="/det-har-star-vi-for"
                 className="block pl-3 pr-4 py-2 text-base font-medium text-gray-700 hover:bg-gray-50"
               >
-                Var vi står
+                Politiska idéer
               </Link>
               <Link
                 href="/helhet"
@@ -141,7 +143,7 @@ const MainLayout = ({ children }: { children: React.ReactNode }) => {
                 href="/om-oss"
                 className="block pl-3 pr-4 py-2 text-base font-medium text-gray-700 hover:bg-gray-50"
               >
-                Om oss
+                Om initiativet
               </Link>
 
               {/* Material grouping */}
@@ -171,13 +173,16 @@ const MainLayout = ({ children }: { children: React.ReactNode }) => {
                 href="/bli-medlem"
                 className="block pl-3 pr-4 py-2 text-base font-medium text-gray-700 hover:bg-gray-50"
               >
-                Bli medlem
+                Var med från början
               </Link>
             </div>
           </div>
-        )}
       </header>
 
+      <div className="bg-blue-50 border-b border-blue-100 px-4 py-2 text-center text-sm text-gray-700">
+        Fjärilspartiet är ett politiskt initiativ i fröstadiet. Idéerna är grundarens diskussionsunderlag, inte antagen partipolitik.{' '}
+        <Link href="/om-oss" className="underline">Läs om nuläget</Link>.
+      </div>
       <main className="flex-grow">
         {children}
       </main>
@@ -207,7 +212,7 @@ const MainLayout = ({ children }: { children: React.ReactNode }) => {
                 Hjälper Sverige att blomstra
               </p>
               <p className="mt-1 text-sm text-gray-400">
-                Ett parti för systemisk samhällsförnyelse
+                Ett frö till ett politiskt parti
               </p>
             </div>
           </div>

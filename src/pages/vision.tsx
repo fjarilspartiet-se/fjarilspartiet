@@ -327,7 +327,7 @@ export default function VisionPage() {
                 href="/bli-medlem" 
                 className="btn-secondary inline-flex items-center text-lg"
               >
-                Gå med i rörelsen <ArrowRight className="w-5 h-5 ml-2" />
+                Var med från början <ArrowRight className="w-5 h-5 ml-2" />
               </Link>
             </div>
             <br />

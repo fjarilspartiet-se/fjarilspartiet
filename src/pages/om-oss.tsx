@@ -10,7 +10,7 @@ export default function AboutPage() {
     <>
       <SEO 
         title="Om Fjärilspartiet"
-        description="Lär känna Fjärilspartiet – ett parti som vill flytta besluten närmare människorna och fånga upp samhällsproblem i tid. Vi bygger en process som du kan vara med och forma."
+        description="Lär känna Fjärilspartiet, ett politiskt initiativ i fröstadiet med idéer om mänsklig blomstring och fungerande samhällsstyrning."
         canonical="/om-oss"
       />
       <MainLayout>
@@ -22,7 +22,10 @@ export default function AboutPage() {
                 Om Fjärilspartiet
               </h1>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
-                Vi vill flytta makt och beslut närmare människorna – och fånga upp
+                Fjärilspartiet är ett politiskt initiativ i fröstadiet, hittills utvecklat av Björn Kenneth Holmström med bland annat AI-stöd. Det är inte registrerat som parti och har ännu ingen etablerad medlemsorganisation. Dokumenten är grundarens idéunderlag, inte demokratiskt antagen politik.
+              </p>
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                En av idéerna är att flytta makt och beslut närmare människorna – och fånga upp
                 samhällsproblem i tid, innan de hinner växa till kriser. Vi är i början av något,
                 och det är medvetet: vi bygger inte ett färdigt partiprogram, utan en process där
                 människor som du kan vara med och forma vad som växer fram.
@@ -178,12 +181,12 @@ export default function AboutPage() {
           <div className="mt-16 text-center bg-blue-50 rounded-lg p-8">
             <h2 className="text-2xl font-bold mb-4">Dela vårt budskap</h2>
             <p className="text-gray-600 mb-8 max-w-2xl mx-auto">
-              Hjälp oss nå fler. Varje delning gör att fler får syn på ett parti som vill fånga upp
+              Hjälp oss nå fler. Varje delning gör att fler får syn på ett initiativ som vill fånga upp
               problemen i tid och flytta besluten närmare människorna.
             </p>
             <ShareButtons 
               title="Om Fjärilspartiet"
-              description="Ett parti som vill flytta besluten närmare människorna och fånga upp samhällsproblem i tid – innan de växer till kriser."
+              description="Ett politiskt initiativ som utforskar hur vi kan flytta besluten närmare människorna och fånga upp samhällsproblem i tid – innan de växer till kriser."
             />
           </div>
 

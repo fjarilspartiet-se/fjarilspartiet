@@ -23,8 +23,8 @@ export default function Home() {
   return (
     <>
       <SEO 
-        title="Fjärilspartiet - Ett parti för systemisk samhällsförnyelse"
-        description="Sverige är välskött – ändå överraskas vi gång på gång av kriser. Fjärilspartiet vill bygga ett Sverige som fångar upp problemen i tid, genom att flytta besluten närmare människorna."
+        title="Fjärilspartiet – ett frö till ett politiskt parti"
+        description="Ett samhälle som både fungerar och är värt att leva i. Utforska idéerna bakom Fjärilspartiet, ett politiskt initiativ i fröstadiet."
         canonical="/"
       />
       <MainLayout>
@@ -41,37 +41,37 @@ export default function Home() {
           <div className="relative max-w-7xl mx-auto px-4 py-20 sm:py-32 sm:px-6 lg:px-8">
             <div className="text-center">
               <p className="text-sm font-semibold uppercase tracking-widest text-blue-700 mb-6">
-                Fjärilspartiet
+                Ett politiskt initiativ under framväxt
               </p>
 
               <h1 className="text-4xl md:text-6xl font-bold text-gray-900 leading-tight mb-6">
-                <span className="block mb-2">Sverige är välskött.</span>
+                <span className="block mb-2">Ett samhälle som både fungerar</span>
                 <span className="block text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-blue-500">
-                  Ändå ser vi inte vad som är på väg.
+                  och är värt att leva i.
                 </span>
               </h1>
 
               <p className="mt-6 text-xl leading-relaxed text-gray-600 max-w-3xl mx-auto">
-                Gång på gång byggs problemen upp i tysthet — i vården, i bostäderna, i tryggheten —
-                tills de blir kriser. Sedan kommer panikåtgärden. Och så börjar det om.
+                Fjärilspartiet är ett frö till ett politiskt parti. Här möts idéer om verklig frihet,
+                trygghet, kärlek, mening, ekologisk bärkraft och samhällsinstitutioner som kan lära och förändras.
               </p>
 
               <p className="mt-6 text-xl font-medium leading-relaxed text-gray-900 max-w-3xl mx-auto">
-                Vi vill bygga ett Sverige som fångar upp problemen i tid — genom att flytta
-                besluten närmare människorna.
+                Initiativet har hittills en aktiv grundare och är inte registrerat som parti. Idéerna är öppna
+                för kritik och vidareutveckling. Vad Fjärilspartiet blir kan formas tillsammans med andra.
               </p>
 
               <div className="mt-10 flex flex-col sm:flex-row justify-center gap-4 sm:gap-x-6">
                 <a href="#framtidskommun" className="btn-primary text-lg px-8 py-3">
-                  Så vill vi göra det
+                  Utforska Framtidskommuner
                 </a>
                 <Link href="/bli-medlem" className="btn-secondary text-lg px-8 py-3">
-                  Bli medlem
+                  Var med från början
                 </Link>
               </div>
               <div className="mt-4">
                 <Link href="/det-har-star-vi-for" className="text-[var(--color-primary)] underline underline-offset-2 hover:opacity-80">
-                  Var står vi i sakfrågorna?
+                  Utforska de politiska idéerna
                 </Link>
               </div>
             </div>
@@ -88,8 +88,8 @@ export default function Home() {
                 Varför samma kriser återkommer
               </h2>
               <p className="text-lg text-[var(--color-text-muted)] max-w-3xl mx-auto">
-                Det är sällan brist på kompetens eller resurser. Problemet är att systemet upptäcker
-                det som är fel för sent – och hinner aldrig rätta sig självt innan nästa kris.
+                En möjlig mekanism är att problem upptäcks eller hanteras för sent. Även resursbrist,
+                makt, målkonflikter och bristande mandat kan hindra förändring. Diagrammet visar ett av flera möjliga mönster.
               </p>
             </div>
 
@@ -327,24 +327,14 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Project Counter Section */}
-            <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8 bg-gray-50 rounded-lg p-8">
-              <div className="text-center">
-                <div className="text-3xl font-bold text-[var(--color-primary)]">4</div>
-                <div className="text-sm text-[var(--color-text-muted)]">Aktiva utvecklingsprojekt</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-[var(--color-primary)]">100+</div>
-                <div className="text-sm text-[var(--color-text-muted)]">Policydokument</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-[var(--color-primary)]">3</div>
-                <div className="text-sm text-[var(--color-text-muted)]">Pilotprojekt i planering</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-[var(--color-primary)]">∞</div>
-                <div className="text-sm text-[var(--color-text-muted)]">Möjligheter att bidra</div>
-              </div>
+            <div className="mt-16 bg-gray-50 rounded-lg p-8 text-center">
+              <h3 className="text-xl font-semibold mb-3">En öppen idébank</h3>
+              <p className="text-[var(--color-text-muted)] mb-4">
+                Dokumenten rymmer flera års idéarbete, från långsiktiga visioner till förslag på konkreta reformer.
+                De är underlag för samtal, inte en redan beslutad politik. Framtidskommuner är en idé att utforska,
+                inte ett pågående kommunalt pilotprogram inom initiativet.
+              </p>
+              <Link href="/dokument" className="btn-secondary">Utforska dokumentbiblioteket</Link>
             </div>
           </div>
         </section>
@@ -369,9 +359,8 @@ export default function Home() {
                   <h3 className="text-xl font-semibold text-[var(--color-primary)]">Öppna projekt</h3>
                 </div>
                 <p className="text-[var(--color-text-muted)] mb-4 flex-grow">
-                  Några av oss har skissat på öppna verktyg i partiets anda – för demokratiskt
-                  deltagande och utbildning. De lever och utvecklas fristående, och partiet varken
-                  äger eller driver dem.
+                  Grundaren har också skissat på fristående, öppna verktyg för demokratiskt deltagande
+                  och utbildning. De är inte en förutsättning för ett framtida Fjärilsparti.
                 </p>
                 <div className="mt-auto flex flex-col gap-2 text-sm">
                   <a href="https://github.com/BjornKennethHolmstrom/DPOP" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-[var(--color-primary)] hover:underline">
@@ -393,7 +382,7 @@ export default function Home() {
                   <h3 className="text-xl font-semibold text-gray-900">Ditt manifest</h3>
                 </div>
                 <p className="text-gray-600 mb-4 flex-grow">
-                  Politik börjar med din vision. Formulera hur du vill att framtiden ska se ut – och hitta likasinnade.
+                  Politik kan börja med din egen vision. Formulera hur du vill att framtiden ska se ut, för din egen skull.
                 </p>
                 <div className="mt-auto">
                   <Link href="/manifest" className="btn-primary inline-flex items-center justify-center w-full">
@@ -413,12 +402,12 @@ export default function Home() {
               Var med och forma framtiden
             </h2>
             <p className="text-lg text-[var(--color-text-muted)] max-w-2xl mx-auto mb-8">
-              Vi är i en spännande utvecklingsfas där dina idéer och ditt engagemang kan göra stor skillnad. 
+              Fjärilspartiet är fortfarande i fröstadiet. Du behöver inte hålla med om alla idéer för att ta kontakt.
               Tillsammans kan vi skapa ett samhälle som fungerar bättre för alla.
             </p>
             <div className="flex justify-center space-x-4">
               <Link href="/bli-medlem" className="btn-primary">
-                Gå med i Fjärilspartiet
+                Var med från början
               </Link>
               <Link href="/dokument" className="btn-secondary">
                 Utforska våra dokument
@@ -427,8 +416,8 @@ export default function Home() {
 
             <br></br>
             <ShareButtons 
-              title="Fjärilspartiet - Ett parti för systemisk samhällsförnyelse"
-              description="Utforska våra lösningar för ett samhälle där alla kan blomstra. Vi kombinerar systemtänkande med konkret handling för att skapa positiv förändring."
+              title="Fjärilspartiet – ett frö till ett politiskt parti"
+              description="Utforska ett politiskt initiativ i fröstadiet och idéer för ett samhälle där människor och natur kan blomstra."
             />
           </div>
         </section>

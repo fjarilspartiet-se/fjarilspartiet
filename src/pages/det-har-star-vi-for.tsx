@@ -142,7 +142,7 @@ export default function PositionsPage() {
                 Läs våra förslag
               </Link>
               <Link href="/bli-medlem" className="btn-secondary">
-                Bli medlem
+                Var med från början
               </Link>
             </div>
           </div>

@@ -57,7 +57,7 @@ export default function BlogIndex({ posts }: BlogIndexProps) {
                 Vi arbetar på att få igång vår blogg. Håll utkik för kommande inlägg!
               </p>
               <Link href="/bli-medlem" className="btn-primary">
-                Bli medlem för att få uppdateringar →
+                Var med från början →
               </Link>
             </div>
           ) : (
@@ -184,12 +184,12 @@ export default function BlogIndex({ posts }: BlogIndexProps) {
               <div className="mt-16 bg-blue-50 rounded-lg p-8 text-center">
                 <h3 className="text-2xl font-bold mb-4">Håll dig uppdaterad</h3>
                 <p className="text-gray-600 mb-6 max-w-2xl mx-auto">
-                  Vill du få de senaste nyheterna och insikterna direkt? Bli medlem eller 
+                  Vill du följa utvecklingen? Utforska möjligheten att vara med från början eller
                   följ oss på sociala medier för att inte missa något.
                 </p>
                 <div className="flex justify-center gap-4">
                   <Link href="/bli-medlem" className="btn-primary">
-                    Bli medlem
+                    Var med från början
                   </Link>
                   <Link href="/kontakt" className="btn-secondary">
                     Kontakta oss

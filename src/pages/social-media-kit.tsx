@@ -2,7 +2,7 @@ import { useState } from 'react';
 import MainLayout from '../layouts/MainLayout';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Download, Grid, Monitor, Square, Copy, Users, Sprout, Brain } from 'lucide-react';
+import { Grid, Monitor, Square, Copy, Users, Sprout, Brain } from 'lucide-react';
 import SEO from '../components/SEO';
 
 // Define categories and materials
@@ -23,14 +23,6 @@ const SocialMediaKitPage = () => {
 
   // Define the materials with their categories
   const materials: Material[] = [
-    {
-      title: '📄 Textmallar (Markdown)',
-      description: 'Textmallar för inlägg och delning på sociala medier.',
-      files: {
-        md: "/social-media-delningskit/text-mallar.md"
-      },
-      category: "templates"
-    },
     {
       title: "AUBI infographic - landskap",
       description: "Visuell förklaring av Adaptiv Universell Basinkomst i landskapsformat.",
@@ -70,26 +62,6 @@ const SocialMediaKitPage = () => {
         svg: "/social-media-delningskit/framtidskommuner-square.svg"
       },
       category: "infographics"
-    },
-    {
-      title: "Bli medlem - landskapsformat",
-      description: "Inbjudan att bli medlem i Fjärilspartiet i landskapsformat.",
-      thumbnailPath: "/social-media-delningskit/bli-medlem-landskap-mall.png",
-      files: {
-        png: "/social-media-delningskit/bli-medlem-landskap-mall.png",
-        svg: "/social-media-delningskit/bli-medlem-landskap-mall.svg"
-      },
-      category: "templates"
-    },
-    {
-      title: "Bli medlem - kvadratiskt format",
-      description: "Inbjudan att bli medlem i Fjärilspartiet i kvadratiskt format.",
-      thumbnailPath: "/social-media-delningskit/bli-medlem-mall.png",
-      files: {
-        png: "/social-media-delningskit/bli-medlem-mall.png",
-        svg: "/social-media-delningskit/bli-medlem-mall.svg"
-      },
-      category: "templates"
     },
     {
       title: "Fjärilstransformation",
@@ -215,19 +187,7 @@ const SocialMediaKitPage = () => {
               Ladda ner och använd dessa mallar och grafik för att hjälpa sprida Fjärilspartiets budskap på sociala medier och andra plattformar.
             </p>
             
-            {/* Download complete kit button */}
-            <div className="mt-8">
-              <a 
-                href="/social-media-delningskit.zip" 
-                download
-                className="btn-primary inline-flex items-center text-lg px-8 py-3"
-              >
-                Ladda ner hela kitet <Download className="w-5 h-5 ml-2" />
-              </a>
-              <p className="text-sm text-gray-500 mt-2">
-                Alla filer packade i en ZIP-fil (SVG + PNG format)
-              </p>
-            </div>
+            <p className="text-sm text-gray-600 mt-4">Det äldre kompletta kitet är pausat tills dess innehåll har granskats. Enskilda illustrationer nedan är äldre idéunderlag, inte antagen politik.</p>
           </div>
           
           {/* Category filter */}
@@ -310,7 +270,7 @@ const SocialMediaKitPage = () => {
             <h2 className="text-2xl font-bold mb-4">Riktlinjer för användning</h2>
             <div className="space-y-4">
               <p>
-                Dessa material är fritt tillgängliga för alla medlemmar och supportrar av Fjärilspartiet att använda för att sprida vårt budskap.
+                Materialet speglar olika perioder av idéarbetet och kan behöva uppdateras innan det delas. Äldre medlemsvärvnings- och textmallar har pausats i denna katalog.
               </p>
               
               <h3 className="text-xl font-semibold">Tips för användning:</h3>
@@ -324,7 +284,7 @@ const SocialMediaKitPage = () => {
               
               <h3 className="text-xl font-semibold">Mallanvändning:</h3>
               <p>
-                Se filen <code>text-mallar.md</code> i det nedladdade kitet för exempel på text som fungerar väl med dessa mallar. Du kan också anpassa texten för att bättre passa din målgrupp.
+                Beskriv Fjärilspartiet som ett politiskt initiativ i fröstadiet, inte som en etablerad partiorganisation.
               </p>
             </div>
           </div>

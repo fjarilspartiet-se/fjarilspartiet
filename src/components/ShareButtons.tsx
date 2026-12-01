@@ -38,8 +38,8 @@ function XIcon({ className = '' }: { className?: string }) {
 }
 
 export default function ShareButtons({ 
-  title = 'Fjärilspartiet - Ett parti för systemisk samhällsförnyelse',
-  description = 'Vi utvecklar konkreta lösningar för ett samhälle där alla kan blomstra. Genom systemtänkande och omsorgsfull utveckling skapar vi strukturer som fungerar för både människor och miljö.',
+  title = 'Fjärilspartiet - Ett politiskt initiativ i fröstadiet',
+  description = 'Utforska idéer för ett samhälle som både fungerar och är värt att leva i. Fjärilspartiet är ett frö till ett politiskt parti.',
   className = ''
 }: ShareButtonsProps) {
   const [copied, setCopied] = useState(false);
