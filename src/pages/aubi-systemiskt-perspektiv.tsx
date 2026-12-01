@@ -1,10 +1,13 @@
+import { EditorialPage, Intro, TextLink } from '../components/Editorial';
 import { Shield, Recycle, Heart, Sprout, Users, ArrowRight, TrendingUp } from 'lucide-react';
 
 export default function AUBISystemic() {
   return (
-    <div className="max-w-4xl mx-auto space-y-8">
+    <EditorialPage title="Äldre AUBI-skiss – ett systemiskt perspektiv" description="Historisk modellskiss om AUBI. Belopp, finansiering och effekter är inte fastställda." canonical="/aubi-systemiskt-perspektiv">
+    <Intro eyebrow="Äldre idéspår · Under omprövning" title="AUBI – ett tidigare systemiskt perspektiv"><p>Här bevaras en äldre modellskiss som använder kretslopp som metafor. Beloppen, bidragstilläggen och finansieringsantagandena nedan är inte en aktuell budget eller en antagen reform. Effekterna är hypoteser, inte uppmätta resultat.</p><TextLink href="/det-har-star-vi-for#grundtrygghet">Nyare översikt över grundtrygghet och öppna frågor</TextLink><br/><TextLink href="/dokument?doc=str-245">STR-245 – underlag för vidare diskussion</TextLink></Intro>
+    <div className="max-w-4xl mx-auto space-y-8 px-4 py-10">
       <div className="text-center mb-12">
-        <h1 className="text-3xl font-bold mb-4">AUBI - Ett cirkulärt välfärdssystem</h1>
+        <h2 className="text-3xl font-bold mb-4">Den äldre kretsloppsidén</h2>
         <p className="text-lg text-gray-600">
           Precis som i naturen fungerar samhällsekonomin som ett kretslopp där resurser behöver 
           cirkulera för att skapa blomstring. AUBI är designat för att optimera detta flöde.
@@ -113,5 +116,6 @@ export default function AUBISystemic() {
         </p>
       </div>
     </div>
+    </EditorialPage>
   );
 }

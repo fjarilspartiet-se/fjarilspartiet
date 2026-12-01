@@ -5,45 +5,43 @@ interface UseButterflyAnimationOptions {
   storageKey?: string;
 }
 
+// v2 stores explicit choices only. The old key stored automatic defaults too,
+// so only an old false is migrated (respect an earlier opt-out).
 export const useButterflyAnimation = ({
   defaultEnabled = true,
   storageKey = 'fjaripartiet-butterfly-animation'
 }: UseButterflyAnimationOptions = {}) => {
-  // Start with false to match server-side rendering
-  const [isEnabled, setIsEnabled] = useState(false);
+  const [preference, setPreference] = useState<boolean | null>(null);
+  const [reduceMotion, setReduceMotion] = useState(false);
   const [isHydrated, setIsHydrated] = useState(false);
 
-  // Handle hydration
   useEffect(() => {
-    setIsHydrated(true);
-    
-    if (typeof window !== 'undefined') {
-      const stored = localStorage.getItem(storageKey);
-      if (stored !== null) {
-        try {
-          setIsEnabled(JSON.parse(stored));
-        } catch {
-          console.warn('Failed to parse butterfly animation setting, using default');
-          setIsEnabled(defaultEnabled);
-        }
+    const media = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const update = () => setReduceMotion(media.matches);
+    update();
+    try {
+      const stored = window.localStorage.getItem(`${storageKey}:v2`);
+      if (stored === 'true' || stored === 'false') {
+        setPreference(stored === 'true');
       } else {
-        setIsEnabled(defaultEnabled);
+        setPreference(window.localStorage.getItem(storageKey) === 'false' ? false : null);
       }
+    } catch {
+      setPreference(null);
     }
-  }, [defaultEnabled, storageKey]);
+    setIsHydrated(true);
+    media.addEventListener('change', update);
+    return () => media.removeEventListener('change', update);
+  }, [storageKey]);
 
-  // Save to localStorage when enabled state changes (but only after hydration)
-  useEffect(() => {
-    if (isHydrated && typeof window !== 'undefined') {
-      localStorage.setItem(storageKey, JSON.stringify(isEnabled));
+  const isEnabled = isHydrated && (preference ?? (defaultEnabled && !reduceMotion));
+  const choose = (enabled: boolean) => {
+    setPreference(enabled);
+    try {
+      window.localStorage.setItem(`${storageKey}:v2`, JSON.stringify(enabled));
+    } catch {
+      // A blocked storage setting must not prevent use during this visit.
     }
-  }, [isEnabled, storageKey, isHydrated]);
-
-  return {
-    isEnabled: isHydrated ? isEnabled : false, // Always false during SSR
-    enable: () => setIsEnabled(true),
-    disable: () => setIsEnabled(false),
-    toggle: () => setIsEnabled(prev => !prev),
-    isHydrated, // Expose hydration state
   };
+  return { isEnabled, enable: () => choose(true), disable: () => choose(false), toggle: () => choose(!isEnabled), isHydrated };
 };

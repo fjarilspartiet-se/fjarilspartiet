@@ -162,14 +162,18 @@ const SystemMap = () => {
     <div className="bg-white p-8 rounded-lg shadow-lg">
       <h3 className="text-2xl font-bold mb-6">Systemkarta</h3>
       <p className="text-gray-600 mb-8">
-        Utforska hur våra olika initiativ samverkar och förstärker varandra.
-        Klicka på en nod för att se dess kopplingar och effekter.
+        Utforska tänkta samband mellan tidigare idéspår.
+        Välj en nod för att se dess tänkta kopplingar och möjliga effekter.
       </p>
 
-      <div className="grid grid-cols-3 gap-8 mb-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
         {Object.values(nodes).map((node) => (
           <div
             key={node.id}
+            role="button"
+            tabIndex={0}
+            aria-pressed={activeNode === node.id}
+            onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); handleNodeClick(node.id); } }}
             className={`p-6 rounded-lg border-2 cursor-pointer transition-all ${
               getNodeColor(node.category)
             } ${
@@ -187,7 +191,7 @@ const SystemMap = () => {
             
             {activeNode === node.id && (
               <div className="mt-4 border-t pt-4">
-                <h5 className="font-semibold mb-2">Effekter:</h5>
+                <h5 className="font-semibold mb-2">Möjliga effekter:</h5>
                 <ul className="text-sm space-y-2">
                   {node.effects.map((effect, index) => (
                     <li key={index} className="flex items-center gap-2">
@@ -204,7 +208,7 @@ const SystemMap = () => {
 
       <div className="bg-gray-50 p-4 rounded-lg">
         <h4 className="font-semibold mb-2">Kategorier:</h4>
-        <div className="flex gap-4">
+        <div className="flex flex-wrap gap-4">
           <span className="flex items-center gap-2">
             <span className="w-4 h-4 rounded-full bg-blue-100 border-2 border-blue-500" />
             Kärninitiativ

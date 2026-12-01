@@ -69,7 +69,7 @@ export const AUBI_CONTENT = {
     },
     {
       title: 'Hur det skulle fungera',
-      description: 'Grundtanken är en trygg ekonomisk grund för alla som anpassar sig efter livssituation och det man bidrar med – inte en klumpsumma lika för alla oavsett behov. Exakta nivåer och finansiering spikar vi inte här; det behöver räknas fram noggrant och prövas, gärna först i en eller flera kommuner.',
+      description: 'Grundtrygghet och kompletterande stöd efter behov är möjliga idéspår. Äldre AUBI-modeller innehåller också bidragstillägg; deras roll behöver omprövas så att grundtryggheten inte villkoras av prestation. Exakta nivåer, finansiering och nationella konsekvenser är öppna frågor.',
       items: [
         { icon: Shield, text: 'En grundtrygghet för alla vuxna, oberoende av jobb eller livsfas' },
         { icon: Calculator, text: 'Tillägg utifrån livssituation och utifrån de samhällsinsatser man gör' },

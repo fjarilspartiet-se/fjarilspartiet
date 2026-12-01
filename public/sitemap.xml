@@ -23,10 +23,38 @@
       </url>
     
       <url>
-        <loc>https://fjarilspartiet.se/losningar</loc>
+        <loc>https://fjarilspartiet.se/det-har-star-vi-for</loc>
         
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
+      </url>
+    
+      <url>
+        <loc>https://fjarilspartiet.se/forslag</loc>
+        
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+      </url>
+    
+      <url>
+        <loc>https://fjarilspartiet.se/utforska</loc>
+        
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+      </url>
+    
+      <url>
+        <loc>https://fjarilspartiet.se/manifest</loc>
+        
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+      </url>
+    
+      <url>
+        <loc>https://fjarilspartiet.se/blogg</loc>
+        
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
       </url>
     
       <url>

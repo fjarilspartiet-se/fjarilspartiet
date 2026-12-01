@@ -178,6 +178,8 @@ const SystemEffects = () => {
           return (
             <button
               key={key}
+              type="button"
+              aria-pressed={activeSystem === key}
               onClick={() => setActiveSystem(key)}
               className={`px-4 py-2 rounded-lg flex items-center gap-2 ${
                 getColorClasses(key, activeSystem === key)
@@ -193,11 +195,9 @@ const SystemEffects = () => {
       <h3 className="text-2xl font-bold mb-4">
         {systems[activeSystem as keyof typeof systems].title}
       </h3>
-      <p className="text-gray-600 mb-8">
-        {systems[activeSystem as keyof typeof systems].description}
-      </p>
+      <p className="text-gray-600 mb-8">Äldre illustration av tänkbara positiva effekter. Sambanden behöver bedömas i sin kontext; de är inte garanterade resultat.</p>
 
-      <div className="grid grid-cols-4 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         {systems[activeSystem as keyof typeof systems].stages.map((stage, index) => (
           <div 
             key={index}

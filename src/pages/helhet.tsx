@@ -1,323 +1,37 @@
-import { useState, useEffect } from 'react';
-import MainLayout from '../layouts/MainLayout';
-import SystemEffects from '../components/SystemEffects';
-import SystemMap from '../components/SystemMap';
-import Tabs from '../components/Tabs';
-import { 
-  Brain, Heart, Users, 
-  Building, ArrowRight
-} from 'lucide-react';
-import Link from 'next/link';
-import SEO from '../components/SEO';
 import { useRouter } from 'next/router';
+import Link from 'next/link';
+import { EditorialPage, Intro, Section, TextLink } from '../components/Editorial';
+import SystemMap from '../components/SystemMap';
+import SystemEffects from '../components/SystemEffects';
 
-// Define the tabs
-const TABS = [
-  { id: 'systemmap', label: 'Systemöversikt', icon: Brain },
-  { id: 'systemeffects', label: 'Systemeffekter', icon: Building },
-  { id: 'wellbeing', label: 'Mänskligt välbefinnande', icon: Heart },
-  { id: 'yourrole', label: 'Din roll', icon: Users }
+const views = [
+  { id: 'systemmap', label: 'Samband och problem' },
+  { id: 'systemeffects', label: 'Möjliga kedjeeffekter' },
+  { id: 'wellbeing', label: 'Välbefinnande' },
+  { id: 'yourrole', label: 'Din egen roll' },
+];
+const loops = [
+  { title: 'Grundtrygghet', possible: ['Minskad ekonomisk otrygghet', 'Färre förebyggbara problem', 'Frigjord tid och kapacitet'], limits: ['Omställning och finansiering kräver resurser', 'Efterfrågan och arbetsval kan förändras', 'Kapacitet och priser behöver följas upp'] },
+  { title: 'Lokala matsystem', possible: ['Lokal kunskap och samverkan', 'Stärkt kompletterande försörjning', 'Möjlig ekologisk och social nytta'], limits: ['Mark, arbete, vatten och energi är begränsade', 'Lokal produktion är inte alltid effektivast', 'Regionala och nationella beroenden kvarstår'] },
+  { title: 'Demokratiskt deltagande', possible: ['Fler erfarenheter kommer fram', 'Bättre förståelse för vissa problem', 'Möjlighet till bättre förankrade beslut'], limits: ['Deltagande kan vara snedfördelat', 'Fler processer kan öka arbetsbördan', 'Mandat, resurser och ansvarsutkrävande behövs'] },
 ];
 
 export default function HelhetPage() {
-  const router = useRouter();
-  const [activeTab, setActiveTab] = useState('systemmap');
-
-  // Update active tab based on URL query
-  useEffect(() => {
-    const { tab } = router.query;
-    if (tab && typeof tab === 'string' && TABS.some(t => t.id === tab)) {
-      setActiveTab(tab);
-    }
-  }, [router.query]);
-
-  const handleTabChange = (tabId: string) => {
-    setActiveTab(tabId);
-    router.push(`/helhet?tab=${tabId}`, undefined, { shallow: true });
-  };
-
-  return (
-    <>
-      <SEO 
-        title="Systemisk helhetssyn"
-        description="Se hur Fjärilspartiets olika initiativ samverkar för att skapa omfattande positiv förändring. Genom att förstå samhällets system kan små, välplanerade förändringar leda till stora förbättringar."
-        canonical={`/helhet${activeTab === 'systemmap' ? '' : `?tab=${activeTab}`}`}
-      />
-      <MainLayout>
-        {/* Hero Section */}
-        <section className="bg-gradient-to-b from-blue-50 to-white">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-            <div className="text-center">
-              <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-                Systemisk samhällsförändring
-              </h1>
-              <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
-                Se hur våra olika initiativ samverkar för att skapa omfattande positiv förändring.
-                Genom att förstå och arbeta med systemets naturliga dynamik kan små, välplanerade
-                förändringar leda till stora förbättringar.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* Tabs Navigation */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-          <Tabs 
-            tabs={TABS}
-            activeTab={activeTab}
-            onTabChange={handleTabChange}
-          />
-
-          {/* System Map Tab */}
-          <div className={`transition-opacity duration-300 ${activeTab === 'systemmap' ? 'opacity-100' : 'opacity-0 hidden'}`}>
-            <section className="py-8">
-              <div className="text-center mb-12">
-                <h2 className="text-3xl font-bold mb-6">Ett sammanhängande system</h2>
-                <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                  Utforska hur våra olika initiativ kopplar samman och förstärker varandra.
-                  I ett välfungerande system skapar varje del positiva effekter som sprider
-                  sig genom hela samhället.
-                </p>
-              </div>
-              
-              <SystemMap />
-            </section>
-          </div>
-
-          {/* System Effects Tab */}
-          <div className={`transition-opacity duration-300 ${activeTab === 'systemeffects' ? 'opacity-100' : 'opacity-0 hidden'}`}>
-            <section className="py-8">
-              <div className="text-center mb-12">
-                <h2 className="text-3xl font-bold mb-6">Från del till helhet</h2>
-                <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                  Se hur enskilda förändringar skapar ringar på vattnet och transformerar
-                  hela samhället genom positiva återkopplingsloopar.
-                </p>
-              </div>
-              
-              <SystemEffects />
-            </section>
-          </div>
-
-          {/* Wellbeing Tab */}
-          <div className={`transition-opacity duration-300 ${activeTab === 'wellbeing' ? 'opacity-100' : 'opacity-0 hidden'}`}>
-            <section className="py-8">
-              <div className="text-center mb-12">
-                <h2 className="text-3xl font-bold mb-6">Systemiska effekter på mänskligt välbefinnande</h2>
-                <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                  Ett systemiskt perspektiv innebär att vi förstår hur samhällets strukturer påverkar 
-                  människors upplevelser av kärlek, mening och sammanhang. Genom att mäta dessa djupare 
-                  dimensioner kan vi skapa ett samhälle som främjar verkligt mänskligt blomstrande.
-                </p>
-              </div>
-              
-              <div className="bg-white p-8 rounded-lg shadow-lg">
-                <div className="grid md:grid-cols-3 gap-8 mb-8">
-                  <div className="bg-red-50 p-6 rounded-lg">
-                    <h3 className="text-xl font-semibold mb-4 text-red-700">Kärlek</h3>
-                    <ul className="space-y-3">
-                      <li className="flex items-start">
-                        <span className="text-red-600 mr-2">•</span>
-                        <span><strong>Självkärlek</strong>: Strukturer som främjar självmedkänsla och personlig omsorg</span>
-                      </li>
-                      <li className="flex items-start">
-                        <span className="text-red-600 mr-2">•</span>
-                        <span><strong>Mellanmänsklig kärlek</strong>: System som stödjer starka relationer och ömsesidig omsorg</span>
-                      </li>
-                      <li className="flex items-start">
-                        <span className="text-red-600 mr-2">•</span>
-                        <span><strong>Universell medkänsla</strong>: Samhällsstrukturer som uppmuntrar omsorg om alla människor</span>
-                      </li>
-                    </ul>
-                    <div className="mt-4 bg-white p-3 rounded-lg shadow-sm">
-                      <p className="text-sm text-gray-600">
-                        <strong>Systemisk påverkan:</strong> När människor har tid och trygghet stärks deras förmåga till djup kärlek och omsorg, vilket skapar positiva spiraler av tillit och samarbete.
-                      </p>
-                    </div>
-                  </div>
-                  
-                  <div className="bg-purple-50 p-6 rounded-lg">
-                    <h3 className="text-xl font-semibold mb-4 text-purple-700">Mening</h3>
-                    <ul className="space-y-3">
-                      <li className="flex items-start">
-                        <span className="text-purple-600 mr-2">•</span>
-                        <span><strong>Arbete och bidrag</strong>: Strukturer som möjliggör meningsfulla bidrag till samhället</span>
-                      </li>
-                      <li className="flex items-start">
-                        <span className="text-purple-600 mr-2">•</span>
-                        <span><strong>Kreativitet och fritid</strong>: System som stödjer skapande och personligt utforskande</span>
-                      </li>
-                      <li className="flex items-start">
-                        <span className="text-purple-600 mr-2">•</span>
-                        <span><strong>Livslångt lärande</strong>: Tillgång till kontinuerlig utveckling och kunskapssökande</span>
-                      </li>
-                    </ul>
-                    <div className="mt-4 bg-white p-3 rounded-lg shadow-sm">
-                      <p className="text-sm text-gray-600">
-                        <strong>Systemisk påverkan:</strong> När människor kan ägna sig åt meningsfulla aktiviteter ökar motivation, kreativitet och innovation i hela samhället.
-                      </p>
-                    </div>
-                  </div>
-                  
-                  <div className="bg-blue-50 p-6 rounded-lg">
-                    <h3 className="text-xl font-semibold mb-4 text-blue-700">Sammanhang</h3>
-                    <ul className="space-y-3">
-                      <li className="flex items-start">
-                        <span className="text-blue-600 mr-2">•</span>
-                        <span><strong>Inre sammanhang</strong>: Stöd för personlig integritet och självsäkerhet</span>
-                      </li>
-                      <li className="flex items-start">
-                        <span className="text-blue-600 mr-2">•</span>
-                        <span><strong>Socialt sammanhang</strong>: Strukturer för gemenskap och tillhörighet</span>
-                      </li>
-                      <li className="flex items-start">
-                        <span className="text-blue-600 mr-2">•</span>
-                        <span><strong>Naturligt sammanhang</strong>: Koppling till ekosystem och planetär hälsa</span>
-                      </li>
-                      <li className="flex items-start">
-                        <span className="text-blue-600 mr-2">•</span>
-                        <span><strong>Existentiellt sammanhang</strong>: Utrymme för andliga eller filosofiska dimensioner</span>
-                      </li>
-                    </ul>
-                    <div className="mt-4 bg-white p-3 rounded-lg shadow-sm">
-                      <p className="text-sm text-gray-600">
-                        <strong>Systemisk påverkan:</strong> Starka känsla av sammanhang ökar resiliens mot kriser och främjar långsiktigt tänkande.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-                
-                <div className="bg-yellow-50 p-6 rounded-lg">
-                  <h3 className="text-xl font-semibold mb-4 text-yellow-700">Lekfullhet som integrerande kraft</h3>
-                  <p className="text-gray-600 mb-4">
-                    När kärlek, mening och sammanhang finns i balans uppstår ofta en naturlig lekfullhet - en förmåga att utforska, 
-                    experimentera och njuta av livet med nyfikenhet och glädje. Lekfullhet kan ses som både en indikator på 
-                    och en katalysator för välbefinnande i systemet.
-                  </p>
-                  <div className="grid md:grid-cols-3 gap-4">
-                    <div className="bg-white p-3 rounded-lg shadow-sm">
-                      <p className="text-sm text-gray-600">
-                        <strong>Lekfull innovation:</strong> Människor som känner sig trygga utforskar kreativa lösningar på komplexa problem.
-                      </p>
-                    </div>
-                    <div className="bg-white p-3 rounded-lg shadow-sm">
-                      <p className="text-sm text-gray-600">
-                        <strong>Lekfull samverkan:</strong> Gemensam lek bygger tillit och stärker sociala band över gränser.
-                      </p>
-                    </div>
-                    <div className="bg-white p-3 rounded-lg shadow-sm">
-                      <p className="text-sm text-gray-600">
-                        <strong>Lekfull anpassning:</strong> Lekfulla gemenskaper är mer resilienta och anpassningsbara vid förändringar.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-                
-                <div className="mt-8 text-center">
-                  <p className="text-lg text-gray-600 max-w-3xl mx-auto mb-6">
-                    Genom att mäta hur våra samhällssystem påverkar kärlek, mening, sammanhang och lekfullhet får vi en 
-                    djupare förståelse för vad våra politiska och ekonomiska beslut faktiskt åstadkommer.
-                  </p>
-                </div>
-              </div>
-            </section>
-          </div>
-
-          {/* Case Studies Section - Mock examples */}
-          {/*<section className="py-16 bg-white">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <h2 className="text-3xl font-bold text-center mb-12">Verkliga exempel</h2>
-              
-              <div className="grid md:grid-cols-2 gap-8">
-                <CaseStudy
-                  title="Rosengårdens Gemenskapsodling"
-                  location="Malmö"
-                  icon={TreeDeciduous}
-                  description="Ett community garden-projekt som visar hur olika initiativ kan samverka för att skapa omfattande positiv förändring i ett område."
-                  results={[
-                    "Färska grönsaker till 50 familjer",
-                    "Nya vänskaper över kulturgränser",
-                    "Lärandemöjligheter för lokala skolor",
-                    "Inspiration till tre liknande projekt",
-                    "Två nya lokala matföretag startade"
-                  ]}
-                />
-
-                <CaseStudy
-                  title="Digital Demokrati i Praktiken"
-                  location="Umeå"
-                  icon={Network}
-                  description="Ett pilotprojekt där DidiS-plattformen användes för att koordinera lokala initiativ och möjliggöra medborgardeltagande i stadsplaneringen."
-                  results={[
-                    "300+ medborgare aktiva i beslutsprocesser",
-                    "Fem nya medborgarinitiativ startade",
-                    "Förbättrad dialog mellan kommun och invånare",
-                    "Ökad transparens i beslutsfattande",
-                    "Modell för andra kommuner"
-                  ]}
-                />
-              </div>
-            </div>
-          </section>*/}
-
-          {/* Your Role Tab */}
-          <div className={`transition-opacity duration-300 ${activeTab === 'yourrole' ? 'opacity-100' : 'opacity-0 hidden'}`}>
-            {/* Get Involved Section */}
-            <section className="py-16 bg-blue-50">
-              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                <h2 className="text-3xl font-bold mb-8">Din roll i förändringen</h2>
-                <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-12">
-                  Alla kan bidra till och dra nytta av dessa sammankopplade förbättringar. 
-                  Börja där du är och se hur ditt engagemang kan skapa ringar på vattnet.
-                </p>
-                
-                <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-8 text-left mb-12">
-                  <div className="bg-white p-6 rounded-lg shadow-sm">
-                    <Users className="w-8 h-8 text-blue-600 mb-4" />
-                    <h3 className="font-semibold mb-2">Engagera dig lokalt</h3>
-                    <p className="text-sm text-gray-600">
-                      Gå med i eller starta lokala initiativ. Varje liten insats gör skillnad.
-                    </p>
-                  </div>
-                  
-                  <div className="bg-white p-6 rounded-lg shadow-sm">
-                    <Brain className="w-8 h-8 text-purple-600 mb-4" />
-                    <h3 className="font-semibold mb-2">Dela kunskap</h3>
-                    <p className="text-sm text-gray-600">
-                      Bidra med dina erfarenheter och lär av andra. Tillsammans vet vi mer.
-                    </p>
-                  </div>
-                  
-                  <div className="bg-white p-6 rounded-lg shadow-sm">
-                    <Building className="w-8 h-8 text-green-600 mb-4" />
-                    <h3 className="font-semibold mb-2">Stöd lokalt</h3>
-                    <p className="text-sm text-gray-600">
-                      Handla lokalt och stöd initiativ i ditt område. Det stärker hela samhället.
-                    </p>
-                  </div>
-                  
-                  <div className="bg-white p-6 rounded-lg shadow-sm">
-                    <Heart className="w-8 h-8 text-red-600 mb-4" />
-                    <h3 className="font-semibold mb-2">Sprid ordet</h3>
-                    <p className="text-sm text-gray-600">
-                      Berätta för andra om positiva förändringar du ser. Inspiration sprider sig.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex justify-center gap-4">
-                  <Link href="/bli-medlem" className="btn-primary inline-flex items-center">
-                    Var med från början <ArrowRight className="w-4 h-4 ml-2" />
-                  </Link>
-                  <Link href="/kontakt" className="btn-secondary inline-flex items-center">
-                    Kontakta oss <ArrowRight className="w-4 h-4 ml-2" />
-                  </Link>
-                </div>
-              </div>
-            </section>
-          </div>
-        </div>
-      </MainLayout>
-    </>
-  );
+  const { query } = useRouter();
+  const view = views.find(item => item.id === query.tab)?.id || 'systemmap';
+  return <EditorialPage title="Samhällets samband" description="Utforska problemens rötter, återkoppling, möjliga kedjeeffekter och mänskligt välbefinnande." canonical="/helhet">
+    <Intro eyebrow="Utforska · Systemisk förståelse" title="Se sambanden utan att förlora delarna."><p>En förändring på ett område kan påverka många andra. Det öppnar möjligheter, men också risker och målkonflikter. Systemtänkande hjälper oss att ställa frågor, inte att förutsäga alla svar.</p></Intro>
+    <div className="fp-wrap fp-view-nav"><nav className="fp-inline-nav" aria-label="Fördjupningsområden">{views.map(item => <Link key={item.id} href={`/helhet?tab=${item.id}`} shallow aria-current={view === item.id ? 'page' : undefined}>{item.label}</Link>)}</nav></div>
+    {view === 'systemmap' && <>
+      <Section title="När problemen återkommer"><p className="fp-section-lead">Driftloopen visar ett möjligt mönster: problem uppmärksammas eller hanteras för sent och kommer sedan tillbaka.</p><ol className="fp-loop">{['Problem byggs upp', 'Krisen blir synlig', 'Akuta åtgärder', 'Bakomliggande orsaker kvarstår'].map((step, i) => <li key={step}><span>{i + 1}</span>{step}</li>)}</ol><p>Problemen kan då återkomma. Men ibland är problemet redan känt och hindret är i stället intressen, mandat, resurser eller målkonflikter. Det behövs olika svar beroende på vad som faktiskt hindrar förändringen.</p><TextLink href="/dokument?doc=str-110">Adaptiv styrningsmodell – underlag för vidareutveckling</TextLink></Section>
+      <Section title="Förändring nära och långt bort" tone="green"><div className="fp-reading"><p>En idé är att ge kommuner utrymme att undersöka och pröva reformer inom lämpliga ramar. Framtidskommuner är ett förslag, inte ett pågående pilotprogram. Rättigheter, mandat, resurser och övergångsskydd behöver finnas på plats.</p><p>Alla reformer kan inte testas lokalt. Samordning över gränser behövs när konsekvenser, beroenden eller kapacitet kräver det.</p><TextLink href="/forslag?tab=framtidskommuner">Fördjupa Framtidskommuner</TextLink></div></Section>
+      <Section title="Äldre systemkarta"><p>Den interaktiva kartan nedan visar tidigare idéspår. Kopplingar och effekter är tänkta möjligheter, inte uppmätta orsakssamband eller bindande systemarkitektur.</p><details className="fp-details"><summary>Öppna systemkartan</summary><SystemMap /></details></Section>
+    </>}
+    {view === 'systemeffects' && <>
+      <Section title="Positiva kedjeeffekter och deras förutsättningar"><p className="fp-section-lead">Om problem löses vid roten kan resurser frigöras. Det kan ge nya möjligheter att förbättra livsvillkor, minska belastning eller ge plats för vila. Men vinsterna är inte garanterade.</p><div className="fp-grid fp-grid-three">{loops.map(loop => <article key={loop.title} className="fp-topic"><h3>{loop.title}</h3><h4>Möjlig kedja</h4><ol className="fp-chain">{loop.possible.map(item => <li key={item}>{item}</li>)}</ol><h4>Risker och begränsningar</h4><ul className="fp-limit-list">{loop.limits.map(item => <li key={item}>{item}</li>)}</ul></article>)}</div><p className="fp-small">Illustrativa hypoteser, inte uppmätta effekter. Omställningskostnader, tid, fördelning och alternativ behöver beaktas.</p></Section>
+      <Section title="Tidigare illustrationer" tone="warm"><p>De äldre effektkedjorna fokuserar på positiva möjligheter. De är inte prognoser eller bevis för att en viss reform fungerar.</p><details className="fp-details"><summary>Öppna äldre effektillustrationer</summary><SystemEffects /></details></Section>
+    </>}
+    {view === 'wellbeing' && <Section title="Kärlek, mening och sammanhang"><div className="fp-reading"><p>Idén om KMSI, Kärlek, Mening, Sammanhang-Index, är en tankelek om samhällelig framgång bortom ekonomiska mått. Den ställer frågan om hur våra institutioner påverkar det som gör livet värt att leva.</p><h3>Kärlek och omsorg</h3><p>Trygghet, tid för relationer och möjlighet till närvaro. Ingen kan tvingas känna kärlek eller enighet.</p><h3>Mening och sammanhang</h3><p>Frihet att finna sin egen väg, tillgång till kultur, natur, kunskap och gemenskap – även möjlighet att välja ett annat liv än vad omgivningen förväntar sig.</p><h3>Lekfullhet</h3><p>Lek, glädje och kreativitet har ett värde i sig, inte bara som verktyg för innovation eller produktivitet.</p><p>KMSI är inte ett validerat index. Upplevelser får aldrig användas för att rangordna människor eller villkora rättigheter.</p><TextLink href="/vision#kmsi">Visionens resonemang om KMSI</TextLink></div></Section>}
+    {view === 'yourrole' && <Section title="Förändring utan prestationskrav"><div className="fp-reading"><p>Det går att utforska samhällsfrågor genom samtal, kunskapsdelning, praktiska initiativ och egna reflektioner. Det behöver inte ske inom Fjärilspartiet eller innebära politiskt engagemang.</p><p>Att lyssna på en granne, delta i föreningsliv eller göra något som har mening för en själv kan ha värde även utan en större plan.</p><TextLink href="/manifest">Ditt manifest</TextLink><br/><TextLink href="/blogg/forandra-pa-fjarilars-vis">Att förändra världen på fjärilars vis</TextLink></div></Section>}
+  </EditorialPage>;
 }

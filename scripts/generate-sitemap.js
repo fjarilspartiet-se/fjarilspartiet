@@ -9,7 +9,11 @@ const staticPages = [
   { id: '', priority: 1.0, changeFreq: 'weekly' }, // Home page
   { id: 'om-oss', priority: 0.9, changeFreq: 'monthly' },
   { id: 'vision', priority: 0.9, changeFreq: 'monthly' },
-  { id: 'losningar', priority: 0.9, changeFreq: 'monthly' },
+  { id: 'det-har-star-vi-for', priority: 0.9, changeFreq: 'monthly' },
+  { id: 'forslag', priority: 0.7, changeFreq: 'monthly' },
+  { id: 'utforska', priority: 0.8, changeFreq: 'monthly' },
+  { id: 'manifest', priority: 0.7, changeFreq: 'monthly' },
+  { id: 'blogg', priority: 0.7, changeFreq: 'monthly' },
   { id: 'helhet', priority: 0.8, changeFreq: 'monthly' },
   { id: 'bli-medlem', priority: 0.8, changeFreq: 'monthly' },
   { id: 'dokument', priority: 0.8, changeFreq: 'weekly' },

@@ -20,11 +20,11 @@ import SEO from '../components/SEO';
 const tabSEO = {
   framtidskommuner: {
     title: "Närmare människorna – Framtidskommuner",
-    description: "Vårt främsta förslag: flytta makt, pengar och frihet närmare människorna, så att problem kan lösas där de uppstår."
+    description: "Ett förslag om lokal handlingsförmåga och institutionellt lärande."
   },
   aubi: {
     title: "Trygghet när jobben förändras",
-    description: "AUBI – en adaptiv basinkomst som gör det möjligt att våga byta bana, vidareutbilda sig eller starta eget utan att riskera allt."
+    description: "AUBI – ett tidigare förslag till ekonomisk grundtrygghet, med öppna frågor om utformning och finansiering."
   },
   hallbarhet: {
     title: "Hållbarhet – ett samhälle som klarar kriser",
@@ -64,9 +64,7 @@ export default function SolutionsPage() {
   // Update active tab based on URL query
   useEffect(() => {
     const { tab } = router.query;
-    if (tab && typeof tab === 'string' && tab in tabSEO) {
-      setActiveTab(tab);
-    }
+    setActiveTab(typeof tab === 'string' && Object.prototype.hasOwnProperty.call(tabSEO, tab) ? tab : 'framtidskommuner');
   }, [router.query]);
 
   // Get SEO data for current tab
@@ -89,16 +87,17 @@ export default function SolutionsPage() {
           {/* Framing intro */}
           <div className="max-w-3xl mx-auto text-center mb-10">
             <h1 className="text-3xl md:text-4xl font-bold text-[var(--color-primary)] mb-4">
-              Vi lovar inte färdiga svar – vi bygger förmågan att hitta dem
+              Fördjupade reformförslag
             </h1>
             <p className="text-lg text-[var(--color-text-muted)]">
-              De flesta partier säljer färdiga lösningar. Vi tror på något annat: att skapa
-              förutsättningarna för att rätt lösningar ska kunna växa fram, testas och rättas till –
-              där problemen finns. Förslagen nedan är just det – förslag att pröva, inte färdiga sanningar.
+              Här finns tidigare idéspår om Framtidskommuner, AUBI, hållbarhet, demokrati och utbildning.
+              De har utvecklats vid olika tillfällen och är under fortsatt sakpolitisk omprövning.
+              Läs exemplen och effektillustrationerna som möjliga vägar, inte som antagen politik,
+              genomförda piloter eller verifierade prognoser. Se även den nyare översikten över riktningar och öppna frågor.
             </p>
             <p className="mt-4 text-base">
               <Link href="/det-har-star-vi-for" className="text-[var(--color-primary)] underline underline-offset-2 hover:opacity-80">
-                Vill du se var vi står i de stora frågorna? →
+                Till översikten över politiska idéer →
               </Link>
             </p>
           </div>
@@ -221,7 +220,7 @@ export default function SolutionsPage() {
           <div className="mt-12 text-center">
             <ShareButtons 
               title="Förslag att pröva – Fjärilspartiet"
-              description="Vi lovar inte färdiga svar – vi vill bygga förmågan att hitta dem, genom att flytta besluten närmare människorna."
+              description="Fördjupade reformidéer från olika perioder, under fortsatt omprövning."
             />
           </div>
         </div>
