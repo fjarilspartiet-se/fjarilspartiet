@@ -14,6 +14,9 @@ relaterade-dokument:
   - OPS-205 # Säkerhetsramverk
 ---
 
+> **Redaktionell läsanvisning (H8-E5, 2026-12-01):** Äldre beskrivning av AI-användning i initiativet. Modellgenererade svar är inte oberoende bekräftelse och förklaringar om träning eller säkerhet kan vara inaktuella. Faktisk användning är grundarens arbete med AI-stöd, inte ett kollektivt demokratiskt beslut. Interna arbetsformer behandlas i H8-F.
+
+
 ### Vårt förhållningssätt till A.I. (artificiell intelligens)
 
 #### **Sammanfattning**  

@@ -10,6 +10,9 @@ relaterade-dokument:
   - STR-501 - Digital etik och datasuveränitet
 ---
 
+> **Redaktionell läsanvisning (H8-E5, 2026-12-01):** Äldre filosofisk AI-orientering. Framtida artificiellt medvetande och moraliska rättigheter är öppna frågor, inte etablerade fakta. STR-505 förtydligar ansvar, rättelse och riskbedömning.
+
+
 ## Förhållande till Artificiell Intelligens (AI)
 
 Fjärilspartiet ser utvecklingen av artificiell intelligens (AI) som en av vår tids mest avgörande teknologiska förändringar, med potential att både förbättra och utmana våra samhällsstrukturer, ekonomier och etiska system. Vår vision för AI präglas av försiktighet, människocentrering och en långsiktig etik som beaktar både mänskliga och, i framtiden, potentiellt medvetna AI-varelsers rättigheter.

@@ -8,10 +8,13 @@ ansvarig: Björn Kenneth Holmström
 roll: Grundare och teknisk samordnare
 relaterade-dokument:
   - STR-502 # Förhållande till artificiell intelligens
-  - STR-218 # Datasuveränitet och digital autonomi
+  - STR-220 # Datasuveränitet och digital autonomi
   - STR-103 # Etik för jämvikt och sammanlänkning
   - OPS-104 # Försäkran om icke-korruption för digitala lösningar
 ---
+
+> **Redaktionell läsanvisning (H8-E5, 2026-12-01):** Äldre AI-designskiss. Läs STR-505 för riskproportionerlig prövning, systemrisk och oberoende granskning. Öppen kod och distribuerad kontroll är möjligheter, inte säkerhetsgarantier. Den tidigare felhänvisningen till STR-218 som datadokument har korrigerats till STR-220.
+
 
 # AI-etik och utvecklingsriktlinjer
 ## Ett ramverk för ansvarsfull AI-utveckling

@@ -14,6 +14,9 @@ relaterade-dokument:
 
 ---
 
+> **Redaktionell läsanvisning (H8-E5, 2026-12-01):** Äldre teknikramverk. STR-220, STR-505, STR-503 och STR-506 förtydligar funktion, risk, rätten att avstå, integritet och genomförbarhet. Dokumentet är inte en antagen teknisk standard eller etablerad verksamhetsplan.
+
+
 ## Inledning
 OPS-300 beskriver Fjärilspartiets teknologiska ramverk som styr användning och utveckling av teknik för att främja hållbarhet, social rättvisa, och en holistisk framtidssyn. Teknologi är ett kraftfullt verktyg för förändring och innovation, men den bör användas ansvarsfullt och med hänsyn till etiska och långsiktiga effekter. Målet är att skapa ett teknologiskt system som stöder individens frihet, skyddar integriteten och samtidigt möjliggör framsteg inom områden som hälsa, utbildning, säkerhet och global integration.
 

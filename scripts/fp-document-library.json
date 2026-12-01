@@ -179,7 +179,15 @@
     "STR-402",
     "STR-403",
     "TAK-501",
-    "TAK-502"
+    "TAK-502",
+    "STR-220",
+    "STR-505",
+    "STR-506",
+    "STR-226",
+    "STR-305",
+    "STR-229",
+    "STR-503",
+    "STR-306"
   ],
   "overrides": {
     "STR-010": {
@@ -895,6 +903,187 @@
         "STR-401",
         "STR-222",
         "STR-249"
+      ]
+    },
+    "STR-220": {
+      "function": "Policyankare – digital autonomi",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte fullständigt empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-505",
+        "STR-506",
+        "STR-241",
+        "STR-250"
+      ]
+    },
+    "STR-505": {
+      "function": "Policyankare – AI och teknikstyrning",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte fullständigt empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-220",
+        "STR-246",
+        "STR-251",
+        "STR-506"
+      ]
+    },
+    "STR-506": {
+      "function": "Policyankare – samhällsviktig kontinuitet",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte fullständigt empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-220",
+        "STR-226",
+        "TAK-502",
+        "STR-248"
+      ]
+    },
+    "STR-226": {
+      "function": "Policyankare – försvar och säkerhet",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte fullständigt empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-305",
+        "STR-506",
+        "STR-103",
+        "STR-213"
+      ]
+    },
+    "STR-305": {
+      "function": "Policyankare – fred och konflikthantering",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte fullständigt empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-226",
+        "STR-304",
+        "STR-306",
+        "STR-303"
+      ]
+    },
+    "STR-229": {
+      "function": "Fördjupning – medier och kunskap",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte fullständigt empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-250",
+        "STR-251",
+        "STR-220",
+        "STR-505"
+      ]
+    },
+    "STR-503": {
+      "function": "Fördjupning – bioetik och neuroteknik",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte fullständigt empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-103",
+        "STR-224",
+        "STR-505",
+        "STR-220"
+      ]
+    },
+    "STR-306": {
+      "function": "Fördjupning – internationell ekonomi",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ riktning och designhypoteser; inte fullständigt empiriskt eller rättsligt validerad reform",
+      "relatedReading": [
+        "STR-304",
+        "STR-218",
+        "STR-246",
+        "STR-245"
+      ]
+    },
+    "STR-501": {
+      "note": "STR-220 är det samlade nyare underlaget. Full kontroll, samtycke till all databehandling och ovillkorlig radering är inte generella gällande rättigheter; pröva befintlig tillsyn innan ett nytt integritetsråd föreslås.",
+      "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
+      "relatedReading": [
+        "STR-220"
+      ],
+      "editorialStatus": "historiskt",
+      "successor": "STR-220"
+    },
+    "STR-221": {
+      "note": "Äldre AI-designskiss. Läs STR-505 för riskproportionerlig prövning, systemrisk och oberoende granskning. Öppen kod och distribuerad kontroll är möjligheter, inte säkerhetsgarantier. Den tidigare felhänvisningen till STR-218 som datadokument har korrigerats till STR-220.",
+      "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
+      "relatedReading": [
+        "STR-505",
+        "STR-220"
+      ],
+      "editorialStatus": "historiskt",
+      "successor": "STR-505"
+    },
+    "STR-502": {
+      "note": "Äldre filosofisk AI-orientering. Framtida artificiellt medvetande och moraliska rättigheter är öppna frågor, inte etablerade fakta. STR-505 förtydligar ansvar, rättelse och riskbedömning.",
+      "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
+      "relatedReading": [
+        "STR-505",
+        "STR-103"
+      ]
+    },
+    "STR-225": {
+      "note": "Historisk integrationsskiss. AUBI, DidiS och DPOP förutsätter inte ett gemensamt register, en identitet eller gemensam politisk styrning. De tidigare felhänvisningarna till STR-218/219 har korrigerats till STR-220/221. Läs STR-220 och STR-506 för ändamålsbegränsning och kontinuitet.",
+      "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
+      "relatedReading": [
+        "STR-220",
+        "STR-506"
+      ],
+      "editorialStatus": "historiskt",
+      "successor": "STR-220"
+    },
+    "STR-504": {
+      "note": "Tekniklistor och benämningar som tillåtna eller godkända är äldre förslag, inte bedömningar av aktuell rätt eller medicinska godkännanden. STR-503 är det nyare bioetiska underlaget. Ingen klinisk eller teknisk rekommendation lämnas.",
+      "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
+      "relatedReading": [
+        "STR-503"
+      ],
+      "editorialStatus": "historiskt",
+      "successor": "STR-503"
+    },
+    "STR-301": {
+      "note": "Den äldre nätverks- och expansionsplanen beskriver inte etablerade samarbeten. STR-303 skiljer rådighet från framtidsvision; gemensamma mandat, pengar och plattformar får inte förutsättas. Läs STR-011 och STR-303.",
+      "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
+      "relatedReading": [
+        "STR-011",
+        "STR-303"
+      ],
+      "editorialStatus": "historiskt",
+      "successor": "STR-303"
+    },
+    "STR-303": {
+      "note": "Rådighetstrappan är användbar som skillnad mellan eget arbete, inflytande och behörigt mandat, inte som en linjär expansionsplan. Initiativet har en aktiv grundare och inget kommunalt mandat. Flera AI-modeller är inte oberoende bekräftelse; se STR-251. Äldre fallbeskrivningar har inte nyvaliderats. STR-110 kräver inte pilot för varje åtgärd.",
+      "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
+      "relatedReading": [
+        "STR-251",
+        "STR-110",
+        "STR-306"
+      ]
+    },
+    "OPS-300": {
+      "note": "Äldre teknikramverk. STR-220, STR-505, STR-503 och STR-506 förtydligar funktion, risk, rätten att avstå, integritet och genomförbarhet. Dokumentet är inte en antagen teknisk standard eller etablerad verksamhetsplan.",
+      "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
+      "relatedReading": [
+        "STR-220",
+        "STR-505",
+        "STR-503",
+        "STR-506"
+      ]
+    },
+    "OPS-400": {
+      "note": "Historisk organisationsskiss. De tre nätverksnivåerna, råden och arbetsgrupperna är inte etablerade genom detta dokument. Självständiga initiativ behåller egna mandat, resurser och data; STR-011 och STR-303 är nyare läsingångar.",
+      "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
+      "relatedReading": [
+        "STR-011",
+        "STR-303"
+      ],
+      "editorialStatus": "historiskt",
+      "successor": "STR-303"
+    },
+    "OPS-106": {
+      "note": "Äldre beskrivning av AI-användning i initiativet. Modellgenererade svar är inte oberoende bekräftelse och förklaringar om träning eller säkerhet kan vara inaktuella. Faktisk användning är grundarens arbete med AI-stöd, inte ett kollektivt demokratiskt beslut. Interna arbetsformer behandlas i H8-F.",
+      "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
+      "relatedReading": [
+        "STR-505",
+        "STR-251"
       ]
     }
   }

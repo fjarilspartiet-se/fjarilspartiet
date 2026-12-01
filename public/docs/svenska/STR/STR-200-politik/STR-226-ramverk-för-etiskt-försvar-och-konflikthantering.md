@@ -1,176 +1,59 @@
 # STR-226
 ---
 dokumentid: STR-226
-titel: Ramverk för etiskt försvar och konflikthantering
-version: 1.0
-senast-uppdaterad: 2024-11-13
+titel: Etiskt försvar, mänsklig säkerhet och återhämtning
+version: 2.0
+status: Utkast för diskussion – H8-E5, inte antagen politik
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och teknisk samordnare
+roll: Grundare
+ersätter: 1.0
 relaterade-dokument:
-  - STR-103 # Etik för jämvikt och sammanlänkning
-  - STR-213 # Styrningens evolution
-  - STR-403 # Etiskt ramverk för relation till djur, växter och natur
-  - STR-502 # Förhållande till artificiell intelligens
-  - TAK-106 # Konflikthantering och medling
+  - STR-305
+  - STR-506
+  - STR-103
+  - STR-213
+  - STR-403
+  - STR-011
+  - TAK-502
 ---
 
-# Ramverk för etiskt försvar och konflikthantering
-## Ett transformativt perspektiv på säkerhet och konflikt
+# Etiskt försvar, mänsklig säkerhet och återhämtning
 
-### 1. Vision och grundprinciper
+Fred är inte bara frånvaro av strider, utan en möjlighet att leva utan rädsla, förtryck och förstörelse. Denna ambition behöver kunna förenas med en faktisk förmåga att skydda människor och samhällsfunktioner när någon hotar dem. Fredssträvanden, skydd och ansvar hör samman men är inte utbytbara.
 
-#### 1.1 Övergripande mål
-- Minimera mänskligt lidande i konfliktsituationer
-- Utveckla effektiva icke-dödliga försvarsmetoder
-- Bevara kritisk infrastruktur under konflikter
-- Möjliggöra snabb återhämtning efter konflikter
+## 1. Rättsliga och etiska gränser
 
-#### 1.2 Etiska riktlinjer
-- **Proportionalitet**
-  - Använda minimal nödvändig kraft
-  - Prioritera reversibla metoder
-  - Undvika permanent skada
-  - Skydda civila och miljö
+FN-stadgan anger grundläggande regler om fredlig lösning av tvister, våldsförbudet och självförsvar (artiklarna 2, 33 och 51). Internationell humanitär rätt reglerar hur väpnad konflikt får föras, oberoende av bedömningen av varför den uppstått. Distinktion mellan civila och militära mål, proportionalitet och genomförbara försiktighetsåtgärder är centrala. En bedömning av rätt att använda våld får inte förväxlas med bedömningen av hur våld används.
 
-- **Humanitet**
-  - Respekt för mänsklig värdighet
-  - Hänsyn till psykologiska effekter
-  - Fokus på rehabilitering
-  - Stöd för återintegrering
+Den etiska riktningen är att minimera lidande, skydda civila och livsmiljöer och undvika onödig eskalering. Det innebär inte att en mindre våldsam metod alltid har samma skyddsförmåga eller att utebliven handling alltid minskar skada. Berördas rättigheter, hotets karaktär och verklig kapacitet måste vägas in inom tillämplig rätt.
 
-### 2. Teknologisk utveckling
+## 2. Kompletterande funktioner
 
-#### 2.1 Icke-dödliga vapensystem
-- **Fysiska system**
-  - Akustiska vapen med reversibel effekt
-  - Elektromagnetiska pulsvapen för fordonsstopp
-  - Kinetiska system med minimal skaderisk
-  - Avancerade nät- och fasthållningssystem
+| Funktion | Innehåll |
+|---|---|
+| Konfliktförebyggande | Diplomati, förtroende, hantering av intressekonflikter, rättvisa och tidig handling (STR-305). |
+| Civilt skydd | Vård, försörjning, räddningsförmåga, information och stöd till drabbade (STR-506). |
+| Försvar | Laglig, uthållig förmåga att skydda människor, territorium och demokratiska institutioner. |
+| Internationell säkerhet | Samarbete, gemensamma åtaganden, vapenkontroll och verifierbarhet. |
+| Återhämtning | Rehabilitering, återuppbyggnad, rättvisa och miljörestaurering. |
 
-- **Elektroniska system**
-  - Cybersystem för infrastrukturskydd
-  - Kommunikationsstörning utan permanent skada
-  - Precisionsriktad elektronisk warfare
-  - Autonoma försvarssystem med etiska begränsningar
+Möjliga reformer behöver prövas mot hotbild, kostnader, bemanning, tekniska och materiella beroenden, internationella åtaganden och alternativa användningar av resurser. Sverige kan inte ensidigt garantera att andra avstår från våld. Å andra sidan ger ökad militär kapacitet inte automatiskt en bättre långsiktig fred. Inga styrkemål, alliansförändringar, upphandlingsbelopp eller konkreta militära operationskoncept fastställs här.
 
-#### 2.2 Skyddsteknologi
-- **Defensiva system**
-  - Aktiva skyddssystem för infrastruktur
-  - Automatiska evakueringssystem
-  - Resilient kommunikationsinfrastruktur
-  - Distribuerade försvarsnätverk
+## 3. Mindre skadliga skyddsmöjligheter
 
-- **Återhämtningsteknologi**
-  - Snabbåterställande infrastruktursystem
-  - Självläkande material och strukturer
-  - Modulära ersättningssystem
-  - Miljösanerande teknologier
+Den äldre visionen betonade icke-dödliga försvarsmetoder, skyddsteknik, återställning av infrastruktur och etisk utbildning. Kärnan bevaras: jämför alternativ efter verklig skyddsförmåga och både omedelbara och långsiktiga skador. Benämningen icke-dödlig är ingen garanti för reversibilitet eller frånvaro av allvarlig skada. Inga specifika vapenteknologier ges förtur genom sitt namn. Utbildning i folkrätt, deeskalering och respekt för människor behöver vara förenad med ansvar, faktisk kompetens och oberoende kontroll.
 
-### 3. Strategisk implementation
+AI får inte ersätta mänskligt och rättsligt ansvar för våldsanvändning. Risker med självständiga system, felaktig klassificering, kontrollförlust och eskalering behöver särskild internationell och rättslig prövning. Allmän civil AI-reglering kan inte antas lösa frågor om militär användning. Den här texten är inte en teknisk specifikation för vapensystem.
 
-#### 3.1 Försvarsstruktur
-- **Organisation**
-  - Decentraliserad kommandostruktur
-  - Flexibla responsenheter
-  - Integrerade civila-militära team
-  - Specialiserade icke-våldenheter
+## 4. Demokratisk kontroll och långsiktig fred
 
-- **Utbildning**
-  - Etisk träning för all personal
-  - Konfliktdeeskalering
-  - Icke-våldsmetoder
-  - Kulturell förståelse
+Försvarsbeslut behöver tydliga befogenheter, professionellt genomförande, skydd för känsliga uppgifter och legitim demokratisk granskning. Förstärkning av beredskap ska inte bli ett obestämt undantag från rättigheter. Eventuell plikt, reservorganisation eller civil-militär samordning behöver egen prövning av nödvändighet, proportionalitet, arbetsvillkor och konsekvenser för andra verksamheter.
 
-#### 3.2 Operativa riktlinjer
-- **Beslutsprocesser**
-  - Etiska checklistor för vapenval
-  - Realtidsutvärdering av konsekvenser
-  - Transparenta befälskedjor
-  - Tydliga eskaleringsnivåer
+Nedrustning och omställning av militära resurser förblir en långsiktig möjlighet när säkerhet, ömsesidiga åtaganden och verifiering gör det försvarbart. Förhandling behöver kunna fortgå även när andra säkerhetsfunktioner behövs. Humanitär hjälp bör vägledas av behov och oberoende, inte göras till belöning för politisk lojalitet. Ingen drabbad behöver förlåta för att få hjälp.
 
-- **Samordning**
-  - Civil-militär koordinering
-  - Internationellt samarbete
-  - Humanitära korridorer
-  - Skydd av kritisk infrastruktur
+## 5. Nästa frågor
 
-### 4. Forskning och utveckling
+Utgå från befintlig försvars- och beredskapsorganisation och pröva luckor innan nya organ skapas. Undersök civil kapacitet, skydd av kritiska försörjningskedjor, folkrättslig utbildning, robust informationsmiljö och former för långsiktigt fredsarbete. Bedöm även alternativkostnaden för vård, utbildning och ekologiska åtgärder utan att förutsätta att en viss budgetfördelning är given.
 
-#### 4.1 Prioriterade forskningsområden
-- **Teknologi**
-  - Icke-dödliga vapensystem
-  - Skyddssystem för infrastruktur
-  - Återhämtningsteknologi
-  - AI-stödd konfliktprediktion
-
-- **Psykologi och beteende**
-  - Konfliktdeeskalering
-  - Kollektiv psykologi
-  - Traumahantering
-  - Återintegrering
-
-#### 4.2 Etisk översyn
-- **Granskningsprocesser**
-  - Etiska kommittéer
-  - Konsekvensanalyser
-  - Långtidseffektstudier
-  - Samhällsdialog
-
-### 5. Internationellt samarbete
-
-#### 5.1 Standarder och protokoll
-- **Vapenkontroll**
-  - Internationella överenskommelser
-  - Verifikationssystem
-  - Transparensmekanismer
-  - Gemensamma begränsningar
-
-- **Kunskapsdelning**
-  - Best practices
-  - Forskningssamarbeten
-  - Träningsprogram
-  - Erfarenhetsutbyte
-
-#### 5.2 Konfliktförebyggande
-- **Tidiga varningssystem**
-  - Internationell övervakning
-  - Datadriven konfliktprediktion
-  - Preventiv diplomati
-  - Kulturellt utbyte
-
-### 6. Eftervård och återuppbyggnad
-
-#### 6.1 Återhämtningsprogram
-- **Samhällsåterbyggnad**
-  - Snabb infrastrukturåterställning
-  - Psykosocialt stöd
-  - Ekonomisk återhämtning
-  - Miljörestaurering
-
-- **Konfliktlösning**
-  - Försoningsprocesser
-  - Rättviseprocesser
-  - Samhällsintegration
-  - Fredsbyggande
-
-### 7. Utvärdering och anpassning
-
-#### 7.1 Effektivitetsmätning
-- **Indikatorer**
-  - Skademinimering
-  - Infrastrukturbevarande
-  - Konfliktlösningsgrad
-  - Återhämtningstid
-
-- **Återkoppling**
-  - Systematisk utvärdering
-  - Lärdomar från insatser
-  - Teknologisk effektivitet
-  - Samhällspåverkan
-
-#### 7.2 Policyutveckling
-- **Anpassning**
-  - Uppdatering av doktriner
-  - Teknologisk integration
-  - Taktisk evolution
-  - Etisk vidareutveckling
+Källankare: [FN-stadgan](https://www.un.org/en/about-us/un-charter/full-text) och [ICRC:s översikt över internationell humanitär rätt](https://www.icrc.org/en/document/FAQ-rules-of-war-ihl). Detta är avgränsade principreferenser; aktuell svensk och internationell säkerhetsrätt måste bedömas inför konkreta beslut.

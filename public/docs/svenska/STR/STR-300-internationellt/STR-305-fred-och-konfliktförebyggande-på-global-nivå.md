@@ -1,117 +1,62 @@
 # STR-305
 ---
 dokumentid: STR-305
-titel: Fred och konfliktförebyggande på global nivå
-version: 2.0
-status: Utkast för diskussion – omarbetning efter strukturell granskning
-senast-uppdaterad: 2026-08-10
+titel: Fred, konfliktförebyggande och rättvis samverkan
+version: 3.0
+status: Utkast för diskussion – H8-E5, inte antagen politik
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och teknisk samordnare
+roll: Grundare
+ersätter: 2.0
 relaterade-dokument:
-  - STR-304 # Globalt konstitutionellt ramverk (verkställighetsfrågan)
-  - STR-306 # Global ekonomisk rättvisa (omfördelning)
-  - STR-303 # Konkreta vägar till global påverkan (rådighet)
-  - STR-226 # Ramverk för etiskt försvar och konflikthantering
-  - STR-215 # Mystik och kontemplation
-  - TAK-106 # Konflikthantering och medling
+  - STR-226
+  - STR-304
+  - STR-306
+  - STR-303
+  - STR-215
+  - STR-251
+  - STR-213
+  - TAK-106
 ---
 
-# Fred och konfliktförebyggande på global nivå
-## De flesta konflikter handlar om fördelning, inte om förståelse
+# Fred, konfliktförebyggande och rättvis samverkan
 
-### Sammanfattning
+Fred kan växa ur relationer, rättvisa och trygghet. Den kan också kräva förhandlingar mellan människor som inte delar någon världsbild och inte har förtroende för varandra. Målet är att minska lidande, göra våld mindre sannolikt och skapa hållbara förutsättningar för fredlig samexistens. Förståelse får inte användas för att dölja förtryck; maktanalys får inte göra mänsklig förståelse överflödig.
 
-Version 1.0 byggde på tesen att konflikter uppstår när värdesystem kolliderar utan att det finns strukturer för dialog, och att lösningen därför ligger i djupare ömsesidig förståelse – kontemplativ praktik, kulturell förmedling, empatibyggande teknik.
+## 1. Diagnos före val av medel
 
-Det stämmer ibland. Oftare stämmer det inte. De flesta väpnade konflikter handlar om vem som kontrollerar mark, vatten, mineraler, statsapparaten och våldsmonopolet. Parterna förstår varandra utmärkt. De vill olika saker, och en av dem har mer makt. Att i det läget erbjuda djupare dialog är inte fel, men det behandlar ett symptom man valt därför att det är behandlingsbart, inte därför att det är orsaken.
+Version 1 betonade förståelsearbete och version 2 betonade fördelning och makt. Båda innehåller viktiga insikter. Ingen av dem ger en tillräcklig generell konfliktteori. Använd STR-213:s öppna problemdiagnos för att undersöka flera samverkande förklaringar.
 
-Den här versionen vänder ordningen. Fördelningen först, förståelsen som stöd. Det som var starkast i version 1.0 – medlingens hantverk, det neutrala rummet, det långsamma arbetet efter våldet – behålls och placeras där det gör mest nytta. Det som lovade för mycket – AI-övervakning som konfliktdetektor, VR som empatimaskin – tas bort eller tonas ned kraftigt.
+| Möjlig konfliktmekanism | Fråga |
+|---|---|
+| Materiell fördelning | Vem får tillgång till mark, vatten, försörjning och resurser? |
+| Makt och säkerhet | Vem kan skada andra, bryta ett avtal eller undgå ansvar? |
+| Identitet, historia och rättigheter | Vad hotas, förnekas eller upplevs som oersättligt? |
+| Information och tillit | Vad vet parterna, vad tror de om varandra och vad kan kontrolleras? |
+| Institutionella och dynamiska problem | Finns behöriga beslutsfattare, hållbara åtaganden och kapacitet när villkoren förändras? |
 
-## 1. Tes: fördelning före förståelse
+Fråga inte först vilken förklaring som ska vinna, utan vilka förklaringar som spelar roll i den konkreta situationen. Även konflikter med verkliga fördelningsproblem kan påverkas av rädsla och historiska erfarenheter. Förståelse av motiv innebär inte godtagande av övergrepp. Ingen behöver acceptera en orättvis ordning för att dialogen ska betraktas som framgångsrik.
 
-En konflikt om vatten mellan uppströms och nedströms är inte ett missförstånd. Den som ligger uppströms bär inte konsekvenserna av sitt eget beslut, och den som ligger nedströms saknar inflytande över det. Det är samma strukturella problem som subsidiaritetsprincipen i STR-250 beskriver: ett beslut fattas på en nivå som inte bär dess följder.
+## 2. Skydd och fredsarbete genom konfliktens faser
 
-Detta ger en användbar diagnos. Innan man frågar hur parterna ska förstå varandra bättre, frågar man:
+Före våld: synliggör intressekonflikter, sårbarheter och eskalerande risker, skapa kontaktvägar och tillgång till förebyggande resurser. När våld pågår: civilt skydd, humanitär hjälp, laglig konfliktbegränsning och möjliga förhandlingsvägar. Efter våld: rättvisa, ansvar, säkra levnadsvillkor, institutionellt återuppbyggande och frivilligt relationsarbete. Dessa uppgifter kan överlappa och behöver inte följa en bestämd tidslinje.
 
-- **Bär den som beslutar konsekvenserna av beslutet?** Om inte – det är där konflikten sitter.
-- **Finns det något att fördela, eller är det ett nollsummeläge?** Många konflikter är genuint nollsumma, och att låtsas annat gör medlaren otrovärdig.
-- **Har den svagare parten någon möjlighet att göra ett avtal kostsamt att bryta?** Ett avtal som bara den starkare kan bryta straffritt är inte ett avtal, det är ett uppskov.
+Materiella och relationella varningssignaler behöver tolkas tillsammans. Ett varningssystem är bara användbart om någon kan agera på det. Övervakning av befolkningars åsikter eller AI-baserad gruppriskklassning är inte en självklar lösning och kan själv bidra till förtryck. Skydda uppgiftslämnare; förena lokala erfarenheter, kontrollerbara observationer och oberoende granskning.
 
-Först när dessa är besvarade blir frågor om värderingar, historia och förståelse avgörande – och då blir de verkligt avgörande, eftersom det är där sammanbrottet efter ett formellt avtal brukar ske.
+## 3. Avtal som människor kan leva med och faktiskt genomföra
 
-## 2. Vad förståelsearbetet faktiskt gör
+Den tidigare textens exempel om en delad flod bevaras som ett hypotetiskt fall. Om en uppströms och en nedströms part är beroende av samma vatten kan en avtalad fördelning i andelar vara ett alternativ till fasta volymer. Men ekologiska minimiflöden, försörjningsbehov, mätbarhet, rättsliga anspråk, torka och lokala användares rättigheter behöver bedömas. Ett avtal som fördelar totalflödet procentuellt löser inte automatiskt dessa frågor. Oberoende mätning, gemensam omprövning och tillgång till tvistlösning kan bidra. Finansiering av effektivare vattenanvändning eller andra överenskomna nyttor kan ibland förbättra förutsättningarna för samarbete.
 
-Vi tar inte bort det kontemplativa och relationella arbetet. Vi beskriver det ärligare.
+Avtal behöver kunna upprätthållas även när intressen ändras. Pröva ömsesidiga nyttor, garantier, verifiering och lagenliga konsekvenser vid avtalsbrott, men påstå inte att någon av dessa mekanismer garanterar fred. En svagare part behöver kunna begära prövning och skydd, inte vara beroende av motpartens välvilja. Frivilligt efterlevda normer och relationell tillit kan också ha betydelse; verkställighet är inte enbart sanktioner. Legitimitet och verkställighet förblir separata krav (STR-304).
 
-**Vad det gör bra.** Det sänker temperaturen i ett rum tillräckligt för att förhandling ska bli möjlig. Det bär det långa arbetet efter våldet, där sanning, erkännande och sorg inte kan hoppas över. Det håller kanaler öppna mellan grupper när de officiella kanalerna är stängda. Det förbereder människor att kunna vara i samma rum, vilket är en förutsättning och inte en bagatell.
+## 4. Medling, relationer och frivillig försoning
 
-**Vad det inte gör.** Det ändrar inte vem som kontrollerar vattnet. Det upphäver inte en maktobalans. Och det kan aktivt skada om det används för att få en svagare part att acceptera en ordning som förblir orättvis – försoning utan omfördelning är en begäran om att den utsatte ska sluta klaga.
+Bevara den äldre visionen om neutrala mötesplatser, utbildade medlare, kontemplativa gemenskaper som möjliga värdar och långsiktig bearbetning av trauma och historiska oförrätter. Ingen viss andlig praktik är en förutsättning. Medlarens oberoende, säkerhet och kompetens är centrala. Kvinnor, unga och berörda grupper behöver ha verkliga möjligheter att bidra utan att utsättas för repressalier. Dialog får inte ersätta akut skydd eller rättsligt ansvar. Försoning är inte en skyldighet.
 
-**Evidensläget.** Det finns långa och verkliga traditioner: kväkarnas beslutsformer, cirkelprocesser hos ursprungsfolk, buddhistiskt förankrat fredsarbete, sanningskommissioner. Dokumentationen är övervägande kvalitativ, och det är svårt att skilja metodens effekt från effekten av att någon över huvud taget skapade ett rum där parterna möttes. Vi tror att det senare är en stor del av verkan, och det är i sig ett skäl att bygga sådana rum.
+VR och andra verktyg för perspektivtagande kan undersökas, men får inte bära en fredsprocess utan belägg. Långsiktig finansiering kan stödja kontinuitet; jämför anslag, fleråriga avtal, gemensamma fonder och kapitalbaserad finansiering. Ingen form garanterar uthållighet under kris.
 
-## 3. Vad vi tagit bort ur version 1.0
+## 5. Vad ett svenskt initiativ kan göra
 
-**AI-övervakning av sociala medier som konfliktdetektor.** Version 1.0 lät ett system upptäcka stigande spänningar genom att analysera konfliktretorik online. Problemen är flera. Systemet ser den befolkning som skriver på nätet, inte den som drabbas. Falsklarm är inte gratis – att peka ut en grupp som riskgrupp kan skapa den konflikt man ville förhindra. Och samma system är i praktiken oskiljbart från ett övervakningssystem, vilket gör att vi skulle förespråka ett verktyg som i fel händer används mot precis de minoriteter vi vill skydda.
+Dela idéunderlag och lära av fredsorganisationer och andra traditioner på deras villkor. Skilj faktisk samverkan från förslag om framtida samverkan. Statliga åtaganden om diplomati, bistånd, nedrustning, internationell rätt och sanktioner kräver behöriga demokratiska beslut och analys av följder. Inga nya finansierade medlingscenter, internationella partnerskap eller effektresultat påstås här. STR-303 beskriver rådighet; STR-226 behandlar skydd och försvar.
 
-Vad vi behåller är strukturell tidig varning: torka, prisstegringar på baslivsmedel, kollapsade skördar, plötslig migration, uteblivna löneutbetalningar till säkerhetsstyrkor. Det är materiella indikatorer som är svårare att manipulera och som pekar på det som faktiskt driver konflikter.
-
-**VR som empatimaskin.** Att låta en part uppleva den andres vardag är en intressant metod med en tunn och delvis motsägelsefull evidensbas, och effekterna är i regel kortvariga. Vi behåller den som ett verktyg bland andra i förberedande arbete och tar bort den som bärande komponent.
-
-**"Fysisk och energetisk design" av medlingscenter.** Arkitektur som stödjer lugn och reflektion är rimligt och belagt nog. Formuleringen om energetisk design är det inte, och den kostar mer i trovärdighet än den tillför.
-
-**Blockkedjebaserad övervakning av vattenanvändning** i det illustrerande exemplet. Problemet i en vattenkonflikt är inte att uppgifterna om uttag kan förfalskas i efterhand. Det är att den starkare parten tar vattnet öppet.
-
-**Den fiktiva berättelsen** där ett AI-system upptäcker konflikten, VR bygger empatin, blockkedjan säkrar avtalet och parterna sex månader senare möts månatligen. Varje led fungerade perfekt och inget led kostade någon något. Ersatt av avsnitt 6.
-
-**"Mänsklighetens nästa evolutionära steg"** som avslutning. Vi kan inte belägga att mänskligheten utvecklas i den riktningen, och påståendet gör det svårare att ta det övriga på allvar.
-
-## 4. Vad ett fredsarbete behöver kunna
-
-**Se rätt saker.** Materiella indikatorer, med spridningen bevarad. Ett regionalt medelvärde döljer den by där brunnarna sinat. Och observationen behöver komma från mer än en kanal – ett övervakningssystem som alla parter är beroende av kan inte upptäcka sitt eget systematiska fel.
-
-**Handla i tid.** Ett tidigt varningssystem utan koppling till en resurs som kan sättas in är bara statistik. Signalen och åtgärden måste sitta ihop, med en namngiven mottagare som har mandat och medel.
-
-**Överleva genomförandet.** Fredsavtal bryts sällan vid undertecknandet. De urholkas i genomförandeledet, där varje nivå tolkar om åtagandet något och det som når marken är något annat än det som avtalades. Ju fler led mellan avtalet och den som ska följa det, desto mindre kommer fram. Det talar för avtal som är enkla nog att förstås av den som ska följa dem, och för lokal förankring i själva genomförandet.
-
-**Göra brott kostsamma.** Detta är den obekväma punkten. Ett avtal håller om båda parter förlorar på att bryta det. Vi har ingen mekanism som skapar den kostnaden utan att någon är beredd att påföra den, och det är samma verkställighetsfråga som STR-304 avsnitt 9 lämnar öppen. Här är den bara mer akut.
-
-## 5. Vad vi förespråkar
-
-**Neutrala mötesplatser** som drivs av aktörer utan egen part i konflikten, inklusive religiösa och kontemplativa gemenskaper som har lång erfarenhet av rollen. Detta är en verklig och underutnyttjad resurs, och Sverige och Norden har en tradition att bygga vidare på.
-
-**Utbildning i medling** som yrkeskunskap, med kontemplativ praktik som en av flera grunder snarare än som förutsättning. En medlare behöver kunna sitta stilla med obehag; hur den förmågan förvärvats spelar mindre roll.
-
-**Materiell tidig varning** kopplad till en insatsresurs, inom ramen för befintliga internationella och regionala strukturer.
-
-**Att fredsarbete finansieras som kapital, inte som anslag.** Försoningsarbete tar decennier och anslag följer nyhetscykeln. Se STR-306 avsnitt 4.3.
-
-**Att kvinnor och unga har verklig plats vid bordet**, eftersom avtal som förhandlas fram av dem som förde kriget tenderar att bevara den ordning kriget skapade.
-
-**Nedrustning och omställning av militära resurser** som mål. Vi säger det som en riktning vi vill se, inte som en förutsägelse, och vi noterar att omvärldsläget under de senaste åren gått åt andra hållet – vilket är ett skäl att argumentera för saken, inte att låtsas att den redan pågår.
-
-## 6. Ett realistiskt exempel
-
-En flod delas av två länder. Uppströmslandet bygger ut bevattning; nedströms sinar flödet under torrår. Detta är inte ett missförstånd, och ingen retreat löser det.
-
-Vad som skulle kunna lösa det: ett avtal som fördelar flödet i andelar snarare än i fasta volymer, så att torråret delas i stället för att bäras av den ena parten. Mätning som utförs av en tredje part som ingen av dem kontrollerar, med data öppen för båda. En koppling till något uppströmslandet värderar – marknadstillträde, energiimport, finansiering av den effektivisering som gör att de behöver mindre vatten – så att avtalsbrott kostar. Och lokala överenskommelser mellan de faktiska brukarna längs floden, eftersom det är de som i praktiken tar vattnet.
-
-Vad förståelsearbetet bidrar med: att förhandlarna kan sitta i samma rum efter tidigare sammanbrott, att brukarna längs floden känner varandra innan torråret kommer, och att bearbetningen av tidigare oförrätter inte behöver ske mitt under en akut kris.
-
-Ordningen är avgörande. Fördelningen bär avtalet. Förståelsen bär genomförandet. Version 1.0 lät förståelsen bära allt.
-
-## 7. Vad vi inte vet
-
-**Verkställigheten.** Samma lucka som i STR-304. Ett avtal som ingen kan göra kostsamt att bryta är ett uppskov.
-
-**Om vår diagnos håller i alla fall.** Vissa konflikter är på riktigt drivna av identitet, historia och helighet snarare än av fördelning, och där fungerar fördelningslogiken sämre. Vi har ingen säker metod att avgöra vilken sorts konflikt vi ser på i förväg.
-
-**Effekten av det kontemplativa arbetet.** Vi tror att det gör verklig nytta. Vi kan inte belägga hur stor den är, och vi bör inte påstå mer än vi kan visa.
-
-## 8. Förhållande till övriga dokument
-
-STR-304 bär det globala ramverket och verkställighetsfrågan. STR-306 bär omfördelningen, som avsnitt 1 gör till en fredsfråga och inte bara en rättvisefråga. STR-226 bär det svenska försvars- och säkerhetspolitiska perspektivet och behöver stämmas av mot detta dokument – särskilt spänningen mellan nedrustning som mål och det säkerhetsläge vi faktiskt befinner oss i. STR-215 bär den kontemplativa grunden, som här är stöd och inte kärna.
-
----
-
-**Dokumentstatus:** Utkast för diskussion. Ersätter version 1.0 i sin helhet.
-**Not:** Filen STR-305.md i korpusen är en dubblett av delar av version 1.0 och bör tas bort.
+Öppna frågor gäller vilka former av fredsarbete som fungerar i olika konflikter, hur svagare parters trygghet kan säkras, hur förhandlingar påverkas av förändrade incitament och vilka institutioner som legitimt kan bära ett avtal. FN-stadgans [artikel 33](https://legal.un.org/repertory/art33.shtml) är en rättslig utgångspunkt för fredlig tvistlösning, inte belägg för att en viss medlingsmodell lyckas.

@@ -44,16 +44,16 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-217 – Barns och ungas trygghet, självbestämmande och inflytande (utkast)
 - STR-218 – Integrerad flernivådemokrati (utkast)
 - STR-219 – Ramverk för etisk beskattning (historiskt)
-- STR-220 – Datasuveränitet och digital autonomi
-- STR-221 – AI-etik och utvecklingsriktlinjer
+- STR-220 – Digital autonomi, integritet och faktisk tillgång (utkast)
+- STR-221 – AI-etik och utvecklingsriktlinjer (historiskt)
 - STR-222 – Levande och tillgängliga stadsdelar – natur, gemenskap och vardagsfrihet (utkast)
 - STR-223 – Frihet att lära – bildning och livslångt lärande (utkast)
 - STR-224 – Helhet i hälsa – vård, livsvillkor och frivilligt existentiellt stöd (utkast)
-- STR-225 – Digital systemintegration
-- STR-226 – Ramverk för etiskt försvar och konflikthantering
+- STR-225 – Digital systemintegration (historiskt)
+- STR-226 – Etiskt försvar, mänsklig säkerhet och återhämtning (utkast)
 - STR-227 – Ramverk för utvecklingspsykologi och samhällsförbättring
 - STR-228 – Utvecklingsramverk och systemförståelse
-- STR-229 – Evolution av medielandskapet
+- STR-229 – Fria medier, kunskap och en öppen informationsmiljö (utkast)
 - STR-230 – AUBI - Värdeskapande i praktiken
 - STR-231 – Arbete, tid och livsvägsmångfald (utkast)
 - STR-232 – Nödvändiga lagreformer för AUBI och livsstilsfrihet (historiskt)
@@ -79,12 +79,12 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 
 ### STR-300 – Internationellt
 
-- STR-301 – Internationell strategi
+- STR-301 – Internationell strategi (historiskt)
 - STR-302 – Individuell autonomi och utvecklingsmöjligheter som universell rättighet
 - STR-303 – Konkreta vägar till global påverkan (utkast)
 - STR-304 – Globalt konstitutionellt ramverk och etisk styrning (utkast)
-- STR-305 – Fred och konfliktförebyggande på global nivå (utkast)
-- STR-306 – Global ekonomisk rättvisa och resursfördelning (utkast)
+- STR-305 – Fred, konfliktförebyggande och rättvis samverkan (utkast)
+- STR-306 – Global ekonomisk rättvisa och gemensamma resurser (utkast)
 - STR-307 – Vetenskaplig-spirituell integration för mänsklig utveckling
 
 ### STR-400 – Hållbarhet
@@ -96,12 +96,12 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 
 ### STR-500 – Digitalt samhälle
 
-- STR-501 – Digital etik och datasuveränitet
+- STR-501 – Digital etik och datasuveränitet (historiskt)
 - STR-502 – Förhållande till artificiell intelligens
-- STR-503 – Bioetik och framväxande tekniker
-- STR-504 – Riktlinjer för framväxande bioteknologier
-- STR-505 – AI-styrning för mänskligt blomstrande
-- STR-506 – Krisberedskap och digital resiliens
+- STR-503 – Bioetik, kroppslig frihet och framväxande tekniker (utkast)
+- STR-504 – Riktlinjer för framväxande bioteknologier (historiskt)
+- STR-505 – AI-styrning för frihet, säkerhet och mänskligt blomstrande (utkast)
+- STR-506 – Beredskap, digital resiliens och kontinuitet (utkast)
 
 ## Taktiska ramverk (TAK)
 
@@ -174,7 +174,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 
 ### OPS-400 – Internationellt
 
-- OPS-400 – Internationella samarbetsmekanismer
+- OPS-400 – Internationella samarbetsmekanismer (historiskt)
 
 ## Engagemang och medlemsidéer (MED)
 

@@ -1,151 +1,59 @@
 # STR-220
 ---
 dokumentid: STR-220
-titel: Datasuveränitet och digital autonomi
-version: 1.0
-senast-uppdaterad: 2024-11-13
+titel: Digital autonomi, integritet och faktisk tillgång
+version: 2.0
+status: Utkast för diskussion – H8-E5, inte antagen politik
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och teknisk samordnare
+roll: Grundare
+ersätter: 1.0
 relaterade-dokument:
-  - OPS-102 # Digital partioperationsplattform - specifikation
-  - OPS-205 # Säkerhetsramverk
-  - STR-501 # Digital etik och datasuveränitet
-  - STR-502 # Förhållande till artificiell intelligens
+  - STR-505
+  - STR-506
+  - STR-241
+  - STR-250
+  - STR-501
+  - STR-225
+  - STR-103
 ---
 
-# Datasuveränitet och digital autonomi
-## Ett utökat ramverk för personlig integritet i den digitala eran
+# Digital autonomi, integritet och faktisk tillgång
 
-### 1. Nuvarande begränsningar
+En människa ska kunna delta i samhället utan att ständigt behöva lämna information om sig själv. Teknik kan öppna dörrar, men också skapa beroenden som det är svårt att lämna. Digital frihet innebär både möjligheten att använda teknik och möjligheten att leva utan delar av den.
 
-#### 1.1 Brister i existerande regelverk
-- GDPR fokuserar primärt på dataskydd, inte dataautonomi
-- Begränsad kontroll över AI-träningsdata
-- Otillräckligt skydd mot prediktiv profilering
-- Svag koppling till ekonomisk rättvisa
-- Bristande hantering av kollektiv data
-- Otillräcklig transparens i algoritmiska beslut
+## 1. Från dataägande till reell kontroll
 
-#### 1.2 Nya utmaningar
-- AI-genererade personprofiler
-- Automatiserad beslutsfattning
-- Datakolonialism från stora techföretag
-- Digital övervakning och spårning
-- Psykologisk manipulation via data
-- Demokratiska hot från datamissbruk
+Den äldre idén om datasuveränitet uttrycker ett legitimt behov av inflytande över vad andra vet och gör med våra uppgifter. Men information kan beröra flera personer samtidigt; en vårdjournal, ett avtal eller ett myndighetsbeslut är inte nödvändigtvis en ägodel som en person ensidigt får radera. Rättigheter och skyldigheter behöver definieras för varje ändamål.
 
-### 2. Utökade rättigheter och skydd
+EU:s dataskyddsförordning (GDPR) ger redan regler om bland annat ändamålsbegränsning, uppgiftsminimering, rättslig grund och vissa rättigheter till tillgång, rättelse, radering och skydd vid automatiserade beslut. De är inte absoluta, och samtycke är inte den enda rättsliga grunden. Förslagen nedan är en politisk orientering för att stärka faktisk kontroll, inte en beskrivning av nya gällande rättigheter.
 
-#### 2.1 Individuell dataautonomi
-**Grundläggande rättigheter:**
-- Fullständig kontroll över persondata
-- Rätt till algoritmisk transparens
-- Krav på informerat samtycke för AI-träning
-- Kompensation för datanyttjande
-- Rätt till digitalt självbestämmande
-- Skydd mot prediktiv profilering
+| Funktion | Möjlig väg | Kontrollfråga |
+|---|---|---|
+| Integritet | Minsta nödvändiga datainsamling, begränsad lagring och åtkomst | Kan uppgifterna användas för ett annat syfte än det avsedda? |
+| Insyn och rättelse | Begriplig information, tillgång till egna uppgifter, fungerande rättelse | Kan den berörda faktiskt korrigera ett fel? |
+| Digital frihet | Tillgängliga alternativa kontakt- och servicevägar | Kan den som saknar smartphone eller digital legitimation få hjälp? |
+| Gemensam kunskap | Öppna standarder och säkert förvaltade dataallmänningar | Skyddas även den som berörs utan att själv ha lämnat uppgifterna? |
+| Ekonomisk makt | Portabilitet, konkurrens, samverkans- och ägandeformer | Kan användaren byta leverantör utan att förlora grundläggande funktioner? |
 
-**Praktiska mekanismer:**
-- Personliga datakonton
-- AI-träningskompensation
-- Dataanvändningsspårning
-- Självbestämmande över profileringsdjup
-- Rätt till digital tystnad
+## 2. Ingen universell digital profil
 
-#### 2.2 Kollektiv datasuveränitet
-**Samhällsrättigheter:**
-- Demokratisk kontroll över samhällsdata
-- Gemensamt ägande av kollektiva datamönster
-- Skydd mot manipulativ datainsamling
-- Transparens i offentlig dataanvändning
-- Rättvis fördelning av datavärde
+En behörighet för en viss tjänst ska inte automatiskt öppna andra register. Koppla inte politiska preferenser, socialförsäkring, vårduppgifter och kommersiella profiler genom ett gemensamt identifieringslager bara för att det är tekniskt möjligt. STR-241:s princip om ändamålsbunden identifiering gäller även här. DidiS och andra deltagandeverktyg behöver inte veta mer om individen än uppgiften kräver. Valhemlighet och möjlighet till anonym opinionsbildning måste värnas.
 
-### 3. Integration med AUBI och DidiS
+Digitala plånböcker, lokal lagring, självförvaltade nycklar och integritetsskyddande verifiering är möjligheter, inte universella krav. Nyckelförlust, hot i hemmet, otillgängliga gränssnitt och gemensamt ansvar för uppgifter måste hanteras. En decentraliserad lagringsform ger inte i sig bättre integritet eller rättslig efterlevnad. Även en central tjänst kan ha goda ändamålsgränser och robusta skydd.
 
-#### 3.1 Datarättigheter i AUBI
-**Ekonomisk rättvisa:**
-- Datavärdesandel i AUBI
-- Kompensation för datanyttjande
-- Transparens i automatiserade beslut
-- Skydd mot diskriminerande algoritmer
-- Rättvis fördelning av AI-värde
+## 3. Digital tystnad och tillgång till samhället
 
-#### 3.2 Digital demokrati i DidiS
-**Demokratiskt dataskydd:**
-- Säker röstningsdata
-- Skydd av politiska preferenser
-- Transparens i beslutsalgoritmer
-- Anti-manipulationsskydd
-- Demokratisk datasäkerhet
+Den som inte vill använda en viss teknik ska så långt som möjligt ha ett praktiskt alternativ i grundläggande offentliga tjänster. Det betyder inte rätt att avstå från varje legitim identifiering, dokumentationsplikt eller säkerhetskontroll. Alternativet behöver fungera i praktiken: rimliga väntetider, tillgänglighet, kostnad och möjlighet till behörigt biträde. Vid en förlorad telefon eller ett felaktigt identitetsbesked ska inte försörjning och vård upphöra medan felet utreds. Se även STR-245 och STR-506.
 
-### 4. Tekniska implementationer
+## 4. Teknik, upphandling och datavärde
 
-#### 4.1 Decentraliserade dataplattformar
-**Tekniska krav:**
-- Self-sovereign identity (SSI)
-- Personliga datakrypteringsnycklar
-- Distribuerad datalagring
-- Zero-knowledge proofs
-- Blockchain-verifiering
+Pröva öppna gränssnitt, exporterbara data, möjlighet att byta driftform, dokumenterade beroenden och tillgång till underhållskompetens. Öppen källkod kan underlätta granskning och återanvändning; den är inte bevis på att någon faktiskt granskat eller kan förvalta koden. Vid offentlig upphandling behöver krav motiveras av uppgiften och prövas rättsligt.
 
-#### 4.2 AI-transparens
-**Algoritmisk öppenhet:**
-- Öppen källkod för kritiska system
-- Obligatorisk algoritmrevision
-- Förklarbar AI
-- Bias-detektering
-- Samhällskonsekvensbedömning
+Äldre förslag om kompensation för dataanvändning och kollektiv datautdelning kvarstår som utforskande ekonomiska alternativ. De får inte göra skyddet för privatlivet beroende av köpkraft eller motivera att den som behöver pengar säljer sin integritet. Jämför konkurrens, bredare ägande och gemensamma nyttigheter med individuella ersättningar (STR-246).
 
-### 5. Samhällsekonomiska aspekter
+## 5. Ansvar och nästa frågor
 
-#### 5.1 Datavärdefördelning
-**Ekonomisk rättvisa:**
-- Kollektiv datautdelning
-- Transparenta värdekedjor
-- Rättvis kompensation
-- Demokratisk kontroll
-- Gemensamt ägande
+Börja med befintliga tillsyns- och rättelsevägar, inte ett nytt nationellt integritetsråd som förutsättning. Utred luckor i faktisk tillgång, ansvar vid delegerad databehandling, kommersiell profilering, neurala data och politisk manipulation. Mät både fel och vilka som inte lyckas använda tjänsten. Bevara säkra manuella reservrutiner. En oberoende granskare behöver kunna se det som ska granskas utan att offentliggöra människors känsliga uppgifter.
 
-#### 5.2 Innovation och utveckling
-**Balanserad utveckling:**
-- Öppen innovation
-- Delad infrastruktur
-- Samhällsnyttig AI
-- Etisk teknologiutveckling
-- Demokratisk styrning
-
-### 6. Praktisk implementation
-
-#### 6.1 Tekniska verktyg
-**Digital infrastruktur:**
-- Personliga dataplånböcker
-- Dataanvändningsspårning
-- Samtyckehantering
-- Värdefördelningssystem
-- Transparensverktyg
-
-#### 6.2 Utbildning och stöd
-**Kompetenshöjning:**
-- Digital literacitet
-- Datarättighetsutbildning
-- Teknisk kompetens
-- Etisk medvetenhet
-- Demokratisk förståelse
-
-### 7. Framtidssäkring
-
-#### 7.1 Teknologisk utveckling
-**Anpassningsbarhet:**
-- Kontinuerlig uppdatering
-- Teknologineutral design
-- Flexibla standarder
-- Evolutionär arkitektur
-- Framtidssäkrad infrastruktur
-
-#### 7.2 Samhällsutveckling
-**Social hållbarhet:**
-- Demokratisk resiliens
-- Digital jämlikhet
-- Kulturell mångfald
-- Generationsrättvisa
-- Etisk utveckling
+Källankare: [EU 2016/679, särskilt artiklarna 5–6, 12–22](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=SV). Detaljer om svensk sektorslagstiftning, undantag och nya rättighetsförslag behöver prövas separat.

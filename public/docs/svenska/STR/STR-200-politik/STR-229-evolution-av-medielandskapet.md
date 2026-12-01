@@ -1,193 +1,48 @@
 # STR-229
 ---
 dokumentid: STR-229
-titel: Evolution av medielandskapet
-version: 1.0
-senast-uppdaterad: 2025-01-02
+titel: Fria medier, kunskap och en öppen informationsmiljö
+version: 2.0
+status: Utkast för diskussion – H8-E5, inte antagen politik
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och visionär
+roll: Grundare
+ersätter: 1.0
 relaterade-dokument:
-  - STR-227 # Utvecklingsramverk och systemförståelse
-  - STR-223 # Transformation av utbildningssystemet
-  - STR-218 # Integrerad flernivådemokrati
-  - STR-220 # Datasuveränitet och digital autonomi
+  - STR-250
+  - STR-251
+  - STR-220
+  - STR-505
+  - STR-223
+  - TAK-403
 ---
 
-### Introduktion
+# Fria medier, kunskap och en öppen informationsmiljö
 
-Detta dokument beskriver hur medielandskapet kan utvecklas mot mer avancerade former som bättre tjänar samhällets utvecklingsbehov. Det omfattar både en vision för framtidens media och konkreta steg för att stödja denna evolution.
+Ett samhälle behöver platser där vi kan förstå mer av världen, möta erfarenheter som skiljer sig från våra egna och få makt granskad. Det behöver också konst, berättelser, satir, underhållning och möjlighet att dra sig undan informationsflödet. Fria medier har ett värde som inte behöver motiveras genom att de förmedlar en viss vision om samhällsutveckling.
 
-### Vision för utvecklat medielandskap
+## 1. Oberoende och mångfald
 
-#### 0. Integrerad utveckling för människa och planet
-- **Ekologisk medvetenhet**
-  - Integration av planetära gränser i all rapportering
-  - Synliggörande av miljökonsekvenser
-  - Fokus på regenerativa lösningar
-  - Långsiktiga perspektiv bortom kvartalsrapporter
+Den tidigare ambitionen om systemisk, kontextualiserande rapportering och deltagande kunskapsbyggande bevaras. Men en journalist ska kunna undersöka ett samhällsproblem utan att vara skyldig att föreslå en lösning, stödja regenerering eller bidra till en bestämd utvecklingsnivå. Politiska finansiärer ska inte avgöra vilka slutsatser som är önskvärda. Fri kritik av initiativet är också en viktig del av ett öppet samhälle.
 
-- **Gemensamt goda**
-  - Belysning av kollektiva intressen
-  - Stöd för samarbete över gränser
-  - Fokus på systemlösningar
-  - Främjande av delningsekonomi och allmänningar
+## 2. Möjliga utvecklingsspår
 
-- **Mänsklig blomstring**
-  - Stöd för personlig utveckling och meningsskapande
-  - Verktyg för självreflektion och insikt
-  - Inspiration från transformativa livsberättelser
-  - Belysning av existentiella frågor och svar
+| Spår | Möjlighet | Risk att hantera |
+|---|---|---|
+| Lokal journalistik | Synliggöra sådant större redaktioner missar | Beroende av lokala finansiärer och makthavare |
+| Systemisk rapportering | Visa sammanhang, orsaker och målkonflikter | En föredragen modell blir ett filter för alla fakta |
+| Deltagarjournalistik | Nya erfarenheter och kompletterande kunskap | Ojämlik tillgång, trakasserier och felaktiga uppgifter |
+| Öppna kunskapsverktyg | Tillgång till källor, visualisering och lärande | Integritet, finansiering och oredovisade antaganden |
+| Kultur och livsfrågor | Mening, kreativitet, olika livsvärldar | Utvecklingskrav eller politisk styrning |
 
-- **Välbefinnandefokus**
-  - Integration av holistisk hälsa (kropp, sinne, själ)
-  - Praktiska verktyg för livskvalitet
-  - Stöd för emotionell intelligens
-  - Balans mellan individuell och kollektiv utveckling
+Stöd till medieutveckling, folkbildning, olika ägandeformer och forskning kan utredas utan att ge ett politiskt organ kontroll över innehållet. Skydda oberoende, källor, rättelse och tillgång. Bedöm befintliga stödformer, konkurrens, lokal räckvidd och de journalistiska verksamheternas villkor innan en ny plattform föreslås.
 
-- **Transformativt fokus**
-  - Framhävande av positiva initiativ och utvecklingsmöjligheter
-  - Stöd för medveten beteendeförändring
-  - Integration av visdom från olika traditioner
-  - Utveckling av ekologiskt och existentiellt medvetande
+## 3. AI, uppmärksamhet och manipulation
 
-#### 1. Systemisk rapportering
-- **Kontextualisering**
-  - Integration av historiska perspektiv
-  - Koppling till större samhällstrender
-  - Synliggörande av underliggande mönster
-  - Förståelse för olika utvecklingsnivåer
+AI kan hjälpa till med transkribering, översättning, jämförelse och tillgänglighet. Samtidigt kan den generera trovärdiga felaktigheter, förenkla bort minoritetsröster och användas för att förfalska identiteter eller skapa skenbar opinion. Ansvar för publicering får inte flyttas till en modell. Redovisa betydelsefull AI-medverkan och kontrollera källor och citat. Flera svar från likartade modeller är inte oberoende källor (STR-251).
 
-- **Mönsterigenkänning**
-  - AI-stödd analys av trender och samband
-  - Visualisering av komplexa relationer
-  - Identifiering av utvecklingsmöjligheter
-  - Koppling mellan lokala och globala mönster
+Åtgärder mot manipulation ska kunna granskas utan att en myndighet eller en plattform ges obestämd rätt att definiera tillåtna politiska uppfattningar. Skilj verifierbara bedrägerier, hot och otillåten påverkan från oenighet, kritik och legitim anonymitet. Konkret reglering behöver särskild rättslig prövning. Människor ska inte behöva utsättas för ständig profilering för att få tillgång till information.
 
-#### 2. Flernivåperspektiv
-- **Tillgänglig information**
-  - Anpassad presentation för olika utvecklingsnivåer
-  - Stöd för personlig utveckling
-  - Integration av olika världsbilder
-  - Respekt för olika perspektiv
+## 4. Öppna frågor och eget liv
 
-- **Utvecklingsstöd**
-  - Verktyg för kritiskt tänkande
-  - Stöd för perspektivtagande
-  - Hjälp med källkritik
-  - Guides för fördjupning
-
-#### 3. Interaktiv kunskapsbyggnad
-- **Deltagarjournalistik**
-  - Medskapande av kunskap
-  - Crowdsourcing av perspektiv
-  - Kollektiv faktakontroll
-  - Transparent forskningsprocess
-
-- **Digital infrastruktur**
-  - Öppna kunskapsdatabaser
-  - Verktyg för kollaborativ analys
-  - Integrerade lärandesystem
-  - Gemensam kunskapsuppbyggnad
-
-### Vägen framåt
-
-#### 1. Stöd för medieutveckling
-- **Utbildningsinitiativ**
-  - Träning i systemtänkande för journalister
-  - Workshops i utvecklingsförståelse
-  - Praktisk träning i nya verktyg
-  - Stöd för organisationsutveckling
-
-- **Tekniskt stöd**
-  - Utveckling av nya mediaverktyg
-  - Integration med DidiS
-  - AI-stöd för analys
-  - Visualiseringsverktyg
-
-#### 2. Transformation av existerande media
-- **Stegvis utveckling**
-  - Pilot med intresserade medier
-  - Integration av nya perspektiv
-  - Utveckling av nya format
-  - Uppföljning och anpassning
-
-- **Organisationsförändring**
-  - Stöd för kulturförändring
-  - Nya arbetsmetoder
-  - Kompetensutveckling
-  - Förändringsledning
-
-#### 3. Utvecklingsorienterade mediaformer
-- **Regenerativa format**
-  - Visualisering av ekologiska samband
-  - Berättelser om ekologisk restaurering
-  - Spårning av miljöpåverkan
-  - Integration av naturens perspektiv
-
-- **Gemenskapsfokus**
-  - Belysning av lokala hållbarhetsinitiativ
-  - Stöd för delningsekonomi
-  - Plattformar för resursdelning
-  - Främjande av cirkulära system
-
-- **Personlig utveckling**
-  - Interaktiva verktyg för självreflektion
-  - Meditativa och kontemplativa inslag
-  - Djupgående livsberättelser och transformation
-  - Guider för existentiell utforskning
-
-- **Välbefinnandeverktyg**
-  - Integration med hälso- och välbefinnandeappar
-  - Praktiska övningar för mental hälsa
-  - Stressreducerande mediakonsumtion
-  - Verktyg för livskvalitetsmätning
-
-- **Experimentella format**
-  - Systemiska nyhetsanalyser
-  - Interaktiva kunskapskartor
-  - Utvecklingsberättelser
-  - Kollaborativa utforskningar
-
-- **Innovativa plattformar**
-  - Integrerade lärandemiljöer
-  - Demokratiska dialogverktyg
-  - Gemenskapsdrivna medier
-  - Utvecklingsorienterade forum
-
-### Implementation
-
-#### 1. Pilotprojekt
-- Samarbete med intresserade medieaktörer
-- Test av nya format och metoder
-- Utvärdering och anpassning
-- Dokumentation av lärdomar
-
-#### 2. Utbildning och stöd
-- Program för journalister
-- Verktyg för redaktioner
-- Stöd för transformation
-- Nätverk för erfarenhetsutbyte
-
-#### 3. Teknisk utveckling
-- Integration med DidiS
-- Utveckling av nya verktyg
-- AI-stöd för analys
-- Öppen källkodsinfrastruktur
-
-### Framgångsmätning
-
-#### 1. Kvalitetsindikatorer
-- Systemisk förståelse
-- Utvecklingsstöd
-- Användarengagemang
-- Samhällspåverkan
-
-#### 2. Utvecklingsmått
-- Organisatorisk mognad
-- Teknisk integration
-- Användarutveckling
-- Demokratisk påverkan
-
-### Slutsats
-
-Genom att stödja medielandskapets evolution mot mer utvecklade former kan vi skapa bättre förutsättningar för samhällets transformation. Detta kräver både teknisk innovation och kulturell utveckling, men resultatet blir ett medielandskap som bättre tjänar demokratin och mänsklig utveckling.
+Hur kan lokala och oberoende medier få rimliga arbetsvillkor? Hur kan plattformars makt, källskydd, offentlig insyn och tillgänglighet förenas? Hur kan forskning om medievanor och kvalitet bedrivas utan att måtten blir verktyg för innehållsstyrning? Digitala kunskapskartor, deltagande forum och kontemplativa format är frivilliga möjligheter, inte en plan för att omforma alla medievanor. En människa får också välja tystnad och tid utan nyheter.

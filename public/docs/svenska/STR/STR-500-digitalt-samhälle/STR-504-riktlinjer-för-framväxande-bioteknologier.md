@@ -13,6 +13,9 @@ relaterade-dokument:
 - STR-503 Bioetik och framväxande tekniker
 ---
 
+> **Redaktionell läsanvisning (H8-E5, 2026-12-01):** Tekniklistor och benämningar som tillåtna eller godkända är äldre förslag, inte bedömningar av aktuell rätt eller medicinska godkännanden. STR-503 är det nyare bioetiska underlaget. Ingen klinisk eller teknisk rekommendation lämnas.
+
+
 # Riktlinjer för framväxande bioteknologier
 ## Ett praktiskt ramverk för implementering och reglering
 

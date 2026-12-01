@@ -1,56 +1,52 @@
 # STR-503
 ---
 dokumentid: STR-503
-titel: Bioetik och framväxande tekniker
-version: 1.0
-senast-uppdaterad: 2024-11-06
+titel: Bioetik, kroppslig frihet och framväxande tekniker
+version: 2.0
+status: Utkast för diskussion – H8-E5, inte antagen politik
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och visionär
+roll: Grundare
+ersätter: 1.0
 relaterade-dokument:
-- STR-500 Digitalt samhälle
-- STR-501 Digital etik och datasuveränitet
-- STR-502 Förhållande till artificiell intelligens
-- STR-504 Riktlinjer för framväxande bioteknologier
+  - STR-103
+  - STR-224
+  - STR-505
+  - STR-220
+  - STR-403
+  - STR-504
 ---
 
-### 1. Inledning
+# Bioetik, kroppslig frihet och framväxande tekniker
 
-Den snabba utvecklingen inom bioteknik, AI, genetisk modifiering, och neurovetenskap erbjuder både enorm potential och djupa etiska frågeställningar. Fjärilspartiet strävar efter att balansera den tekniska innovationens fördelar med de moraliska och samhälleliga konsekvenserna som dessa tekniker medför. Detta dokument tjänar som en grund för våra värderingar och förhållningssätt kring bioetik och framväxande teknologier.
+Teknik som berör kroppen, hjärnan eller levande organismer väcker frågor som inte kan avgöras enbart genom vad som är tekniskt möjligt. Att minska lidande och möjliggöra nya former av hjälp kan vara värdefullt. Samtidigt behöver vi respektera en människa som inte vill förändra sin kropp, sina förmågor eller sitt sätt att leva.
 
-### 2. Kärnprinciper för bioetik inom Fjärilspartiet
+## 1. Autonomi och värdighet
 
-1. Integritet och autonomi
- - Varje individs kroppsliga och mentala autonomi måste respekteras. Tekniker som genmodifiering och neurovetenskapliga ingrepp kräver noggrant övervägande för att inte underminera den personliga friheten och identiteten.
+Bevara frivillighet, informerat samtycke, integritet och jämlik tillgång som vägledande principer. Samtycke kan behöva stödjas genom begriplig information, oberoende rådgivning och realistiska alternativ. Den som avstår ska inte förlora grundtrygghet, utbildning, arbete eller vård på grund av en teknisk norm. Barn, personer i beroendeställning och människor med begränsad beslutsförmåga behöver särskilda skydd. Funktionsvariation är inte i sig ett problem som måste elimineras.
 
-2. Försiktighetsprincipen
- - Nya teknologier ska införas med stor försiktighet. Vi förespråkar omfattande forskning och noggrann prövning för att undvika oförutsedda konsekvenser på mänsklig hälsa, miljö och samhälleliga strukturer.
+## 2. Olika tillämpningar, olika risker
 
-3. Rättvisa och tillgänglighet
- - Tillgång till framväxande teknologier bör vara rättvis och inkluderande. Fjärilspartiet verkar för att förhindra ekonomiska och sociala ojämlikheter som kan förstärkas genom exklusiv tillgång till bioteknik eller AI-assisterad medicin.
+| Område | Möjlig nytta | Centrala frågor |
+|---|---|---|
+| Medicinsk genteknik | Behandling och forskning | Belägg, säkerhet, långsiktiga effekter, tillgång |
+| Ärftliga förändringar | Möjliga framtida forskningsfrågor | Samtycke över generationer, irreversibilitet, rättsliga gränser |
+| Neuroteknik | Kommunikation, hjälpmedel och medicinsk behandling | Kroppslig integritet, neurala data, frivillighet och beroenden |
+| Vävnadsteknik och syntetisk biologi | Forskning och behandling | Biosäkerhet, dubbelanvändning, klinisk validering och ekologiska följder |
+| Icke-medicinsk förstärkning | Nya uttrycks- och handlingsmöjligheter | Socialt tvång, konkurrenstryck, ojämlikhet och förändrade normer |
 
-### 3. Etiska riktlinjer för specifika teknikområden
+Tabellen är inte en lista över godkända behandlingar. STR-504:s äldre tekniklista ska inte läsas som kliniska rekommendationer eller aktuell reglering. Tillämpningar måste bedömas individuellt, med särskild försiktighet för ärftliga, irreversibla och svårkontrollerbara effekter. Forskningsfrihet medför inte rätt till osäker användning på människor eller i ekosystem.
 
-#### a. Genetisk modifiering och genteknik
- - Genteknikens potential att förebygga sjukdomar och förbättra människors välbefinnande är enorm, men den medför även risker. Fjärilspartiet stöder endast genetisk modifiering som är strikt reglerad och begränsad till terapeutiska syften. Vi anser att genetisk manipulation som påverkar framtida generationer måste förbjudas tills en samhällelig konsensus uppnåtts.
+## 3. Kognitiv frihet
 
-#### b. Neurovetenskapliga och kognitiva förbättringar
- - Vi erkänner fördelarna med neurovetenskap inom medicinsk behandling, särskilt inom mental hälsa och neurologiska sjukdomar. Samtidigt måste manipulation av kognition och minne regleras strängt för att undvika potentiella överträdelser mot individers integritet och frihet.
+Neurala uppgifter och inferenser om människors mentala tillstånd kan vara särskilt integritetskänsliga. Utred skydd mot påtvingad insamling och användning, särskilt i arbetsliv, försäkringar och myndighetsbeslut. Åtkomst behöver vara ändamålsbegränsad och återkallelse, radering och nödvändig dokumentation hanteras enligt tillämplig rätt. Det är inte givet att en ny rättighetskategori behövs; pröva befintliga skydd och faktiska luckor först.
 
-#### c. Artificiell intelligens och etiska ramar
- - STR-502 täcker våra ståndpunkter kring AI, men vi utökar härmed våra riktlinjer för att inkludera AI:s roll inom medicin och bioteknik. AI ska endast användas på ett sätt som stöder mänsklig autonomi, inte som en ersättning för mänskligt omdöme i vårdbeslut. Fjärilspartiet förespråkar en mänskligt centrerad AI-utveckling.
+## 4. Vetenskap, säkerhet och rättvis tillgång
 
-### 4. Mål och strategier
+Skilj forskning, godkänd behandling, kommersiell marknadsföring och spekulativa framtidsmöjligheter. Förespråka oberoende etik- och säkerhetsgranskning, relevant evidens, uppföljning av biverkningar och möjlighet att avbryta. Vid allvarlig dubbelanvändningsrisk behöver informationsdelning anpassas utan att omotiverat dölja risker eller stänga ute legitim granskning. Internationellt kunskapsutbyte, licenslösningar och kapacitetsbyggande kan förbättra tillgång; deras kostnader och incitament behöver prövas.
 
-1. Utveckling av etiska granskningsteam
- - Inrätta etiska granskningsteam med mångfaldig expertis för att utvärdera framväxande teknologiers effekter på samhälle och individ.
+STR-103:s omsorg om liv och icke-liv gäller även här. Djurens välfärd och ekosystemens integritet ska inte reduceras till ett instrument för mänsklig nytta. Det kan vara svårt att väga medicinsk nytta mot ekologiska och andra konsekvenser, och vissa risker kan motivera att en användning avstås.
 
-2. Samverkan mellan offentlig och privat sektor
- - Etablera partnerskap med både offentliga och privata aktörer för att utveckla etiska och rättvisa ramar för bioteknik och AI-tillämpningar.
+## 5. Öppen horisont
 
-3. Främja globalt samarbete
- - Vi anser att bioetiska frågor kräver globalt samarbete för att undvika ojämlikheter mellan länder i tillgång till dessa tekniker. Fjärilspartiet stödjer internationella konventioner och förordningar som syftar till rättvis och ansvarsfull användning av bioteknik.
-
-### 5. Avslutande reflektion
-
-Bioetik och framväxande teknologier berör fundamentala frågor om vad det innebär att vara människa. Fjärilspartiet vill föregå med gott exempel i denna dialog och erbjuda en väg för Sverige att bli ledande i ansvarsfull och mänskligt centrerad teknikutveckling.
-
+Framtida tekniker kan förändra vad människor kan göra och väcka nya frågor om medvetande, identitet och moralisk hänsyn. Det är inte skäl att kräva en viss metafysik. Respektera både den som vill utforska och den som vill leva utan förstärkningsteknik. Inga nya behandlingsgodkännanden eller tekniska genomföranderåd lämnas i detta dokument. Konkreta förslag kräver separat medicinsk, etisk och rättslig validering.

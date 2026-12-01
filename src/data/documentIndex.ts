@@ -710,13 +710,18 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Operativt underlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
     "referenceTexts": [
       "OPS-102 # Digital partioperationsplattform - specifikation",
       "OPS-103 # Digital partioperationsplattform - flexibelt styre",
       "TAK-105 # Intern demokrati och hybridstyrning",
       "STR-210 # Demokratiskt deltagande för barn och ungdomar",
       "OPS-205 # Säkerhetsramverk"
+    ],
+    "note": "Äldre beskrivning av AI-användning i initiativet. Modellgenererade svar är inte oberoende bekräftelse och förklaringar om träning eller säkerhet kan vara inaktuella. Faktisk användning är grundarens arbete med AI-stöd, inte ett kollektivt demokratiskt beslut. Interna arbetsformer behandlas i H8-F.",
+    "relatedReading": [
+      "STR-505",
+      "STR-251"
     ],
     "relatedDocs": [
       "OPS-102",
@@ -1040,12 +1045,19 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Operativt underlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
     "referenceTexts": [
       "STR-400 - Hållbarhetsstrategi",
       "OPS-205 - Säkerhetsramverk",
       "TAK-300 - Hälso- och välfärdsramverk",
       "STR-300 - Internationell strategi"
+    ],
+    "note": "Äldre teknikramverk. STR-220, STR-505, STR-503 och STR-506 förtydligar funktion, risk, rätten att avstå, integritet och genomförbarhet. Dokumentet är inte en antagen teknisk standard eller etablerad verksamhetsplan.",
+    "relatedReading": [
+      "STR-220",
+      "STR-505",
+      "STR-503",
+      "STR-506"
     ],
     "relatedDocs": [
       "STR-400",
@@ -1071,10 +1083,10 @@ export const documents: Document[] = [
     "lastUpdated": "2024-10-30",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och internationell samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Operativt underlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
     "referenceTexts": [
       "STR-301 # Internationell strategi",
       "STR-302 # Mening och meningsfullhet som universell rättighet",
@@ -1082,6 +1094,12 @@ export const documents: Document[] = [
       "OPS-203 # Extern kommunikation om meningsfull tillvaro",
       "TAK-102 # Svenskt politiskt integrationsramverk"
     ],
+    "note": "Historisk organisationsskiss. De tre nätverksnivåerna, råden och arbetsgrupperna är inte etablerade genom detta dokument. Självständiga initiativ behåller egna mandat, resurser och data; STR-011 och STR-303 är nyare läsingångar.",
+    "relatedReading": [
+      "STR-011",
+      "STR-303"
+    ],
+    "successor": "STR-303",
     "relatedDocs": [
       "STR-301",
       "STR-302",
@@ -2400,30 +2418,44 @@ export const documents: Document[] = [
   },
   {
     "id": "STR-220",
-    "title": "Datasuveränitet och digital autonomi",
+    "title": "Digital autonomi, integritet och faktisk tillgång",
     "category": "STR",
     "subcategory": "STR-200",
     "path": "STR/STR-200-politik/STR-220-datasuveränitet-och-digital-autonomi.md",
-    "description": "Praktiska mekanismer: - Personliga datakonton - AI-träningskompensation - Dataanvändningsspårning - Självbestämmande över profileringsdjup - Rätt till digital tystnad",
-    "version": "1.0",
-    "lastUpdated": "2024-11-13",
+    "description": "En människa ska kunna delta i samhället utan att ständigt behöva lämna information om sig själv. Teknik kan öppna dörrar, men också skapa beroenden som det är svårt att lämna. Digital frihet innebär både möjligheten att använda teknik oc…",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-E5, inte antagen politik",
+    "replaces": "1.0",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Policyankare – digital autonomi",
+    "knowledgeStatus": "Normativ riktning och designhypoteser; inte fullständigt empiriskt eller rättsligt validerad reform",
     "referenceTexts": [
-      "OPS-102 # Digital partioperationsplattform - specifikation",
-      "OPS-205 # Säkerhetsramverk",
-      "STR-501 # Digital etik och datasuveränitet",
-      "STR-502 # Förhållande till artificiell intelligens"
+      "STR-505",
+      "STR-506",
+      "STR-241",
+      "STR-250",
+      "STR-501",
+      "STR-225",
+      "STR-103"
+    ],
+    "relatedReading": [
+      "STR-505",
+      "STR-506",
+      "STR-241",
+      "STR-250"
     ],
     "relatedDocs": [
-      "OPS-102",
-      "OPS-205",
+      "STR-505",
+      "STR-506",
+      "STR-241",
+      "STR-250",
       "STR-501",
-      "STR-502"
+      "STR-225",
+      "STR-103"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -2440,19 +2472,25 @@ export const documents: Document[] = [
     "lastUpdated": "2024-11-13",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
     "referenceTexts": [
       "STR-502 # Förhållande till artificiell intelligens",
-      "STR-218 # Datasuveränitet och digital autonomi",
+      "STR-220 # Datasuveränitet och digital autonomi",
       "STR-103 # Etik för jämvikt och sammanlänkning",
       "OPS-104 # Försäkran om icke-korruption för digitala lösningar"
     ],
+    "note": "Äldre AI-designskiss. Läs STR-505 för riskproportionerlig prövning, systemrisk och oberoende granskning. Öppen kod och distribuerad kontroll är möjligheter, inte säkerhetsgarantier. Den tidigare felhänvisningen till STR-218 som datadokument har korrigerats till STR-220.",
+    "relatedReading": [
+      "STR-505",
+      "STR-220"
+    ],
+    "successor": "STR-505",
     "relatedDocs": [
       "STR-502",
-      "STR-218",
+      "STR-220",
       "STR-103",
       "OPS-104"
     ],
@@ -2607,21 +2645,27 @@ export const documents: Document[] = [
     "lastUpdated": "2024-11-13",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
     "referenceTexts": [
       "OPS-102 # Digital partioperationsplattform - specifikation",
       "OPS-105 # DidiS - Ramverk för digital direktdemokrati",
-      "STR-218 # Datasuveränitet och digital autonomi",
-      "STR-219 # AI-etik och utvecklingsriktlinjer"
+      "STR-220 # Datasuveränitet och digital autonomi",
+      "STR-221 # AI-etik och utvecklingsriktlinjer"
     ],
+    "note": "Historisk integrationsskiss. AUBI, DidiS och DPOP förutsätter inte ett gemensamt register, en identitet eller gemensam politisk styrning. De tidigare felhänvisningarna till STR-218/219 har korrigerats till STR-220/221. Läs STR-220 och STR-506 för ändamålsbegränsning och kontinuitet.",
+    "relatedReading": [
+      "STR-220",
+      "STR-506"
+    ],
+    "successor": "STR-220",
     "relatedDocs": [
       "OPS-102",
       "OPS-105",
-      "STR-218",
-      "STR-219"
+      "STR-220",
+      "STR-221"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -2629,32 +2673,44 @@ export const documents: Document[] = [
   },
   {
     "id": "STR-226",
-    "title": "Ramverk för etiskt försvar och konflikthantering",
+    "title": "Etiskt försvar, mänsklig säkerhet och återhämtning",
     "category": "STR",
     "subcategory": "STR-200",
     "path": "STR/STR-200-politik/STR-226-ramverk-för-etiskt-försvar-och-konflikthantering.md",
-    "description": "",
-    "version": "1.0",
-    "lastUpdated": "2024-11-13",
+    "description": "Fred är inte bara frånvaro av strider, utan en möjlighet att leva utan rädsla, förtryck och förstörelse. Denna ambition behöver kunna förenas med en faktisk förmåga att skydda människor och samhällsfunktioner när någon hotar dem. Fredsst…",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-E5, inte antagen politik",
+    "replaces": "1.0",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Policyankare – försvar och säkerhet",
+    "knowledgeStatus": "Normativ riktning och designhypoteser; inte fullständigt empiriskt eller rättsligt validerad reform",
     "referenceTexts": [
-      "STR-103 # Etik för jämvikt och sammanlänkning",
-      "STR-213 # Styrningens evolution",
-      "STR-403 # Etiskt ramverk för relation till djur, växter och natur",
-      "STR-502 # Förhållande till artificiell intelligens",
-      "TAK-106 # Konflikthantering och medling"
-    ],
-    "relatedDocs": [
+      "STR-305",
+      "STR-506",
       "STR-103",
       "STR-213",
       "STR-403",
-      "STR-502",
-      "TAK-106"
+      "STR-011",
+      "TAK-502"
+    ],
+    "relatedReading": [
+      "STR-305",
+      "STR-506",
+      "STR-103",
+      "STR-213"
+    ],
+    "relatedDocs": [
+      "STR-305",
+      "STR-506",
+      "STR-103",
+      "STR-213",
+      "STR-403",
+      "STR-011",
+      "TAK-502"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -2720,30 +2776,42 @@ export const documents: Document[] = [
   },
   {
     "id": "STR-229",
-    "title": "Evolution av medielandskapet",
+    "title": "Fria medier, kunskap och en öppen informationsmiljö",
     "category": "STR",
     "subcategory": "STR-200",
     "path": "STR/STR-200-politik/STR-229-evolution-av-medielandskapet.md",
-    "description": "Detta dokument beskriver hur medielandskapet kan utvecklas mot mer avancerade former som bättre tjänar samhällets utvecklingsbehov. Det omfattar både en vision för framtidens media och konkreta steg för att stödja denna evolution.",
-    "version": "1.0",
-    "lastUpdated": "2025-01-02",
+    "description": "Ett samhälle behöver platser där vi kan förstå mer av världen, möta erfarenheter som skiljer sig från våra egna och få makt granskad. Det behöver också konst, berättelser, satir, underhållning och möjlighet att dra sig undan informations…",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och visionär",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-E5, inte antagen politik",
+    "replaces": "1.0",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Fördjupning – medier och kunskap",
+    "knowledgeStatus": "Normativ riktning och designhypoteser; inte fullständigt empiriskt eller rättsligt validerad reform",
     "referenceTexts": [
-      "STR-227 # Utvecklingsramverk och systemförståelse",
-      "STR-223 # Transformation av utbildningssystemet",
-      "STR-218 # Integrerad flernivådemokrati",
-      "STR-220 # Datasuveränitet och digital autonomi"
+      "STR-250",
+      "STR-251",
+      "STR-220",
+      "STR-505",
+      "STR-223",
+      "TAK-403"
+    ],
+    "relatedReading": [
+      "STR-250",
+      "STR-251",
+      "STR-220",
+      "STR-505"
     ],
     "relatedDocs": [
-      "STR-227",
+      "STR-250",
+      "STR-251",
+      "STR-220",
+      "STR-505",
       "STR-223",
-      "STR-218",
-      "STR-220"
+      "TAK-403"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -3712,10 +3780,10 @@ export const documents: Document[] = [
     "lastUpdated": "2024-10-29",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
     "referenceTexts": [
       "STR-302 # Mening och meningsfullhet som universell rättighet",
       "STR-206 # Meningsfull tillvaro som social rättighet",
@@ -3723,6 +3791,12 @@ export const documents: Document[] = [
       "STR-401 # En blomstrande framtid - lokal motståndskraft",
       "OPS-102 # Digital partioperationsplattform - specifikation"
     ],
+    "note": "Den äldre nätverks- och expansionsplanen beskriver inte etablerade samarbeten. STR-303 skiljer rådighet från framtidsvision; gemensamma mandat, pengar och plattformar får inte förutsättas. Läs STR-011 och STR-303.",
+    "relatedReading": [
+      "STR-011",
+      "STR-303"
+    ],
+    "successor": "STR-303",
     "relatedDocs": [
       "STR-302",
       "STR-206",
@@ -3789,7 +3863,7 @@ export const documents: Document[] = [
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
     "referenceTexts": [
       "STR-304 # Globalt konstitutionellt ramverk (verkställighetsfrågan)",
       "STR-306 # Global ekonomisk rättvisa (omfördelning och allokering)",
@@ -3797,6 +3871,12 @@ export const documents: Document[] = [
       "STR-213 # Styrningens evolution (villkorade steg)",
       "STR-301 # Internationell strategi",
       "STR-110 # Adaptiv styrningsmodell"
+    ],
+    "note": "Rådighetstrappan är användbar som skillnad mellan eget arbete, inflytande och behörigt mandat, inte som en linjär expansionsplan. Initiativet har en aktiv grundare och inget kommunalt mandat. Flera AI-modeller är inte oberoende bekräftelse; se STR-251. Äldre fallbeskrivningar har inte nyvaliderats. STR-110 kräver inte pilot för varje åtgärd.",
+    "relatedReading": [
+      "STR-251",
+      "STR-110",
+      "STR-306"
     ],
     "relatedDocs": [
       "STR-304",
@@ -3853,34 +3933,45 @@ export const documents: Document[] = [
   },
   {
     "id": "STR-305",
-    "title": "Fred och konfliktförebyggande på global nivå",
+    "title": "Fred, konfliktförebyggande och rättvis samverkan",
     "category": "STR",
     "subcategory": "STR-300",
     "path": "STR/STR-300-internationellt/STR-305-fred-och-konfliktförebyggande-på-global-nivå.md",
-    "description": "Version 1.0 byggde på tesen att konflikter uppstår när värdesystem kolliderar utan att det finns strukturer för dialog, och att lösningen därför ligger i djupare ömsesidig förståelse – kontemplativ praktik, kulturell förmedling, empatiby…",
-    "version": "2.0",
-    "lastUpdated": "2026-08-10",
+    "description": "Fred kan växa ur relationer, rättvisa och trygghet. Den kan också kräva förhandlingar mellan människor som inte delar någon världsbild och inte har förtroende för varandra. Målet är att minska lidande, göra våld mindre sannolikt och skap…",
+    "version": "3.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och teknisk samordnare",
-    "sourceStatus": "Utkast för diskussion – omarbetning efter strukturell granskning",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-E5, inte antagen politik",
+    "replaces": "2.0",
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Policyankare – fred och konflikthantering",
+    "knowledgeStatus": "Normativ riktning och designhypoteser; inte fullständigt empiriskt eller rättsligt validerad reform",
     "referenceTexts": [
-      "STR-304 # Globalt konstitutionellt ramverk (verkställighetsfrågan)",
-      "STR-306 # Global ekonomisk rättvisa (omfördelning)",
-      "STR-303 # Konkreta vägar till global påverkan (rådighet)",
-      "STR-226 # Ramverk för etiskt försvar och konflikthantering",
-      "STR-215 # Mystik och kontemplation",
-      "TAK-106 # Konflikthantering och medling"
-    ],
-    "relatedDocs": [
+      "STR-226",
       "STR-304",
       "STR-306",
       "STR-303",
-      "STR-226",
       "STR-215",
+      "STR-251",
+      "STR-213",
+      "TAK-106"
+    ],
+    "relatedReading": [
+      "STR-226",
+      "STR-304",
+      "STR-306",
+      "STR-303"
+    ],
+    "relatedDocs": [
+      "STR-226",
+      "STR-304",
+      "STR-306",
+      "STR-303",
+      "STR-215",
+      "STR-251",
+      "STR-213",
       "TAK-106"
     ],
     "groupReferences": [],
@@ -3889,39 +3980,46 @@ export const documents: Document[] = [
   },
   {
     "id": "STR-306",
-    "title": "Global ekonomisk rättvisa och resursfördelning",
+    "title": "Global ekonomisk rättvisa och gemensamma resurser",
     "category": "STR",
     "subcategory": "STR-300",
     "path": "STR/STR-300-internationellt/STR-306-global-ekonomisk-rättvisa-och-resursfördelning.md",
-    "description": "Version 1.0 innehöll två saker som drog åt olika håll utan att dokumentet märkte det. Den ena var omfördelning: skatter, fonder, teknologiöverföring, skuldavskrivning, grundtrygghet. Den andra var planering: globala demokratiråd som fast…",
-    "version": "2.0",
-    "lastUpdated": "2026-08-10",
+    "description": "Människors möjlighet att leva värdigt påverkas av villkor långt utanför den egna kommunen eller staten. Gemensamma problem kan kräva gemensamma resurser och åtaganden. Samtidigt behöver rättvisa innebära mer än att flytta pengar: möjligh…",
+    "version": "3.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och teknisk samordnare",
-    "sourceStatus": "Utkast för diskussion – omarbetning efter strukturell granskning",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-E5, inte antagen politik",
+    "replaces": "2.0",
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Fördjupning – internationell ekonomi",
+    "knowledgeStatus": "Normativ riktning och designhypoteser; inte fullständigt empiriskt eller rättsligt validerad reform",
     "referenceTexts": [
-      "STR-304 # Globalt konstitutionellt ramverk (kanaluppdelning och verkställighetsfrågan)",
-      "STR-250 # Adaptiv demokrati- och inflytandepolitik (subsidiaritetsprincipen)",
-      "STR-218 # Integrerad flernivådemokrati",
-      "STR-203 # Adaptivt universellt grundinkomstsystem",
-      "STR-214 # AUBI - ekonomisk analys och finansiering",
-      "STR-219 # Ramverk för etisk beskattning",
-      "STR-212 # Ramverk för global ekonomisk jämlikhet och resursöverflöd",
-      "OPS-400 # Internationella samarbetsmekanismer"
+      "STR-304",
+      "STR-218",
+      "STR-246",
+      "STR-245",
+      "STR-303",
+      "STR-305",
+      "STR-239",
+      "STR-400"
+    ],
+    "relatedReading": [
+      "STR-304",
+      "STR-218",
+      "STR-246",
+      "STR-245"
     ],
     "relatedDocs": [
       "STR-304",
-      "STR-250",
       "STR-218",
-      "STR-203",
-      "STR-214",
-      "STR-219",
-      "STR-212",
-      "OPS-400"
+      "STR-246",
+      "STR-245",
+      "STR-303",
+      "STR-305",
+      "STR-239",
+      "STR-400"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -4174,13 +4272,18 @@ export const documents: Document[] = [
     "lastUpdated": "2024-10-30",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och Teknisk Samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
     "referenceTexts": [
       "STR-502 - Förhållande till artificiell intelligens"
     ],
+    "note": "STR-220 är det samlade nyare underlaget. Full kontroll, samtycke till all databehandling och ovillkorlig radering är inte generella gällande rättigheter; pröva befintlig tillsyn innan ett nytt integritetsråd föreslås.",
+    "relatedReading": [
+      "STR-220"
+    ],
+    "successor": "STR-220",
     "relatedDocs": [
       "STR-502"
     ],
@@ -4202,9 +4305,14 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
     "referenceTexts": [
       "STR-501 - Digital etik och datasuveränitet"
+    ],
+    "note": "Äldre filosofisk AI-orientering. Framtida artificiellt medvetande och moraliska rättigheter är öppna frågor, inte etablerade fakta. STR-505 förtydligar ansvar, rättelse och riskbedömning.",
+    "relatedReading": [
+      "STR-505",
+      "STR-103"
     ],
     "relatedDocs": [
       "STR-501"
@@ -4215,37 +4323,46 @@ export const documents: Document[] = [
   },
   {
     "id": "STR-503",
-    "title": "Bioetik och framväxande tekniker",
+    "title": "Bioetik, kroppslig frihet och framväxande tekniker",
     "category": "STR",
     "subcategory": "STR-500",
     "path": "STR/STR-500-digitalt-samhälle/STR-503-bioetik-och-framväxande-tekniker.md",
-    "description": "Den snabba utvecklingen inom bioteknik, AI, genetisk modifiering, och neurovetenskap erbjuder både enorm potential och djupa etiska frågeställningar. Fjärilspartiet strävar efter att balansera den tekniska innovationens fördelar med de m…",
-    "version": "1.0",
-    "lastUpdated": "2024-11-06",
+    "description": "Teknik som berör kroppen, hjärnan eller levande organismer väcker frågor som inte kan avgöras enbart genom vad som är tekniskt möjligt. Att minska lidande och möjliggöra nya former av hjälp kan vara värdefullt. Samtidigt behöver vi respe…",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och visionär",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-E5, inte antagen politik",
+    "replaces": "1.0",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Fördjupning – bioetik och neuroteknik",
+    "knowledgeStatus": "Normativ riktning och designhypoteser; inte fullständigt empiriskt eller rättsligt validerad reform",
     "referenceTexts": [
-      "STR-500 Digitalt samhälle",
-      "STR-501 Digital etik och datasuveränitet",
-      "STR-502 Förhållande till artificiell intelligens",
-      "STR-504 Riktlinjer för framväxande bioteknologier"
-    ],
-    "relatedDocs": [
-      "STR-501",
-      "STR-502",
+      "STR-103",
+      "STR-224",
+      "STR-505",
+      "STR-220",
+      "STR-403",
       "STR-504"
     ],
-    "groupReferences": [
-      "STR-500"
+    "relatedReading": [
+      "STR-103",
+      "STR-224",
+      "STR-505",
+      "STR-220"
     ],
+    "relatedDocs": [
+      "STR-103",
+      "STR-224",
+      "STR-505",
+      "STR-220",
+      "STR-403",
+      "STR-504"
+    ],
+    "groupReferences": [],
     "unresolvedReferences": [],
-    "unlinkedReferenceTexts": [
-      "STR-500 Digitalt samhälle"
-    ]
+    "unlinkedReferenceTexts": []
   },
   {
     "id": "STR-504",
@@ -4258,16 +4375,21 @@ export const documents: Document[] = [
     "lastUpdated": "2024-11-13",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och Visionär",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéunderlag; läsanvisning tillagd, brödtext ej nyvaliderad",
     "referenceTexts": [
       "STR-500 Digitalt Samhälle",
       "STR-501 Digital etik och datasuveränitet",
       "STR-502 Förhållande till Artificiell Intelligens",
       "STR-503 Bioetik och framväxande tekniker"
     ],
+    "note": "Tekniklistor och benämningar som tillåtna eller godkända är äldre förslag, inte bedömningar av aktuell rätt eller medicinska godkännanden. STR-503 är det nyare bioetiska underlaget. Ingen klinisk eller teknisk rekommendation lämnas.",
+    "relatedReading": [
+      "STR-503"
+    ],
+    "successor": "STR-503",
     "relatedDocs": [
       "STR-501",
       "STR-502",
@@ -4283,32 +4405,48 @@ export const documents: Document[] = [
   },
   {
     "id": "STR-505",
-    "title": "AI-styrning för mänskligt blomstrande",
+    "title": "AI-styrning för frihet, säkerhet och mänskligt blomstrande",
     "category": "STR",
     "subcategory": "STR-500",
     "path": "STR/STR-500-digitalt-samhälle/STR-505-ai-styrning-för-mänskligt-blomstrande.md",
-    "description": "Artificiell intelligens (AI) utvecklas i en sådan hastighet att mänskligheten står inför fundamentala val om hur dessa teknologier ska styras och vem som ska gynnas av dem. Fjärilspartiet anser att dessa val kommer att forma vår framtid …",
-    "version": "1.0",
-    "lastUpdated": "2025-04-05",
+    "description": "Teknikens framgång ligger inte bara i vad den kan göra åt oss, utan också i vad den lämnar oss fria att göra själva. AI kan stödja vård, forskning, skapande och förståelse. Den kan också flytta makt, ersätta mänskligt omdöme och skapa ri…",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och Teknisk Samordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-E5, inte antagen politik",
+    "replaces": "1.0",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Policyankare – AI och teknikstyrning",
+    "knowledgeStatus": "Normativ riktning och designhypoteser; inte fullständigt empiriskt eller rättsligt validerad reform",
     "referenceTexts": [
-      "STR-501 - Digital etik och datasuveränitet",
-      "STR-502 - Förhållande till artificiell intelligens",
-      "STR-503 - Bioetik och framväxande tekniker",
-      "STR-220 - Datasuveränitet och digital autonomi",
-      "STR-102 - Bas i p(∞)=1"
+      "STR-220",
+      "STR-246",
+      "STR-251",
+      "STR-506",
+      "STR-503",
+      "STR-502",
+      "STR-221",
+      "STR-103",
+      "STR-250"
+    ],
+    "relatedReading": [
+      "STR-220",
+      "STR-246",
+      "STR-251",
+      "STR-506"
     ],
     "relatedDocs": [
-      "STR-501",
-      "STR-502",
-      "STR-503",
       "STR-220",
-      "STR-102"
+      "STR-246",
+      "STR-251",
+      "STR-506",
+      "STR-503",
+      "STR-502",
+      "STR-221",
+      "STR-103",
+      "STR-250"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -4316,30 +4454,46 @@ export const documents: Document[] = [
   },
   {
     "id": "STR-506",
-    "title": "Krisberedskap och digital resiliens",
+    "title": "Beredskap, digital resiliens och kontinuitet",
     "category": "STR",
     "subcategory": "STR-500",
     "path": "STR/STR-500-digitalt-samhälle/STR-506-krisberedskap-och-digital-resiliens.md",
-    "description": "Fjärilspartiet förespråkar utveckling av öppen källkod infrastruktur för svensk digital suveränitet och totalförsvar. I en tid när undervattenssabotage (november 2024), cyberattacker och geopolitisk instabilitet hotar våra digitala syste…",
-    "version": "1.0",
-    "lastUpdated": "2025-12-27",
+    "description": "Beredskap är förmågan att hålla livet och samhällets nödvändiga funktioner igång när det vanliga inte längre fungerar. Det handlar om mat och vatten, energi, kommunikation, vård, betalningar, trygghet och mänsklig hjälp. Ett fungerande d…",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-E5, inte antagen politik",
+    "replaces": "1.0",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Policyankare – samhällsviktig kontinuitet",
+    "knowledgeStatus": "Normativ riktning och designhypoteser; inte fullständigt empiriskt eller rättsligt validerad reform",
     "referenceTexts": [
-      "STR-501 # Digital etik och datasuveränitet",
-      "STR-220 # Datasuveränitet och digital autonomi",
-      "STR-225 # Digital systemintegration",
-      "STR-400 # Hållbarhetsstrategi"
+      "STR-220",
+      "STR-226",
+      "TAK-502",
+      "STR-248",
+      "STR-245",
+      "STR-243",
+      "STR-213",
+      "STR-225"
+    ],
+    "relatedReading": [
+      "STR-220",
+      "STR-226",
+      "TAK-502",
+      "STR-248"
     ],
     "relatedDocs": [
-      "STR-501",
       "STR-220",
-      "STR-225",
-      "STR-400"
+      "STR-226",
+      "TAK-502",
+      "STR-248",
+      "STR-245",
+      "STR-243",
+      "STR-213",
+      "STR-225"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -5309,7 +5463,15 @@ export const featuredDocumentIds: string[] = [
   "STR-402",
   "STR-403",
   "TAK-501",
-  "TAK-502"
+  "TAK-502",
+  "STR-220",
+  "STR-505",
+  "STR-506",
+  "STR-226",
+  "STR-305",
+  "STR-229",
+  "STR-503",
+  "STR-306"
 ];
 
 export const editorialLabels: Record<EditorialStatus, string> = {

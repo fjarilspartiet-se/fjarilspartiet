@@ -16,6 +16,9 @@ relaterade-dokument:
   - STR-110 # Adaptiv styrningsmodell
 ---
 
+> **Redaktionell läsanvisning (H8-E5, 2026-12-01):** Rådighetstrappan är användbar som skillnad mellan eget arbete, inflytande och behörigt mandat, inte som en linjär expansionsplan. Initiativet har en aktiv grundare och inget kommunalt mandat. Flera AI-modeller är inte oberoende bekräftelse; se STR-251. Äldre fallbeskrivningar har inte nyvaliderats. STR-110 kräver inte pilot för varje åtgärd.
+
+
 # Konkreta vägar till global påverkan
 ## Vad ett litet parti utan mandat faktiskt kan göra
 

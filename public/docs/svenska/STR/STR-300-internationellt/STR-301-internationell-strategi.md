@@ -14,6 +14,9 @@ relaterade-dokument:
 - OPS-102 # Digital partioperationsplattform - specifikation
 ---
 
+> **Redaktionell läsanvisning (H8-E5, 2026-12-01):** Den äldre nätverks- och expansionsplanen beskriver inte etablerade samarbeten. STR-303 skiljer rådighet från framtidsvision; gemensamma mandat, pengar och plattformar får inte förutsättas. Läs STR-011 och STR-303.
+
+
 # Internationell strategi
 ## Fjärilspartiet
 

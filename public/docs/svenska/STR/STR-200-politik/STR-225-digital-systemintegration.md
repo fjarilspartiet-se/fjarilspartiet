@@ -9,9 +9,12 @@ roll: Grundare och teknisk samordnare
 relaterade-dokument:
   - OPS-102 # Digital partioperationsplattform - specifikation
   - OPS-105 # DidiS - Ramverk för digital direktdemokrati
-  - STR-218 # Datasuveränitet och digital autonomi
-  - STR-219 # AI-etik och utvecklingsriktlinjer
+  - STR-220 # Datasuveränitet och digital autonomi
+  - STR-221 # AI-etik och utvecklingsriktlinjer
 ---
+
+> **Redaktionell läsanvisning (H8-E5, 2026-12-01):** Historisk integrationsskiss. AUBI, DidiS och DPOP förutsätter inte ett gemensamt register, en identitet eller gemensam politisk styrning. De tidigare felhänvisningarna till STR-218/219 har korrigerats till STR-220/221. Läs STR-220 och STR-506 för ändamålsbegränsning och kontinuitet.
+
 
 # Digital systemintegration
 ## Ett sammanhängande digitalt ekosystem för samhällsutveckling

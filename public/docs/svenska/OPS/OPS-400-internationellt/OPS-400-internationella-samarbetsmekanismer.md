@@ -14,6 +14,9 @@ relaterade-dokument:
   - TAK-102 # Svenskt politiskt integrationsramverk
 ---
 
+> **Redaktionell läsanvisning (H8-E5, 2026-12-01):** Historisk organisationsskiss. De tre nätverksnivåerna, råden och arbetsgrupperna är inte etablerade genom detta dokument. Självständiga initiativ behåller egna mandat, resurser och data; STR-011 och STR-303 är nyare läsingångar.
+
+
 # Internationella samarbetsmekanismer
 ## Ett ramverk för global samverkan
 
