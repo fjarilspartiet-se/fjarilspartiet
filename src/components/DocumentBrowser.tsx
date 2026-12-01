@@ -1,504 +1,113 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
+import Link from 'next/link';
 import { useRouter } from 'next/router';
 import MainLayout from '../layouts/MainLayout';
-import DocumentViewer from '../components/DocumentViewer';
-import SEO from '../components/SEO';
-import { 
-  Search, 
-  FileText, 
-  Folder, 
-  FolderOpen, 
-  ExternalLink, 
-  Download,
-  ArrowLeft,
-  Calendar,
-  User,
-  GitBranch
-} from 'lucide-react';
+import SEO from './SEO';
+import DocumentViewer from './DocumentViewer';
+import { documents, documentCategories, featuredDocumentIds, editorialLabels, getDocumentById, searchDocuments, documentHref, documentFileUrl, type Document, type EditorialStatus } from '../data/documentIndex';
 
-// Import the generated document index
-import { 
-  documents, 
-  documentCategories, 
-  getDocumentById, 
-  searchDocuments,
-  type Document
-} from '../data/documentIndex';
+const githubRoot = 'https://github.com/fjarilspartiet-se/fjarilspartiet/blob/main/public';
+const policyAnchors = Array.from({ length: 10 }, (_, n) => `STR-${242 + n}`);
+const PAGE_SIZE = 20;
+const statusOptions: EditorialStatus[] = ['ideunderlag', 'utkast', 'historiskt'];
+const categoryName = (id: string) => documentCategories.find(c => c.id === id)?.name || id;
 
-export default function DocumentsPage() {
+function DocLink({ id }: { id: string }) {
+  const doc = getDocumentById(id);
+  return doc ? <Link className="text-blue-700 underline break-words" href={documentHref(doc.id)}>{doc.title} ({doc.id})</Link> : <span>{id}</span>;
+}
+
+function DocumentDetails({ doc }: { doc: Document }) {
+  const related = Array.from(new Set([...(doc.successor ? [doc.successor] : []), ...(doc.relatedReading || []), ...doc.relatedDocs]));
+  return <>
+    <Link href="/dokument" className="btn-secondary inline-flex mb-6">← Till idébiblioteket</Link>
+    <header className="card mb-6 space-y-3">
+      <p className="text-sm text-gray-600">{doc.id} · {doc.function} · {editorialLabels[doc.editorialStatus]}</p>
+      <h1 className="text-3xl font-bold break-words">{doc.title}</h1>
+      <p className="text-gray-700">{doc.authority}</p>
+      {doc.note && <p className="bg-amber-50 border border-amber-200 rounded p-3 text-gray-800">{doc.note}</p>}
+      {doc.successor && <p>Senare dokument: <DocLink id={doc.successor} /></p>}
+      <dl className="grid sm:grid-cols-2 gap-3 text-sm">
+        <div><dt className="font-semibold">Version i källan</dt><dd>{doc.version || 'Ej angiven'}</dd></div>
+        <div><dt className="font-semibold">Datum i källan</dt><dd>{doc.lastUpdated || 'Ej angivet'}</dd></div>
+        <div><dt className="font-semibold">Ansvarig i källan</dt><dd>{doc.author || 'Ej angiven'}</dd></div>
+        <div><dt className="font-semibold">Källans egen status</dt><dd>{doc.sourceStatus || 'Ej angiven'}</dd></div>
+        <div><dt className="font-semibold">Kunskapsstatus</dt><dd>{doc.knowledgeStatus}</dd></div>
+        {doc.role && <div><dt className="font-semibold">Historisk rollbeskrivning</dt><dd>{doc.role}</dd></div>}
+        {doc.scope && <div><dt className="font-semibold">Omfattning</dt><dd>{doc.scope}</dd></div>}
+      </dl>
+      {doc.replaces && <p className="text-sm">Ersätter enligt källan: {doc.replaces}</p>}
+      {doc.plannedConsolidation && <p className="text-sm">Planerad avstämning enligt källan (inte genomförd automatiskt): {doc.plannedConsolidation}</p>}
+      <div className="flex flex-wrap gap-3">
+        <a className="btn-secondary" href={documentFileUrl(doc.path)} download>Ladda ner Markdown</a>
+        <a className="btn-secondary" href={`${githubRoot}${documentFileUrl(doc.path)}`} target="_blank" rel="noopener noreferrer">Original på GitHub</a>
+      </div>
+    </header>
+    <DocumentViewer key={doc.id} doc={doc} />
+    {(related.length > 0 || doc.referenceTexts.length > 0) && <section className="card mt-6 space-y-3">
+      <h2 className="text-xl font-semibold">Läs vidare</h2>
+      {related.length > 0 && <ul className="space-y-2">{related.map(id => <li key={id}><DocLink id={id}/></li>)}</ul>}
+      {doc.referenceTexts.length > 0 && <details><summary className="cursor-pointer font-medium">Visa ursprungliga referenser och hänvisningar</summary><ul className="list-disc pl-5 mt-2 space-y-1 text-sm break-words">{doc.referenceTexts.map((t, i) => <li key={i}>{t}</li>)}</ul></details>}
+      {doc.groupReferences.length > 0 && <p className="text-sm text-gray-600">Hänvisningar till dokumentgrupper: {doc.groupReferences.join(', ')}.</p>}
+      {doc.unresolvedReferences.length > 0 && <p className="text-sm text-gray-700">Referenser utan säker träff: {doc.unresolvedReferences.join(', ')}. De är bevarade men inte länkade.</p>}
+    </section>}
+  </>;
+}
+
+export default function DocumentBrowser() {
   const router = useRouter();
-  const { doc: selectedDocId } = router.query;
-  
-  const [selectedCategory, setSelectedCategory] = useState<string>('');
-  const [selectedSubcategory, setSelectedSubcategory] = useState<string>('');
-  const [searchTerm, setSearchTerm] = useState('');
-  const [filteredDocuments, setFilteredDocuments] = useState<Document[]>(documents);
-  const [expandedCategories, setExpandedCategories] = useState<Set<string>>(new Set());
-  const [selectedDoc, setSelectedDoc] = useState<Document | null>(null);
-
-  // Handle document selection from URL
-  useEffect(() => {
-    if (selectedDocId && typeof selectedDocId === 'string') {
-      const doc = getDocumentById(selectedDocId.toUpperCase());
-      if (doc) {
-        setSelectedDoc(doc);
-      }
-    } else {
-      setSelectedDoc(null);
-    }
-  }, [selectedDocId]);
-
-  // Filter documents based on search and category selection
-  useEffect(() => {
-    let filtered = documents;
-
-    if (searchTerm) {
-      filtered = searchDocuments(searchTerm);
-    }
-
-    if (selectedCategory) {
-      filtered = filtered.filter(doc => doc.category === selectedCategory);
-    }
-
-    if (selectedSubcategory) {
-      filtered = filtered.filter(doc => doc.subcategory === selectedSubcategory);
-    }
-
-    setFilteredDocuments(filtered);
-    
-    // Debug logging - remove this after fixing
-    console.log('Filter Debug:', {
-      selectedCategory,
-      selectedSubcategory,
-      searchTerm,
-      totalDocuments: documents.length,
-      filteredDocuments: filtered.length,
-      sampleDoc: documents[0],
-      availableCategories: [...new Set(documents.map(d => d.category))]
-    });
-    
-  }, [searchTerm, selectedCategory, selectedSubcategory]);
-
-  const toggleCategory = (categoryId: string) => {
-    const newExpanded = new Set(expandedCategories);
-    if (newExpanded.has(categoryId)) {
-      newExpanded.delete(categoryId);
-    } else {
-      newExpanded.add(categoryId);
-    }
-    setExpandedCategories(newExpanded);
-  };
-
-  const handleCategorySelect = (categoryId: string) => {
-    console.log('Category selected:', categoryId);
-    setSelectedCategory(categoryId === selectedCategory ? '' : categoryId);
-    setSelectedSubcategory('');
-    if (categoryId !== selectedCategory) {
-      setExpandedCategories(prev => new Set([...prev, categoryId]));
-    }
-  };
-
-  const handleSubcategorySelect = (subcategoryId: string) => {
-    setSelectedSubcategory(subcategoryId === selectedSubcategory ? '' : subcategoryId);
-  };
-
-  const handleDocumentSelect = (doc: Document) => {
-    setSelectedDoc(doc);
-    router.push(`/dokument?doc=${doc.id.toLowerCase()}`, undefined, { shallow: true });
-  };
-
-  const handleBackToList = () => {
-    setSelectedDoc(null);
-    router.push('/dokument', undefined, { shallow: true });
-  };
-
-  const clearFilters = () => {
-    setSelectedCategory('');
-    setSelectedSubcategory('');
-    setSearchTerm('');
-  };
-
-  // Get current SEO info
-  const currentSEO = selectedDoc ? {
-    title: `${selectedDoc.title} (${selectedDoc.id})`,
-    description: selectedDoc.description || `Läs ${selectedDoc.title} från Fjärilspartiets dokumentation.`,
-    canonical: `/dokument?doc=${selectedDoc.id.toLowerCase()}`
-  } : {
-    title: 'Dokumentation och ramverk',
-    description: 'Utforska Fjärilspartiets omfattande dokumentation - från grundläggande visioner och ramverk till detaljerade policydokument.',
-    canonical: '/dokument'
-  };
-
-  return (
-    <>
-      <SEO 
-        title={currentSEO.title}
-        description={currentSEO.description}
-        canonical={currentSEO.canonical}
-      />
-      <MainLayout>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          
-          {selectedDoc ? (
-            // Document viewer mode
-            <div>
-              <button 
-                onClick={handleBackToList}
-                className="btn-secondary mb-6 inline-flex items-center"
-              >
-                <ArrowLeft className="w-4 h-4 mr-2" />
-                Tillbaka till dokumentlistan
-              </button>
-              
-              {/* Document metadata */}
-              <div className="bg-white p-6 rounded-lg shadow-sm border mb-6">
-                <div className="flex items-start justify-between mb-4">
-                  <div>
-                    <div className="flex items-center mb-2">
-                      <span className="text-sm font-mono text-gray-500 bg-gray-100 px-2 py-1 rounded mr-3">
-                        {selectedDoc.id}
-                      </span>
-                      {selectedDoc.version && (
-                        <span className="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded">
-                          v{selectedDoc.version}
-                        </span>
-                      )}
-                    </div>
-                    <h1 className="text-2xl font-bold text-gray-900 mb-2">
-                      {selectedDoc.title}
-                    </h1>
-                    {selectedDoc.description && (
-                      <p className="text-gray-600 mb-4">{selectedDoc.description}</p>
-                    )}
-                  </div>
-                  <div className="flex items-center space-x-2">
-                    <a
-                      href={`https://raw.githubusercontent.com/fjarilspartiet-se/fjarilspartiet/main/public/docs/svenska/${selectedDoc.path}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn-secondary text-sm inline-flex items-center"
-                    >
-                      <Download className="w-4 h-4 mr-1" />
-                      Ladda ner
-                    </a>
-                    <a
-                      href={`https://github.com/fjarilspartiet-se/fjarilspartiet/blob/main/public/docs/svenska/${selectedDoc.path}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn-secondary text-sm inline-flex items-center"
-                    >
-                      <ExternalLink className="w-4 h-4 mr-1" />
-                      GitHub
-                    </a>
-                  </div>
-                </div>
-                
-                <div className="grid md:grid-cols-3 gap-4 text-sm text-gray-500">
-                  {selectedDoc.author && (
-                    <div className="flex items-center">
-                      <User className="w-4 h-4 mr-2" />
-                      <span>Ansvarig: {selectedDoc.author}</span>
-                    </div>
-                  )}
-                  {selectedDoc.lastUpdated && (
-                    <div className="flex items-center">
-                      <Calendar className="w-4 h-4 mr-2" />
-                      <span>Uppdaterad: {selectedDoc.lastUpdated}</span>
-                    </div>
-                  )}
-                  {selectedDoc.relatedDocs && selectedDoc.relatedDocs.length > 0 && (
-                    <div className="flex items-center">
-                      <GitBranch className="w-4 h-4 mr-2" />
-                      <span>{selectedDoc.relatedDocs.length} relaterade dokument</span>
-                    </div>
-                  )}
-                </div>
-              </div>
-              
-              <DocumentViewer 
-                path={selectedDoc.path}
-                onClose={handleBackToList}
-              />
+  const selectedId = typeof router.query.doc === 'string' ? router.query.doc : undefined;
+  const selectedDoc = selectedId ? getDocumentById(selectedId) : undefined;
+  const [query, setQuery] = useState('');
+  const [category, setCategory] = useState('');
+  const [subcategory, setSubcategory] = useState('');
+  const [status, setStatus] = useState('nonhistorical');
+  const [limit, setLimit] = useState(PAGE_SIZE);
+  const currentCategory = documentCategories.find(c => c.id === category);
+  const filtered = searchDocuments(query).filter(d => (!category || d.category === category) && (!subcategory || d.subcategory === subcategory) && (status === 'all' || (status === 'nonhistorical' ? d.editorialStatus !== 'historiskt' : d.editorialStatus === status)));
+  const reset = () => { setQuery(''); setCategory(''); setSubcategory(''); setStatus('all'); setLimit(PAGE_SIZE); };
+  const historicalCount = documents.filter(d => d.editorialStatus === 'historiskt').length;
+  return <>
+    <SEO title={selectedDoc ? `${selectedDoc.title} (${selectedDoc.id})` : 'Öppet idébibliotek'} description={selectedDoc ? `${selectedDoc.title}. Öppet idéunderlag, inte antagen politik.` : 'Utforska Fjärilspartiets idéhistoria, visioner, politiska förslag och metoder.'} canonical={selectedDoc ? documentHref(selectedDoc.id) : '/dokument'} />
+    <MainLayout>
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+        {selectedDoc ? <DocumentDetails doc={selectedDoc} /> : <>
+          {selectedId && <p role="alert" className="bg-amber-50 border rounded p-4 mb-5">Dokument-ID {selectedId} hittades inte. Sök i förteckningen nedan. <Link className="underline" href="/dokument">Rensa dokumentlänk</Link></p>}
+          <header className="mb-8 space-y-3">
+            <p className="text-sm text-gray-600">Fjärilspartiet · Fröstadiet</p>
+            <h1 className="text-4xl font-bold">Ett öppet idébibliotek</h1>
+            <p className="text-lg max-w-3xl">Här finns visioner, frågor, reformidéer och ramverk som vuxit fram sedan 2024. Du behöver inte läsa allt för att delta, och du behöver inte hålla med.</p>
+            <p className="max-w-3xl text-gray-700">Dokumenten är grundarens idéarbete, till stor del utvecklat med AI-stöd. De tillhör olika idégenerationer och kan motsäga varandra. Inget är antagen partipolitik. Version och datum är källuppgifter, inte kvalitetsbetyg.</p>
+          </header>
+          <section aria-labelledby="start-reading" className="mb-8 rounded-xl border bg-blue-50 p-5 space-y-3">
+            <h2 id="start-reading" className="text-xl font-semibold">Börja där du är nyfiken</h2>
+            <p className="text-sm">Ett urval av centrala texter, inte en obligatorisk läsordning. Även dessa kan behöva revideras.</p>
+            <ul className="grid md:grid-cols-2 gap-3">{featuredDocumentIds.map(id => <li key={id}><DocLink id={id}/></li>)}</ul>
+            <details><summary className="cursor-pointer font-medium">Nyare policyankare och observatörsmångfald (2026)</summary><ul className="mt-3 space-y-2">{policyAnchors.map(id => <li key={id}><DocLink id={id}/></li>)}</ul></details>
+          </section>
+          <section aria-labelledby="find-document" className="space-y-4">
+            <h2 id="find-document" className="text-2xl font-semibold">Hela samlingen</h2>
+            <p className="text-sm text-gray-600">{documents.length} Markdown-dokument. Historiskt material visas när du väljer det eller visar alla. Redaktionell status beskriver dokumentets funktion i biblioteket – inte om innehållet är sant eller antaget.</p>
+            <div className="grid md:grid-cols-2 gap-3">
+              <label className="space-y-1"><span className="block font-medium">Sök i titel, ID och metadata</span><input type="search" value={query} onChange={e => { setQuery(e.target.value); setLimit(PAGE_SIZE); }} className="w-full border rounded p-2" placeholder="Exempel: AUBI, frihet, STR-110" /></label>
+              <label className="space-y-1"><span className="block font-medium">Redaktionell status</span><select value={status} onChange={e => { setStatus(e.target.value); setLimit(PAGE_SIZE); }} className="w-full border rounded p-2"><option value="nonhistorical">Idéunderlag och utkast</option><option value="all">Alla, även historiska ({historicalCount})</option>{statusOptions.map(s => <option value={s} key={s}>{editorialLabels[s]}</option>)}</select></label>
+              <label className="space-y-1"><span className="block font-medium">Dokumentfamilj</span><select value={category} onChange={e => { setCategory(e.target.value); setSubcategory(''); setLimit(PAGE_SIZE); }} className="w-full border rounded p-2"><option value="">Alla familjer</option>{documentCategories.map(c => <option value={c.id} key={c.id}>{c.name}</option>)}</select></label>
+              {currentCategory?.subcategories && <label className="space-y-1"><span className="block font-medium">Underkategori</span><select value={subcategory} onChange={e => { setSubcategory(e.target.value); setLimit(PAGE_SIZE); }} className="w-full border rounded p-2"><option value="">Alla underkategorier</option>{Object.entries(currentCategory.subcategories).map(([id,c]) => <option value={id} key={id}>{c.name}</option>)}</select></label>}
             </div>
-          ) : (
-            // Document browser mode
-            <div>
-              <div className="mb-8">
-                <h1 className="text-3xl font-bold mb-4">Dokumentation</h1>
-                <p className="text-lg text-gray-600 max-w-3xl">
-                  Utforska Fjärilspartiets omfattande dokumentation - från grundläggande visioner 
-                  och ramverk till detaljerade policydokument. All vår dokumentation är öppen och 
-                  tillgänglig för alla.
-                </p>
-              </div>
-
-              {/* Search and stats */}
-              <div className="mb-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-                <div className="relative max-w-md">
-                  <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 w-5 h-5" />
-                  <input
-                    type="text"
-                    placeholder="Sök i dokumenten..."
-                    value={searchTerm}
-                    onChange={(e) => setSearchTerm(e.target.value)}
-                    className="pl-10 pr-4 py-2 border border-gray-300 rounded-lg w-full focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
-                  />
-                </div>
-                
-                <div className="flex items-center space-x-4 text-sm text-gray-500">
-                  <span>{filteredDocuments.length} dokument</span>
-                  <a
-                    href="https://github.com/fjarilspartiet-se/fjarilspartiet/tree/main/public/docs/svenska"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center text-blue-600 hover:text-blue-800"
-                  >
-                    <ExternalLink className="w-4 h-4 mr-1" />
-                    Alla dokument på GitHub
-                  </a>
-                </div>
-              </div>
-
-              <div className="grid lg:grid-cols-4 gap-8">
-                {/* Category Navigation */}
-                <div className="lg:col-span-1">
-                  <div className="bg-white p-6 rounded-lg shadow-sm border">
-                    <h3 className="font-semibold mb-4">Kategorier</h3>
-                    
-                    <div className="space-y-2">
-                      {documentCategories.map((category) => (
-                        <div key={category.id}>
-                          <button
-                            onClick={() => {
-                              handleCategorySelect(category.id);
-                              toggleCategory(category.id);
-                            }}
-                            className={`w-full text-left p-3 rounded-lg transition-colors flex items-center justify-between ${
-                              selectedCategory === category.id 
-                                ? 'bg-blue-50 text-blue-700 border border-blue-200' 
-                                : 'hover:bg-gray-50'
-                            }`}
-                          >
-                            <div className="flex items-center">
-                              <span className="mr-2">{category.icon}</span>
-                              <div>
-                                <div className="font-medium">{category.name}</div>
-                                <div className="text-sm text-gray-500">{category.description}</div>
-                              </div>
-                            </div>
-                            {category.subcategories && (
-                              expandedCategories.has(category.id) 
-                                ? <FolderOpen className="w-4 h-4" />
-                                : <Folder className="w-4 h-4" />
-                            )}
-                          </button>
-
-                          {/* Subcategories */}
-                          {category.subcategories && expandedCategories.has(category.id) && (
-                            <div className="ml-4 mt-2 space-y-1">
-                              {Object.entries(category.subcategories).map(([subcategoryId, subcategory]) => (
-                                <button
-                                  key={subcategoryId}
-                                  onClick={() => handleSubcategorySelect(subcategoryId)}
-                                  className={`w-full text-left p-2 rounded text-sm transition-colors ${
-                                    selectedSubcategory === subcategoryId
-                                      ? 'bg-blue-50 text-blue-700'
-                                      : 'hover:bg-gray-50'
-                                  }`}
-                                >
-                                  <div className="font-medium">{subcategory.name}</div>
-                                  <div className="text-xs text-gray-500">{subcategory.description}</div>
-                                </button>
-                              ))}
-                            </div>
-                          )}
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-
-                  {/* Filter Summary */}
-                  {(selectedCategory || selectedSubcategory || searchTerm) && (
-                    <div className="mt-4 bg-blue-50 p-4 rounded-lg">
-                      <div className="flex items-center justify-between mb-2">
-                        <h4 className="font-medium text-blue-900">Aktiva filter:</h4>
-                        <button
-                          onClick={clearFilters}
-                          className="text-blue-600 hover:text-blue-800 text-sm"
-                        >
-                          Rensa alla
-                        </button>
-                      </div>
-                      <div className="space-y-1 text-sm">
-                        {selectedCategory && (
-                          <div className="flex items-center justify-between">
-                            <span>Kategori: {documentCategories.find(c => c.id === selectedCategory)?.name}</span>
-                            <button
-                              onClick={() => setSelectedCategory('')}
-                              className="text-blue-600 hover:text-blue-800"
-                            >
-                              ×
-                            </button>
-                          </div>
-                        )}
-                        {selectedSubcategory && (
-                          <div className="flex items-center justify-between">
-                            <span>Underkategori: {
-                              documentCategories
-                                .find(c => c.id === selectedCategory)
-                                ?.subcategories?.[selectedSubcategory]?.name
-                            }</span>
-                            <button
-                              onClick={() => setSelectedSubcategory('')}
-                              className="text-blue-600 hover:text-blue-800"
-                            >
-                              ×
-                            </button>
-                          </div>
-                        )}
-                        {searchTerm && (
-                          <div className="flex items-center justify-between">
-                            <span>Sök: {searchTerm}</span>
-                            <button
-                              onClick={() => setSearchTerm('')}
-                              className="text-blue-600 hover:text-blue-800"
-                            >
-                              ×
-                            </button>
-                          </div>
-                        )}
-                      </div>
-                    </div>
-                  )}
-                </div>
-
-                {/* Document List */}
-                <div className="lg:col-span-3">
-                  {/* Debug information - remove after fixing */}
-              <div className="mb-4 bg-yellow-50 p-4 rounded-lg text-sm">
-                <strong>Debug Info:</strong>
-                <div>Total documents: {documents.length}</div>
-                <div>Filtered documents: {filteredDocuments.length}</div>
-                <div>Selected category: {selectedCategory || 'none'}</div>
-                <div>Selected subcategory: {selectedSubcategory || 'none'}</div>
-                <div>Available categories in documents: {[...new Set(documents.map(d => d.category))].join(', ')}</div>
-                <div>Available subcategories in documents: {[...new Set(documents.map(d => d.subcategory).filter(Boolean))].join(', ')}</div>
-              </div>
-
-              {filteredDocuments.length === 0 ? (
-                    <div className="text-center py-12 text-gray-500">
-                      <FileText className="w-12 h-12 mx-auto mb-4 text-gray-300" />
-                      <p>Inga dokument hittades för de valda filtren.</p>
-                      {(selectedCategory || selectedSubcategory || searchTerm) && (
-                        <button
-                          onClick={clearFilters}
-                          className="mt-2 text-blue-600 hover:text-blue-800"
-                        >
-                          Rensa filter och visa alla dokument
-                        </button>
-                      )}
-                    </div>
-                  ) : (
-                    <div className="space-y-4">
-                      {filteredDocuments.map((doc) => (
-                        <div key={doc.id} className="bg-white p-6 rounded-lg shadow-sm border hover:shadow-md transition-shadow">
-                          <div className="flex items-start justify-between mb-3">
-                            <div className="flex-1">
-                              <div className="flex items-center mb-2">
-                                <span className="text-sm font-mono text-gray-500 bg-gray-100 px-2 py-1 rounded mr-3">
-                                  {doc.id}
-                                </span>
-                                {doc.version && (
-                                  <span className="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded mr-2">
-                                    v{doc.version}
-                                  </span>
-                                )}
-                                <span className="text-xs text-blue-600 bg-blue-50 px-2 py-1 rounded">
-                                  {documentCategories.find(c => c.id === doc.category)?.name}
-                                </span>
-                              </div>
-                              <h4 className="text-lg font-semibold text-gray-900 mb-2">
-                                {doc.title}
-                              </h4>
-                              {doc.description && (
-                                <p className="text-gray-600 mb-3">{doc.description}</p>
-                              )}
-                              <div className="flex items-center text-sm text-gray-500 space-x-4">
-                                {doc.author && (
-                                  <span className="flex items-center">
-                                    <User className="w-4 h-4 mr-1" />
-                                    {doc.author}
-                                  </span>
-                                )}
-                                {doc.lastUpdated && (
-                                  <span className="flex items-center">
-                                    <Calendar className="w-4 h-4 mr-1" />
-                                    {doc.lastUpdated}
-                                  </span>
-                                )}
-                                {doc.relatedDocs && doc.relatedDocs.length > 0 && (
-                                  <span className="flex items-center">
-                                    <GitBranch className="w-4 h-4 mr-1" />
-                                    {doc.relatedDocs.length} relaterade
-                                  </span>
-                                )}
-                              </div>
-                            </div>
-                          </div>
-                          
-                          <div className="flex items-center space-x-3">
-                            <button
-                              onClick={() => handleDocumentSelect(doc)}
-                              className="btn-primary text-sm"
-                            >
-                              Läs dokument
-                            </button>
-                            <a
-                              href={`https://raw.githubusercontent.com/fjarilspartiet-se/fjarilspartiet/main/public/docs/svenska/${doc.path}`}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="btn-secondary text-sm inline-flex items-center"
-                            >
-                              <Download className="w-4 h-4 mr-1" />
-                              Ladda ner
-                            </a>
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-                  )}
-                </div>
-              </div>
-
-              {/* Footer section with repository links */}
-              <div className="mt-16 bg-gray-50 p-8 rounded-lg">
-                <h3 className="font-semibold mb-4">Fullständig dokumentation</h3>
-                <p className="text-gray-600 mb-4">
-                  All vår dokumentation är öppen och tillgänglig. Utforska alla dokument:
-                </p>
-                <div className="flex gap-4">
-                  <a 
-                    href="https://github.com/fjarilspartiet-se/fjarilspartiet/tree/main/public/docs/svenska"
-                    className="btn-primary"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    GitHub Repository
-                  </a>
-                  <a 
-                    href="https://tinyurl.com/fjarilspartiets-dokument"
-                    className="btn-secondary"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Google Drive
-                  </a>
-                </div>
-              </div>
-            </div>
-          )}
-        </div>
-      </MainLayout>
-    </>
-  );
+            <div className="flex flex-wrap items-center justify-between gap-2"><p role="status" className="text-sm text-gray-700">{filtered.length} träffar · visar {Math.min(limit,filtered.length)}</p><button onClick={reset} className="btn-secondary">Visa alla dokument</button></div>
+            {filtered.length === 0 && <p>Inga träffar. Prova en annan sökning eller visa alla inklusive historiskt material.</p>}
+            <div className="grid gap-3">{filtered.slice(0,limit).map(doc => <article key={doc.id} className="border rounded-lg p-4 space-y-2 bg-white">
+              <p className="text-xs text-gray-600">{doc.id} · {categoryName(doc.category)} · {editorialLabels[doc.editorialStatus]}</p>
+              <h3 className="font-semibold text-lg"><Link className="text-blue-700 hover:underline break-words" href={documentHref(doc.id)}>{doc.title}</Link></h3>
+              {doc.note && <p className="text-sm text-gray-800">{doc.note}</p>}
+              {doc.description && <p className="text-sm text-gray-600">{doc.description}</p>}
+              <p className="text-xs text-gray-600">{doc.function} · {doc.version ? `v${doc.version}` : 'Version ej angiven'} · {doc.lastUpdated || 'Datum ej angivet'}</p>
+            </article>)}</div>
+            {limit < filtered.length && <button className="btn-secondary" onClick={() => setLimit(n => n + PAGE_SIZE)}>Visa fler dokument</button>}
+          </section>
+          <footer className="mt-10 border-t pt-5 space-y-2 text-sm"><p>Vill du läsa den fullständiga förteckningen? <DocLink id="DOKUMENTHIERARKI" /></p><a className="underline text-blue-700" href="https://github.com/fjarilspartiet-se/fjarilspartiet/tree/main/public/docs/svenska">Dokument på GitHub</a><p><Link className="underline text-blue-700" href="/bli-medlem">Var med från början</Link> – dela en fråga eller ett perspektiv.</p></footer>
+        </>}
+      </div>
+    </MainLayout>
+  </>;
 }

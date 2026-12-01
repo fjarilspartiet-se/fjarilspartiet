@@ -10,7 +10,7 @@ relaterade-dokument:
   - TAK-105 # Intern demokrati och hybridstyrning
   - TAK-106 # Konflikthantering och medling
   - STR-401 # En blomstrande framtid - lokal motståndskraft
-  - TAK-601 # Landsbygdsutveckling och decentralisering
+  - TAK-501 # Landsbygdsutveckling och decentralisering
 ---
 
 # Lokala kapitel och organisation

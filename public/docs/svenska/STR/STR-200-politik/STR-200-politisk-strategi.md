@@ -8,7 +8,7 @@ ansvarig: Björn Kenneth Holmström
 roll: Grundare och strategisk samordnare
 relaterade-dokument:
   - STR-001 # Långsiktig vision och transformativa mål
-  - STR-215 # Styrningens evolution
+  - STR-213 # Styrningens evolution
   - STR-203 # Adaptiv universell basinkomst (AUBI)
   - STR-401 # En blomstrande framtid - lokal motståndskraft
   - TAK-102 # Svenskt politiskt integrationsramverk

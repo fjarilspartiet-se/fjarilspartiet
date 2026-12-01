@@ -73,7 +73,8 @@ const positions = [
     title: 'Beredskap och hållbarhet',
     vill: 'Ett samhälle som står starkare när kriser slår till – mat, vatten, värme, energi och betalningar som fungerar även när annat fallerar. Och lösningar som håller i längden, för både människor och miljö.',
     prova: 'Stärk den lokala beredskapen för det den faktiskt klarar – snabb respons, vatten, värme och distribution – och var ärliga med att försörjningstryggheten i stort vilar på nationell och europeisk nivå. Hållbarhet vägleder valen, men i en skarp kris går förmågan att klara sig först.',
-    docId: 'STR-251'
+    docId: 'OPS-208',
+    relatedOnly: true
   }
 ];
 
@@ -121,7 +122,7 @@ export default function PositionsPage() {
                   href={`/dokument?doc=${p.docId}`}
                   className="inline-flex items-center text-sm font-medium text-blue-600 hover:text-blue-800"
                 >
-                  Läs hela resonemanget ({p.docId})
+                  {p.relatedOnly ? 'Relaterat underlag – inte ett samlat policyankare' : 'Läs hela resonemanget'} ({p.docId})
                   <span aria-hidden="true" className="ml-1">→</span>
                 </Link>
               </div>

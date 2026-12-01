@@ -1,6 +1,6 @@
-# STR-228
+# STR-232
 ---
-dokumentid: STR-228
+dokumentid: STR-232
 titel: Nödvändiga lagreformer för AUBI och livsstilsfrihet
 version: 1.0
 senast-uppdaterad: 2024-12-10

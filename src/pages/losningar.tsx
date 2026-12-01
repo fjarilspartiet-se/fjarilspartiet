@@ -9,6 +9,6 @@ export default function LosningarRedirect() {
     if (!router.isReady) return;
     const tab = typeof router.query.tab === 'string' ? `?tab=${router.query.tab}` : '';
     router.replace(`/forslag${tab}`);
-  }, [router.isReady, router.query]);
+  }, [router]);
   return null;
 }

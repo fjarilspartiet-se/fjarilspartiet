@@ -7,7 +7,6 @@ senast-uppdaterad: 2024-12-10
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och visionär
 relaterade-dokument:
-  - STR-228 # Nödvändiga lagreformer för AUBI och livsstilsfrihet
   - STR-203 # Adaptiv universell basinkomst (AUBI)
   - STR-201 # Adaptivt skatteramverk
   - STR-219 # Ramverk för etisk beskattning

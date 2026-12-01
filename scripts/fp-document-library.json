@@ -1,0 +1,289 @@
+{
+  "categories": [
+    {
+      "id": "STR",
+      "name": "Strategiska dokument",
+      "description": "Visioner, politiska idéer och strategiska ramverk",
+      "icon": "🎯",
+      "subcategories": {
+        "STR-100": {
+          "name": "Grundläggande ramverk",
+          "description": "Partiets fundament och kärnprinciper"
+        },
+        "STR-200": {
+          "name": "Politiska strategier",
+          "description": "Konkreta politiska förslag och ramverk"
+        },
+        "STR-300": {
+          "name": "Internationellt",
+          "description": "Global strategi och internationellt samarbete"
+        },
+        "STR-400": {
+          "name": "Hållbarhet",
+          "description": "Miljö- och hållbarhetsstrategier"
+        },
+        "STR-500": {
+          "name": "Digitalt samhälle",
+          "description": "Digital etik och teknologistrategi"
+        }
+      }
+    },
+    {
+      "id": "TAK",
+      "name": "Taktiska ramverk",
+      "description": "Implementering och praktiska tillämpningar",
+      "icon": "⚙️",
+      "subcategories": {
+        "TAK-100": {
+          "name": "Organisation",
+          "description": "Organisationsstruktur och styrning"
+        },
+        "TAK-200": {
+          "name": "Utveckling",
+          "description": "Utbildning och utvecklingsramverk"
+        },
+        "TAK-300": {
+          "name": "Hälsa",
+          "description": "Hälso- och välfärdsramverk"
+        },
+        "TAK-400": {
+          "name": "Samhälle",
+          "description": "Bostad, stad och samhällsutveckling"
+        },
+        "TAK-500": {
+          "name": "Lokal utveckling",
+          "description": "Landsbygd och decentralisering"
+        }
+      }
+    },
+    {
+      "id": "OPS",
+      "name": "Operativa riktlinjer",
+      "description": "Praktiska handledningar och processer",
+      "icon": "📋",
+      "subcategories": {
+        "OPS-100": {
+          "name": "Digital",
+          "description": "Digitala verktyg och plattformar"
+        },
+        "OPS-200": {
+          "name": "Riktlinjer",
+          "description": "Kommunikation och processer"
+        },
+        "OPS-300": {
+          "name": "Teknik",
+          "description": "Tekniska ramverk och implementering"
+        },
+        "OPS-400": {
+          "name": "Internationellt",
+          "description": "Internationella samarbetsmekanismer"
+        }
+      }
+    },
+    {
+      "id": "MED",
+      "name": "Engagemang och medlemsidéer",
+      "description": "Guider och möjliga former för framtida deltagande",
+      "icon": "👥"
+    },
+    {
+      "id": "FALLSTUDIE",
+      "name": "Fallstudier och scenarier",
+      "description": "Illustrativa scenarier och andra fallbeskrivningar",
+      "icon": "📚",
+      "subcategories": {
+        "GGF": {
+          "name": "Global Governance Frameworks (GGF)",
+          "description": "Fallstudier relaterade till GGF och ekonomiska system"
+        }
+      }
+    },
+    {
+      "id": "other",
+      "name": "Övrigt material",
+      "description": "Introduktioner, mallar och dokumentstruktur",
+      "icon": "📄"
+    }
+  ],
+  "rootDocuments": {
+    "guide-för-nya-medlemmar.md": {
+      "id": "GUIDE-101",
+      "title": "Guide för nya medlemmar",
+      "category": "MED"
+    },
+    "guide-till-nya-medlemmar.md": {
+      "id": "GUIDE-TILL-NYA-MEDLEMMAR",
+      "title": "Guide för nya medlemmar i Fjärilspartiet",
+      "category": "MED"
+    },
+    "dokumenthierarki.md": {
+      "id": "DOKUMENTHIERARKI",
+      "title": "Dokumenthierarki för Fjärilspartiet",
+      "category": "other"
+    },
+    "fjärilspartiet-intro.md": {
+      "id": "FJ-RILSPARTIET-INTRO",
+      "title": "Introduktion till Fjärilspartiet",
+      "category": "other"
+    },
+    "introduktion-av-ChatGPT.md": {
+      "id": "INTRODUKTION-AV-CHATGPT",
+      "title": "Introduktion till Fjärilspartiet (ChatGPT)",
+      "category": "other"
+    },
+    "motivering-till-aubi.md": {
+      "id": "MOTIVERING-TILL-AUBI",
+      "title": "Motivering till AUBI",
+      "category": "other"
+    },
+    "personliga-manifest-mall.md": {
+      "id": "PERSONLIGA-MANIFEST-MALL",
+      "title": "Mall för personligt manifest",
+      "category": "other"
+    },
+    "välkomstmeddelande.md": {
+      "id": "V-LKOMSTMEDDELANDE",
+      "title": "Välkomstmeddelande (äldre medlemsmaterial)",
+      "category": "other"
+    }
+  },
+  "featured": [
+    "STR-001",
+    "STR-206",
+    "STR-207",
+    "STR-110",
+    "STR-245",
+    "STR-250",
+    "STR-251"
+  ],
+  "overrides": {
+    "STR-010": {
+      "editorialStatus": "historiskt",
+      "function": "Vision",
+      "note": "STR-011 anger uttryckligen att STR-010 utgår. Bevaras för idéhistoriken.",
+      "successor": "STR-011"
+    },
+    "STR-214": {
+      "editorialStatus": "historiskt",
+      "function": "Ekonomisk systemskiss",
+      "note": "Äldre finansieringsskiss; inte verifierad finansieringsmodell. Se STR-245 och STR-246 för senare diskussionsunderlag.",
+      "relatedReading": [
+        "STR-245",
+        "STR-246"
+      ]
+    },
+    "FALLSTUDIE-GGF-001": {
+      "function": "Hypotetiskt scenario",
+      "note": "Illustrativt framtidsscenario där nationell AUBI redan införts; inte ett genomfört pilotprojekt.",
+      "knowledgeStatus": "Hypotetiskt scenario"
+    },
+    "STR-204": {
+      "function": "Fallstudie / illustration",
+      "note": "Läs som illustration av AUBI-idén; inga verifierade pilotresultat etableras här."
+    },
+    "TAK-502": {
+      "note": "Kostnadskalkylen behöver kontrolleras och civilpliktsförslaget omprövas (FP-H4-F11).",
+      "function": "Reformförslag"
+    },
+    "STR-001": {
+      "function": "Filosofi och vision"
+    },
+    "STR-009": {
+      "function": "Filosofi och vision"
+    },
+    "STR-011": {
+      "function": "Filosofi och vision"
+    },
+    "STR-102": {
+      "function": "Filosofi och vision"
+    },
+    "STR-103": {
+      "function": "Filosofi och vision"
+    },
+    "STR-104": {
+      "function": "Filosofi och vision"
+    },
+    "STR-105": {
+      "function": "Filosofi och vision"
+    },
+    "STR-106": {
+      "function": "Filosofi och vision"
+    },
+    "STR-206": {
+      "function": "Filosofi och vision"
+    },
+    "STR-207": {
+      "function": "Filosofi och vision"
+    },
+    "STR-307": {
+      "function": "Filosofi och vision"
+    },
+    "STR-302": {
+      "function": "Filosofi och vision"
+    },
+    "STR-110": {
+      "function": "Styrningsramverk och metod"
+    },
+    "STR-213": {
+      "function": "Styrningsramverk och metod"
+    },
+    "STR-218": {
+      "function": "Styrningsramverk och metod"
+    },
+    "STR-251": {
+      "function": "Styrningsramverk och metod"
+    },
+    "OPS-105": {
+      "function": "Styrningsramverk och metod"
+    },
+    "OPS-209": {
+      "function": "Styrningsramverk och metod"
+    },
+    "STR-242": {
+      "function": "Policyankare"
+    },
+    "STR-243": {
+      "function": "Policyankare"
+    },
+    "STR-244": {
+      "function": "Policyankare"
+    },
+    "STR-245": {
+      "function": "Policyankare"
+    },
+    "STR-246": {
+      "function": "Policyankare"
+    },
+    "STR-247": {
+      "function": "Policyankare"
+    },
+    "STR-248": {
+      "function": "Policyankare"
+    },
+    "STR-249": {
+      "function": "Policyankare"
+    },
+    "STR-250": {
+      "function": "Policyankare"
+    },
+    "GUIDE-101": {
+      "editorialStatus": "historiskt",
+      "note": "Äldre introduktions- eller medlemsmaterial. Initiativet är fortfarande i fröstadiet; se Om initiativet och Var med från början."
+    },
+    "GUIDE-TILL-NYA-MEDLEMMAR": {
+      "editorialStatus": "historiskt",
+      "note": "Äldre introduktions- eller medlemsmaterial. Initiativet är fortfarande i fröstadiet; se Om initiativet och Var med från början."
+    },
+    "V-LKOMSTMEDDELANDE": {
+      "editorialStatus": "historiskt",
+      "note": "Äldre introduktions- eller medlemsmaterial. Initiativet är fortfarande i fröstadiet; se Om initiativet och Var med från början."
+    },
+    "FJ-RILSPARTIET-INTRO": {
+      "editorialStatus": "historiskt",
+      "note": "Äldre introduktions- eller medlemsmaterial. Initiativet är fortfarande i fröstadiet; se Om initiativet och Var med från början."
+    },
+    "DOKUMENTHIERARKI": {
+      "function": "Dokumentförteckning"
+    }
+  }
+}

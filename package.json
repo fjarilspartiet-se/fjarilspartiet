@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "npm run generate-docs && next dev",
     "build": "node scripts/generate-sitemap.js && npm run generate-docs && next build && npm run generate-rss",
-    "generate-docs": "node scripts/generate-document-index.js",
+    "generate-docs": "python3 scripts/generate-fp-document-index.py",
     "generate-rss": "node scripts/generate-rss.js",
     "lint": "next lint"
   },

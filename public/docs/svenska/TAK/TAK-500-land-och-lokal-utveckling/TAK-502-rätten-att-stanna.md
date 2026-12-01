@@ -1,6 +1,6 @@
 # TAK-502  
 ---
-version: 2.0 – efter full SCI-cykel (Synthesis → Challenge → Integration)  
+omfattning: Efter full SCI-cykel (Synthesis → Challenge → Integration)
 dokumentid: TAK-502  
 titel: Rätten att stanna – Sveriges billigaste försäkring mot nästa kris  
 version: 2.0  

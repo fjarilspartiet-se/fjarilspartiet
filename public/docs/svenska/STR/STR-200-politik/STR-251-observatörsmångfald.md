@@ -1,4 +1,4 @@
-# STR-252: Observatörsmångfald och samhällets förmåga att se sig självt
+# STR-251: Observatörsmångfald och samhällets förmåga att se sig självt
 ## Fjärilspartiets ansats: ett samhälle ser inte bättre för att det mäter mer, utan för att det som mäter är oberoende av varandra
 
 ---

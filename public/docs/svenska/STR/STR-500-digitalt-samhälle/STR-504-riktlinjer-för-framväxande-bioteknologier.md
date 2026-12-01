@@ -1,6 +1,6 @@
-# STR-503
+# STR-504
 ---
-dokumentid: STR-503
+dokumentid: STR-504
 titel: Riktlinjer för framväxande bioteknologier
 version: 1.0
 senast-uppdaterad: 2024-11-13

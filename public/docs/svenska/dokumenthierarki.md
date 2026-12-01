@@ -1,147 +1,228 @@
 # Dokumenthierarki för Fjärilspartiet
 
-## Strategisk nivå (STR)
+Genererad förteckning över idébibliotekets Markdown-filer. Fjärilspartiet är ett politiskt initiativ i fröstadiet. Texterna är inte antagen partipolitik.
 
-### Grunddokument (STR-100)
-- STR-001 Långsiktig vision och transformativa mål
-- STR-009 Individens utveckling och självförverkligande i ett transformativt samhälle
-- STR-010 Internationell integration och global enhetsstrategi
-- STR-100 Inledande skiss av grundläggande ramverk
-- STR-101 Partigrund
-- STR-102 Bas i p(∞)=1
-- STR-103 Etik- och värderingsramverk
-- STR-104 Fjärilsramverket
-- STR-105 Bortom symboler
-- STR-106 Vanliga frågor om bortom symboler
+Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassificering är inte en kvalitetsbedömning.
 
-### Politisk strategi (STR-200)
-- STR-201 Adaptivt skatteramverk
-- STR-202 Svenskt adaptivt skatteramverk
-- STR-203 Adaptiv universell basinkomst (AUBI)
-- STR-204 AUBI fallstudie
-- STR-205 Holistiskt stödramverk
-- STR-206 Individuell autonomi och personlig utveckling som social rättighet
-- STR-207 Ramverk för religiös och andlig mångfald
-- STR-208 Ramverk för alternativa livsstilar
-- STR-209 Invandrings- och integrationspolitiskt ramverk
-- STR-210 Demokratiskt deltagande för barn och ungdomar
-- STR-211 Vägar till sjukdomsbekämpning genom teknologi och social utveckling
-- STR-212 Ramverk för global ekonommisk jämlikhet och resursöverflöd
-- STR-213 Styrningens evolution - Ett adaptivt och integrerat perspektiv
+## Strategiska dokument (STR)
 
-### Internationell strategi (STR-300)
-- STR-301 Internationell strategi
-- STR-302 Individuell autonomi och utvecklingsmöjligheter som universell rättighet
+### STR-100 – Grundläggande ramverk
 
-### Hållbarhetsstrategi (STR-400)
-- STR-400 Hållbarhetsstrategi
-- STR-401 En blomstrande framtid - lokal motståndskraft och hållbara matsystem
-- STR-402 Klimatresiliens och biologisk mångfald - ramverk
+- STR-001 – Långsiktig vision och transformativa mål
+- STR-009 – Individens utveckling och självförverkligande i ett transformativt samhälle
+- STR-010 – Internationell integration och global enhetsstrategi (historiskt)
+- STR-011 – Internationell integration och global samverkan (utkast)
+- STR-100 – Inledande skiss av grundläggande ramverk
+- STR-101 – Partigrund
+- STR-102 – Bas i p(∞)=1
+- STR-103 – Etik för jämvikt och sammanlänkning
+- STR-104 – Fjärilsramverket
+- STR-105 – Bortom symboler
+- STR-106 – Vanliga frågor om bortom symboler
+- STR-107 – Regenerativa system och metoder
+- STR-110 – Adaptiv styrningsmodell (ASM)
 
-## Taktisk nivå (TAK)
+### STR-200 – Politiska strategier
 
-### Organisatoriska ramverk (TAK-100)
-- TAK-101 Juridiskt ramverk
-- TAK-102 Svenskt politiskt integrationsramverk
-- TAK-103 Finansiellt ramverk
-- TAK-104 Kvalitetssäkringsramverk
-- TAK-105 Intern demokrati och hybridstyrning
-- TAK-106 Konflikthantering och medling
-- TAK-107 Lokala kapitel och organisation
+- STR-200 – Politisk strategi
+- STR-201 – Adaptivt skatteramverk
+- STR-202 – Svenskt adaptivt skatteramverk
+- STR-203 – Adaptiv universell basinkomst (AUBI)
+- STR-204 – AUBI fallstudie
+- STR-205 – AUBI - Holistiskt stödramverk
+- STR-206 – Individuell autonomi, personlig utveckling, kärlek, mening och sammanhang som social rättighet
+- STR-207 – Ramverk för religiös och andlig mångfald
+- STR-208 – Ramverk för alternativa livsstilar
+- STR-209 – Invandrings- och integrationspolitiskt ramverk
+- STR-210 – Demokratiskt deltagande för barn och ungdomar
+- STR-211 – Vägar till Sjukdomsbekämpning genom Teknologi och Social Utveckling
+- STR-212 – Överflöd och knapphet – vad som kan bli rikligt och vad som inte kan (utkast)
+- STR-213 – Styrningens evolution: hur ett styrsystem ändrar sig självt (utkast)
+- STR-214 – AUBI - Ekonomisk analys och finansiering (historiskt)
+- STR-215 – Mystik och kontemplation - ramverk
+- STR-216 – Enteogener och psykedelisk forskning
+- STR-217 – Ungas ekonomiska och demokratiska rättigheter
+- STR-218 – Integrerad flernivådemokrati (utkast)
+- STR-219 – Ramverk för etisk beskattning
+- STR-220 – Datasuveränitet och digital autonomi
+- STR-221 – AI-etik och utvecklingsriktlinjer
+- STR-222 – Ramverk för hållbar och hälsosam stadsutveckling
+- STR-223 – Transformation av utbildningssystemet - Frihet och individualisering
+- STR-224 – Vision för framtidens integrerade hälsovård
+- STR-225 – Digital systemintegration
+- STR-226 – Ramverk för etiskt försvar och konflikthantering
+- STR-227 – Ramverk för utvecklingspsykologi och samhällsförbättring
+- STR-228 – Utvecklingsramverk och systemförståelse
+- STR-229 – Evolution av medielandskapet
+- STR-230 – AUBI - Värdeskapande i praktiken
+- STR-231 – Arbetslivsflexibilitet och livsvägsmångfald
+- STR-232 – Nödvändiga lagreformer för AUBI och livsstilsfrihet
+- STR-233 – Detaljerad analys av nyckelreformer för AUBI och livsstilsfrihet
+- STR-234 – Övergångsplan från nuvarande socialförsäkringssystem till AUBI
+- STR-235 – Rekommenderade resurser för utveckling och fördjupning
+- STR-236 – Bioregionala autonoma zoner - lokal resiliens och ekologisk integration
+- STR-237 – Vision för reformerad regional och kommunal styrning
+- STR-238 – Hearts och Leaves - komplementära valutor i svensk kontext
+- STR-239 – Samisk medbestämmande och bioregionala autonoma zoner
+- STR-240 – GGF-integration översikt
+- STR-241 – Strategi för inkludering av statslösa och nomadiska grupper
+- STR-242 – Adaptiv trygghets- och brottsförebyggande strategi (utkast)
+- STR-243 – Adaptiv vård- och hälsopolitik (utkast)
+- STR-244 – Adaptiv skol- och utbildningspolitik (utkast)
+- STR-245 – Adaptiv grundtrygghet och trygghet i omställning (utkast)
+- STR-246 – Adaptiv skatte- och utgiftspolitik (utkast)
+- STR-247 – Adaptiv migrations- och integrationspolitik (utkast)
+- STR-248 – Adaptiv klimat- och energipolitik (utkast)
+- STR-249 – Adaptiv bostadspolitik (utkast)
+- STR-250 – Adaptiv demokrati- och inflytandepolitik (utkast)
+- STR-251 – Observatörsmångfald och samhällets förmåga att se sig självt (utkast)
 
-### Utvecklingsramverk (TAK-200)
-- TAK-201 Utbildnings- och träningsramverk
-- TAK-202 Forsknings- och utvecklingsramverk
-- TAK-203 Utbildningspolitiskt ramverk
-- TAK-204 Svensk utbildningsintegration
-- TAK-205 Självbestämmande och personlig utveckling inom utbildning
+### STR-300 – Internationellt
 
-### Hälso- och välfärdsramverk (TAK-300)
-- TAK-300 Hälso- och välfärdsramverk
-- TAK-301 Hälsofrämjande insatser
-- TAK-302 Sjukvårdsramverk
-- TAK-303 Tillgänglig och holistisk vård
-- TAK-304 Psykisk hälsa och välbefinnande
-- TAK-305 Självbestämmande och personlig utveckling som hälsokomponent
+- STR-301 – Internationell strategi
+- STR-302 – Individuell autonomi och utvecklingsmöjligheter som universell rättighet
+- STR-303 – Konkreta vägar till global påverkan (utkast)
+- STR-304 – Globalt konstitutionellt ramverk och etisk styrning (utkast)
+- STR-305 – Fred och konfliktförebyggande på global nivå (utkast)
+- STR-306 – Global ekonomisk rättvisa och resursfördelning (utkast)
+- STR-307 – Vetenskaplig-spirituell integration för mänsklig utveckling
 
-### Bostad och samhälle (TAK-400)
-- TAK-401 Bostäder och stadsutveckling - ramverk
-- TAK-402 Rättsreform och social rättvisa
+### STR-400 – Hållbarhet
 
-### Land och lokal utveckling (TAK-500)
-- TAK-501 Landsbygdsutveckling och decentralisering
+- STR-400 – Hållbarhetsstrategi
+- STR-401 – En blomstrande framtid - lokal motståndskraft och hållbara matsystem
+- STR-402 – Klimatresiliens och biologisk mångfald - ramverk
+- STR-403 – Etiskt ramverk för relation till djur, växter och natur
 
+### STR-500 – Digitalt samhälle
 
-## Operativ nivå (OPS)
+- STR-501 – Digital etik och datasuveränitet
+- STR-502 – Förhållande till artificiell intelligens
+- STR-503 – Bioetik och framväxande tekniker
+- STR-504 – Riktlinjer för framväxande bioteknologier
+- STR-505 – AI-styrning för mänskligt blomstrande
+- STR-506 – Krisberedskap och digital resiliens
 
-### Digital infrastruktur (OPS-100)
-- OPS-101 Partiets operationsplattform - skiss
-- OPS-102 Digital partioperationsplattform - specifikation
-- OPS-103 Digital partioperationsplattform - flexibelt styre
-- OPS-104 Försäkran om icke-korruption för digitala lösningar
+## Taktiska ramverk (TAK)
 
-### Praktiska riktlinjer (OPS-200)
-- OPS-201 Konkreta åtgärdsplaner
-- OPS-202 Kommunikationsstrategi
-- OPS-203 Extern kommunikation om meningsfull tillvaro
-- OPS-204 Symbolriktlinjer
-- OPS-205 Säkerhetsramverk
-- OPS-206 Utbildning implementeringsriktlinjer
-- OPS-207 Exempel på utbildningsprojekt
+### TAK-100 – Organisation
 
-### Teknik (OPS-300)
-- OPS-300 Teknologiska ramverk
+- TAK-101 – Juridiskt ramverk
+- TAK-102 – Svenskt politiskt integrationsramverk
+- TAK-103 – Finansiellt ramverk
+- TAK-104 – Kvalitetssäkringsramverk
+- TAK-105 – Intern demokrati och hybridstyrning
+- TAK-106 – Konflikthantering och medling
+- TAK-107 – Lokala kapitel och organisation
+- TAK-108 – Riktlinjer för ekonomisk struktur och hantering
 
-### Internationellt (OPS-400)
-- OPS-400 Internationella samarbetsmekanismer
+### TAK-200 – Utveckling
 
-## Medlemsnivå (MED)
+- TAK-201 – Utbildnings- och träningsramverk
+- TAK-202 – Forsknings- och utvecklingsramverk
+- TAK-203 – Utbildningspolitiskt ramverk
+- TAK-204 – Svensk utbildningsintegration
+- TAK-205 – Självbestämmande och personlig utveckling inom utbildning
 
-### Introduktion och guider med exempel
-- MED-101 Komma igång
-- MED-102 Organisera möten
-- MED-103 Bidra tekniskt
-- MED-104 Lokala initiativ
-- MED-105 Skalning och synergier
+### TAK-300 – Hälsa
 
-## Filstruktur
+- TAK-300 – Hälso- och välfärdsramverk
+- TAK-301 – Hälsofrämjande insatser
+- TAK-302 – Sjukvårdsramverk
+- TAK-303 – Tillgänglig och holistisk vård
+- TAK-304 – Psykisk hälsa och välbefinnande
+- TAK-305 – Självbestämmande och personlig utveckling som hälsokomponent
 
-```
-fjärilspartiet/
-├── STR/
-│   ├── STR-100-grund/
-│   ├── STR-200-politik/
-│   ├── STR-300-internationellt/
-│   └── STR-400-hållbarhet/
-├── TAK/
-│   ├── TAK-100-organisation/
-│   ├── TAK-200-utveckling/
-│   └── TAK-300-hälsa/
-├── OPS/
-│   ├── OPS-100-digital/
-│   └── OPS-200-riktlinjer/
-└── MED/
-```
+### TAK-400 – Samhälle
 
-## Versionering och metadata
+- TAK-401 – Bostäder och stadsutveckling - ramverk
+- TAK-402 – Rättsreform och social rättvisa
+- TAK-403 – Ramverk för kulturell innovation och bevarande
+- TAK-404 – Lokal bostadspolicy – En synoptisk policycykel
 
-Varje dokument ska innehålla följande metadata i huvudet:
+### TAK-500 – Lokal utveckling
+
+- TAK-501 – Landsbygdsutveckling och decentralisering
+- TAK-502 – Rätten att stanna – Sveriges billigaste försäkring mot nästa kris
+
+## Operativa riktlinjer (OPS)
+
+### OPS-100 – Digital
+
+- OPS-101 – Skiss av partiets operationsplattform
+- OPS-102 – Digital partioperationsplattform - specifikation
+- OPS-103 – Digital partioperationsplattform - flexibelt styre
+- OPS-104 – Försäkran om icke-korruption för digitala lösningar
+- OPS-105 – DidiS - ramverk för digitalt deltagande (utkast)
+- OPS-106 – Vårt förhållningssätt till A.I. (artificiell intelligens)
+
+### OPS-200 – Riktlinjer
+
+- OPS-201 – Konkreta åtgärdsplaner
+- OPS-202 – Kommunikationsstrategi
+- OPS-203 – Extern kommunikation om individuell autonomi och utvecklingsmöjligheter
+- OPS-204 – Symbolriktlinjer
+- OPS-205 – Säkerhetsramverk
+- OPS-206 – Utbildning implementeringsriktlinjer
+- OPS-207 – Exempel på utbildningsprojekt
+- OPS-208 – Krishantering och resiliensstrategier
+- OPS-209 – Adaptiv policyutveckling och feedbackmekanismer
+
+### OPS-300 – Teknik
+
+- OPS-300 – Teknologiska ramverk
+
+### OPS-400 – Internationellt
+
+- OPS-400 – Internationella samarbetsmekanismer
+
+## Engagemang och medlemsidéer (MED)
+
+- GUIDE-101 – Guide för nya medlemmar (historiskt)
+- GUIDE-TILL-NYA-MEDLEMMAR – Guide för nya medlemmar i Fjärilspartiet (historiskt)
+- MED-101 – Komma igång som medlem
+- MED-102 – Organisera möten
+- MED-103 – Bidra tekniskt
+- MED-104 – Lokala initiativ
+- MED-105 – Forskning och policyutveckling
+- MED-106 – Kommunikation och samhällsdialog
+- MED-107 – Skalning och synergier
+- MED-108 – Engagemangsväg & Medlemsutveckling
+
+## Fallstudier och scenarier (FALLSTUDIE)
+
+### GGF – Global Governance Frameworks (GGF)
+
+- FALLSTUDIE-GGF-001 – Gemenskapsarbetslag i praktiken - En svensk fallstudie
+
+## Övrigt material (other)
+
+- DOKUMENTHIERARKI – Dokumenthierarki för Fjärilspartiet
+- FJ-RILSPARTIET-INTRO – Introduktion till Fjärilspartiet (historiskt)
+- INTRODUKTION-AV-CHATGPT – Introduktion till Fjärilspartiet (ChatGPT)
+- MOTIVERING-TILL-AUBI – Motivering till AUBI
+- PERSONLIGA-MANIFEST-MALL – Mall för personligt manifest
+- V-LKOMSTMEDDELANDE – Välkomstmeddelande (äldre medlemsmaterial) (historiskt)
+
+## Filstruktur och metadata
+
+Numrerade dokument ligger kvar i STR, TAK, OPS och MED. Filnamnens ID är stabila; länkar i tidigare material ska fortsätta fungera. Dokumenthuvudet ligger först, eventuellt efter titel/subtitel. Vanliga Markdown-avdelare i brödtexten är inte metadata.
+
+Exempel (inte metadata för denna förteckning):
+
 ```markdown
 ---
 dokumentid: STR-101
-titel: Partigrund
+titel: Förslag till gemensam grund
 version: 1.0
 senast-uppdaterad: ÅÅÅÅ-MM-DD
-ansvarig: [Namn/Roll]
-relaterade-dokument: [Lista med dokumentid]
+ansvarig: [Namn]
+status: Utkast för diskussion
+relaterade-dokument:
+  - STR-001
 ---
 ```
 
-## Namngivningskonvention
+Namngivning: `[NIVÅ]-[NUMMER]-kortnamn.md`. Fristående introduktioner och mallar har stabila äldre index-ID:n.
 
-Format: `[NIVÅ]-[NUMMER]-kortnamn.md`
-
-Exempel:
-- STR-101-partigrund.md
-- TAK-101-juridiskt-ramverk.md
-- OPS-101-plattform-skiss.md
+Förteckning och webbindex genereras med `python3 scripts/generate-fp-document-index.py`. Redaktionella undantag och rekommenderade läsingångar finns i `scripts/fp-document-library.json`.

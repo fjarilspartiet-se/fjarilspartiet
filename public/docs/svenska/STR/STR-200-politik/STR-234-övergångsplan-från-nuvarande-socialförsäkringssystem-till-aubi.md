@@ -1,6 +1,6 @@
-# STR-230
+# STR-234
 ---
-dokumentid: STR-230
+dokumentid: STR-234
 titel: Övergångsplan från nuvarande socialförsäkringssystem till AUBI
 version: 1.0
 senast-uppdaterad: 2024-12-10
@@ -9,8 +9,8 @@ roll: Grundare och visionär
 relaterade-dokument:
   - STR-203 # Adaptiv universell basinkomst (AUBI)
   - STR-214 # AUBI - Ekonomisk analys och finansiering
-  - STR-228 # Nödvändiga lagreformer för AUBI och livsstilsfrihet
-  - STR-229 # Detaljerad analys av nyckelreformer
+  - STR-232 # Nödvändiga lagreformer för AUBI och livsstilsfrihet
+  - STR-233 # Detaljerad analys av nyckelreformer
 ---
 
 ## Övergångsplanens struktur
