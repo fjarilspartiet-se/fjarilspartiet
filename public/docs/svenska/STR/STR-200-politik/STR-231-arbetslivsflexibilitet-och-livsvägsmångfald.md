@@ -1,151 +1,55 @@
 # STR-231
 ---
 dokumentid: STR-231
-titel: Arbetslivsflexibilitet och livsvägsmångfald
-version: 1.0
-senast-uppdaterad: 2024-12-10
+titel: Arbete, tid och livsvägsmångfald
+version: 2.0
+status: Utkast för diskussion – ekonomisk konsolidering H8-E1
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och visionär
+roll: Grundare
 relaterade-dokument:
-  - STR-203 # Adaptiv universell basinkomst (AUBI)
-  - STR-206 # Individuell autonomi och personlig utveckling som social rättighet
-  - STR-210 # Demokratiskt deltagande för barn och ungdomar
-  - STR-216 # Enteogener och psykedelisk forskning
-  - STR-223 # Transformation av utbildningssystemet
+  - STR-206
+  - STR-245
+  - STR-203
+  - STR-205
+  - STR-238
+  - STR-246
+  - STR-223
+  - STR-237
 ---
 
-## Vision
-Ett samhälle där människor har verklig frihet att utveckla sina intressen och förmågor genom flexibla yrkesbanor och livslångt lärande, stött av AUBI som ekonomisk grundtrygghet.
+# Arbete, tid och livsvägsmångfald
 
-## Grundprinciper
+## Arbete är en del av livet, inte dess mått
 
-### 1. Flexibla yrkesroller
-- Möjlighet att kombinera olika deltidsroller
-- Säsongsanpassade arbetsfördelningar
-- Projektbaserade engagemang
-- Integration mellan offentlig, privat och ideell sektor
+Att arbeta kan ge försörjning, mening, gemenskap, yrkesstolthet och möjlighet att skapa något tillsammans. Arbete kan också vara slitsamt, ensidigt eller oförenligt med människors hälsa och andra livsuppgifter. Vi behöver ta båda erfarenheterna på allvar. Målet är verkligt handlingsutrymme, inte att alla ska arbeta mindre eller att alla ska finna ett kall i arbetet.
 
-### 2. Livslångt lärande
-- Kontinuerlig kompetensutveckling
-- Stöd för karriärbyten
-- Integration av formellt och informellt lärande
-- Erkännande av olika kunskapsformer
+Ett samhälle behöver mat, vård, omsorg, underhåll och andra uppgifter som måste göras, också när de inte är attraktiva. Friheten att välja behöver förenas med goda villkor, kompetens, rimlig fördelning av nödvändiga uppgifter och ansvar för andra människor. Grundtrygghet kan förändra förhandlingsläget men ersätter inte arbetsmiljö, löner, utbildning eller fungerande organisation.
 
-### 3. Systemiskt stöd genom AUBI
-- Grundtrygghet som möjliggör flexibilitet
-- Bidragstillägg för samhällsnyttiga insatser
-- Stöd för studier och kompetensutveckling
-- Erkännande av olika bidragsformer
+## En självständig arbetslivspolitik
 
-## Nödvändiga reformer
+| Syfte | Möjliga vägar | Vad behöver skyddas? |
+|---|---|---|
+| Flexibilitet på människans villkor | Förutsägbara scheman, frivillig deltid, kombinationstjänster och möjlighet att återgå | Försörjning, pension, försäkringar, rimlig arbetsbelastning |
+| Livslångt lärande | Vidareutbildning, validering, arbetsplatslärande och omställningsstöd | Tillgång även för människor med liten ekonomi, omsorgsansvar eller funktionsnedsättning |
+| Meningsfullt arbete | Inflytande över arbetets innehåll, yrkesutveckling, professionellt omdöme | Ingen skyldighet att uppleva arbetet som meningsfullt |
+| Skapande och omsorg | Avlönade uppdrag, stöd till kultur och föreningsliv, anhörigstöd | Frivillighet, jämlikhet och kvalitet; inte ersätta professionell omsorg med oavlönat arbete |
+| Tid för livet | Arbetstidsförsök, ledighet, återhämtning och fördelning av produktivitetsvinster | Bemanning, lönefördelning, konsekvenser för små verksamheter och samhällsviktiga tjänster |
 
-### 1. Arbetsmarknadsreformer
-- Anpassning av arbetsrätt för flexibla anställningar
-- Nya modeller för arbetstidsfördelning
-- System för kompetensvalidering
-- Stöd för arbetsdelning och jobbrotation
+Flexibilitet som ger arbetstagaren kontroll är inte samma sak som flexibilitet som gör arbetstagaren ständigt tillgänglig. Möjliga förändringar behöver utformas med dem som berörs, inklusive arbetsmarknadens parter. De ska inte användas för att kringgå anställningstrygghet, ansvar för arbetsmiljö eller rimlig ersättning. Den som vill behålla ett stabilt heltidsarbete ska inte behöva bli projektarbetare.
 
-### 2. Utbildningsreformer
-- Modulbaserad vidareutbildning
-- Integration av arbetserfarenhet och studier
-- Flexibla examensformer
-- Stöd för livslångt lärande
+## Livsvägar
 
-### 3. Offentlig sektor
-- Möjlighet till deltidsengagemang i offentlig förvaltning
-- Projektbaserade politiska uppdrag
-- Flexibla former för medborgardeltagande
-- Kombinationstjänster mellan sektorer
+Den tidigare textens exempel på en utvecklare som kombinerar arbete med undervisning och forskning, vårdpersonal med tid för fortbildning, en odlare som undervisar under delar av året och en konstnär som även leder workshops visar möjliga former, inte generella scheman. En femte väg är lika legitim: en människa som arbetar i ett yrke hela livet. En sjätte är att under en period eller varaktigt inte kunna arbeta alls. Ingen av dem behöver rättfärdiga sitt liv inför ett produktivitetsindex.
 
-### 4. Digital infrastruktur
-- Plattformar för kompetensdelning
-- System för arbetskoordinering
-- Verktyg för demokratiskt deltagande
-- Stöd för distribuerat arbete
+Kombinationstjänster kan ge korspollinering men också fler möten, fragmenterad tid och oklar ansvarsfördelning. Särskilt vård, skola och andra kontinuitetsberoende verksamheter behöver bedöma vad det gör med dem som tar emot tjänsten. Prova först frivilliga, praktiskt genomförbara förändringar och följ upp både medarbetares erfarenheter och verksamhetens kvalitet.
 
-## Praktiska exempel
+## Det obetalda och det oersättliga
 
-### 1. Kunskapsarbetare
-Exempel på flexibel yrkeskombination:
-- 50% systemutveckling
-- 20% undervisning
-- 30% forskning och utveckling
-- Säsongsanpassning efter behov
+Vänskap, föräldraskap, ideella initiativ, öppen kunskap, naturvård och skapande kan bidra till ett gott samhälle utan en prislapp. Vissa insatser behöver få bättre finansiering för att inte bli tillgängliga enbart för den som redan har råd. Andra bör få förbli frivilliga och privata. Ersättning för en överenskommen omsorgsinsats behöver inte betyda att all omsorg ska registreras eller värderas ekonomiskt. STR-238 behandlar möjliga ersättningsformer och deras risker.
 
-### 2. Vårdpersonal
-Möjlig kombination:
-- 60% kliniskt arbete
-- 20% utbildning
-- 20% policyutveckling
-- Flexibilitet för fortbildning
+## Produktivitet och tid
 
-### 3. Jordbruk och utbildning
-Säsongsanpassad fördelning:
-- Växling mellan odling och undervisning
-- Integration med forskningsprojekt
-- Kunskapsdelning i lokalsamhället
-- Policyutveckling under lågsäsong
+Produktivitetsvinster kan fördelas genom löner, kortare arbetstid, lägre priser, offentliga resurser, ägande eller vinster. Ingen sådan fördelning sker nödvändigtvis av sig själv. Jämför olika vägar och deras följder. Digital teknik kan avlasta men också intensifiera arbetet och skapa nya uppgifter. En frigjord timme kan användas till bättre omsorg, mindre arbetstid eller annat arbete – den kan inte räknas fullt ut till alla tre samtidigt.
 
-### 4. Kreativa yrken
-Balanserad aktivitetsmix:
-- Konstnärligt skapande
-- Undervisning och workshops
-- Samhällsengagemang
-- Personlig utveckling
-
-## Implementering
-
-### 1. Pilotprojekt
-- Test i utvalda kommuner
-- Fokus på specifika yrkesgrupper
-- Utvärdering och anpassning
-- Gradvis expansion
-
-### 2. Teknisk utveckling
-- Digital infrastruktur för koordinering
-- Plattformar för kompetensmatchning
-- System för tidshantering
-- Verktyg för resultatuppföljning
-
-### 3. Regelanpassning
-- Översyn av arbetslagstiftning
-- Anpassning av socialförsäkringar
-- Utveckling av nya avtalsfformer
-- Integration med AUBI-system
-
-## Förväntade effekter
-
-### 1. Individuella fördelar
-- Ökad personlig utveckling
-- Bättre balans i livet
-- Mer meningsfullt arbete
-- Minskad stress och utbrändhet
-
-### 2. Samhällsfördelar
-- Högre innovation genom korsbefruktning
-- Starkare demokratiskt engagemang
-- Ökad samhällsresiliens
-- Förbättrad kunskapsöverföring
-
-### 3. Ekonomiska fördelar
-- Effektivare resursanvändning
-- Ökad entreprenörsaktivitet
-- Förbättrad kompetensmatchning
-- Minskade kostnader för ohälsa
-
-## Utvärdering och utveckling
-
-### 1. Uppföljningsindikatorer
-- Deltagandenivåer
-- Hälsoutfall
-- Ekonomiska effekter
-- Samhällsengagemang
-
-### 2. Anpassningsmekanismer
-- Regelbunden utvärdering
-- Systemjusteringar
-- Policyutveckling
-- Kontinuerligt lärande
-
-## Slutsats
-Detta ramverk representerar en fundamental omställning i hur vi ser på arbete och karriär. Genom att kombinera AUBI med flexibla yrkesbanor skapar vi förutsättningar för ett mer resilient och meningsfullt arbetsliv som bättre speglar människors hela potential och samhällets verkliga behov.
+Detta arbetslivsperspektiv gäller oberoende av om AUBI införs. Undersök förbättringar inom befintliga avtal och verksamheter före mer omfattande lagändringar. Följ faktisk tid, hälsa, inkomst, möjlighet att påverka arbetet, bemanning och kvalitet snarare än enbart sysselsättningsgrad. Inga specifika arbetstidsnivåer eller reformer av arbetsrätten är fastställda i detta dokument.

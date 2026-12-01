@@ -1,416 +1,56 @@
 # STR-238
 ---
 dokumentid: STR-238
-titel: Hearts och Leaves - komplementära valutor i svensk kontext
-version: 1.0
-senast-uppdaterad: 2025-10-19
+titel: Hearts och Leaves – möjliga former för erkännande och ersättning
+version: 2.0
+status: Utkast för diskussion – ekonomisk konsolidering H8-E1
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och strategisk samordnare
+roll: Grundare
 relaterade-dokument:
-  - STR-203 # AUBI - Adaptiv Universell Basinkomst
-  - STR-236 # Bioregionala autonoma zoner
-  - STR-237 # Vision för reformerad regional och kommunal styrning
-  - STR-401 # En blomstrande framtid - lokal motståndskraft
-  - FALLSTUDIE-GGF-001 # Community Work Teams i praktiken
+  - STR-245
+  - STR-203
+  - STR-231
+  - STR-246
+  - STR-236
+  - STR-237
+  - STR-401
+  - FALLSTUDIE-GGF-001
 ---
 
-# Hearts och Leaves - komplementära valutor i svensk kontext
-## Värdeskapande bortom marknaden
+# Hearts och Leaves – möjliga former för erkännande och ersättning
 
-### Sammanfattning
+## Värde bortom marknadspriset
 
-Hearts och Leaves är komplementära valutor som kompletterar svenska kronor genom att synliggöra och belöna värdeskapande som marknaden misslyckas med att värdera: omsorgsarbete, gemenskap, kulturell vitalitet (Hearts) och ekologisk restaurering, klimatåtgärder, biologisk mångfald (Leaves). Dessa valutor utgör Layer 2 i AUBI-systemet och cirkulerar inom bioregionala autonoma zoner (BAZ) parallellt med det nationella valutasystemet.
+Omsorg om barn och äldre, kultur, kunskapsdelning, reparation, språk och ekologisk restaurering kan vara värdefulla även när marknadsinkomsten är liten eller obefintlig. Det äldre förslaget om Hearts och Leaves ville synliggöra sådana insatser och skapa lokala ekonomiska kretslopp. Den ambitionen finns kvar. Men en ny valuta är bara en möjlig mekanism.
 
-### 1. Grundläggande principer
+Hearts betecknar här idéspår för omsorg, kultur och gemenskap; Leaves idéspår för ekologiskt arbete. De kan tänkas som erkännande utan betalning, krediter med avgränsad användning eller ekonomisk ersättning. Dessa är olika saker. Det finns ingen etablerad svensk Hearts- eller Leaves-valuta inom initiativet, ingen införd Love Ledger och ingen avtalad pilotkommun. Det hypotetiska GGF-scenariot är inspiration, inte ett genomfört försök.
 
-#### 1.1 Varför komplementära valutor?
+## Separat från grundtryggheten
 
-**Marknadens blinda fläckar:**
-Svenska kronor är utmärkta för att mäta och möjliggöra marknadsaktivitet, men vissa av de viktigaste bidragen till mänskligt och ekologiskt välbefinnande värderas inte av marknaden:
+Grundtrygghet och behovsstöd ska vara tillräckliga utan att någon behöver utföra, registrera eller verifiera omsorgs- eller miljöarbete. C-funktionen i STR-245 är en separat möjlighet att ersätta avtalade insatser. Att tacka nej ska inte leda till sanktioner eller förlust av grundtryggheten. Vanliga skatte- och förmånsinteraktioner måste ändå prövas så att ersättningen inte skapar nya tröskeleffekter.
 
-- Omsorg om barn, äldre, sjuka
-- Kulturellt skapande och bevarande
-- Ekosystemrestaurering
-- Lokalsamhällsbyggande
-- Språkvård och kunskapsöverföring
-- Frivilligarbete och medborgarengagemang
+## Jämför mekanismer innan ett system byggs
 
-**Komplementaritet, inte konkurrens:**
-Hearts och Leaves ersätter INTE svenska kronor - de kompletterar dem genom att:
-- Synliggöra värde som kronor inte fångar
-- Möjliggöra lokala ekonomiska kretslopp
-- Skapa incitament för samhällsnyttigt arbete
-- Bygga ekonomisk resiliens genom diversifiering
+| Mekanism | Möjlig funktion | Risk eller fråga |
+|---|---|---|
+| Lön i kronor eller avtalat uppdrag | Tydlig ekonomisk ersättning för arbete | Finansiering, anställningsvillkor och vad som kvalificerar |
+| Anhörig- och omsorgsstöd | Avlasta och erkänna omsorg | Frivillighet, könsfördelning och ansvar för professionella tjänster |
+| Förenings- och projektstöd | Finansiera kultur och gemensamma nyttigheter | Tillträde, föreningsfrihet och ansvarsutkrävande |
+| Tidbank eller ömsesidigt utbyte | Möjliggöra lokala utbyten | Ojämlik tid och förmåga, tillgång till användbara tjänster |
+| Hearts/Leaves som lokal kredit | Avgränsade kretslopp och riktad efterfrågan | Utgivare, inlösen, acceptans, likviditet, administration och rättslig behandling |
+| Frivilligt icke-monetärt erkännande | Synliggöra uppskattning utan ekonomisk rangordning | Social press, integritet och risken att erkännande ersätter skälig ersättning |
 
-#### 1.2 De två valutorna
+Ingen ny kredit bör påstås motsvara kronor utan specificerad och hållbar inlösen eller faktisk köpkraft. Redovisa vem som finansierar utfärdandet, står för skulder och bär förlusten om leverantörer inte accepterar krediterna. Ingen finansiering eller skattesats är fastställd. Skatt, arbetsrätt, betalningsregler, upphandling och samordning med stöd behöver prövas mot aktuella regler innan en ekonomisk mekanism används.
 
-**Hearts (♡) - Omsorgsvalutan:**
-- Belönar omsorgsarbete, kulturella bidrag, gemenskap
-- Kan användas för lokala tjänster, kulturaktiviteter, gemensamma faciliteter
-- Cirkulerar inom BAZ genom chartrade omsorgsgivare
-- Stärker den lokala omsorgsekonomin
+## Omsorgens integritet och ekologisk kvalitet
 
-**Leaves (🍃) - Ekologiska valutan:**
-- Belönar verifierad ekologisk restaurering och hållbara praktiker
-- Kan användas för lokala ekologiska produkter och tjänster
-- Kopplar ekonomiskt värde till ekosystemhälsa
-- Stödjer övergången till regenerativt jordbruk och naturvård
+Love Ledger kan vara en teknisk idé för att föra räkenskaper, men offentlig synlighet av vem som vårdat vem är inte ett krav. Dokumentera minsta nödvändiga uppgifter för ett avtalat uppdrag; ge berörda en väg att invända och få fel rättade. Undvik popularitetsmått, offentlig poängjakt och övervakning av privatlivet. En vänskap eller hjälp till en granne behöver inte verifieras för att vara värdefull.
 
-### 2. Integration med AUBI-systemet
+För avlönad naturvård kan uppdragets utförande och ekologiska följder behöva bedömas, med uppmärksamhet på osäkerhet, additionalitet, varaktighet och dubbelräkning. En registrerad aktivitet är inte bevis för en ekologisk förbättring. Berörda människors rättigheter och befintligt ekologiskt ansvar gäller oberoende av krediten.
 
-#### 2.1 Två-nivå struktur
+## Ett litet försök om det finns ett verkligt behov
 
-**Layer 1 - Grundtrygghet (Svenska kronor):**
-- 15,000 SEK/månad grundbelopp (enligt STR-203)
-- Utbetalas i svenska kronor
-- Säkerställer grundläggande ekonomisk trygghet
-- Finansieras genom reformerat skattesystem
+Om en förening eller verksamhet vill undersöka en ny ersättningsform kan den först jämföra ett vanligt finansierat uppdrag med en avgränsad kreditmodell. Krav är frivillighet, legitim behörighet, tydligt tak och finansiering, rimlig administration, skyddade uppgifter, faktisk användbarhet, rättelse och en avslutningsplan för utestående krediter. Ett lokalt försök kräver inte AUBI, bioregional omorganisation eller en ny digital plattform. Resultat ska inte antas i förväg.
 
-**Layer 2 - Värdeskapande (Hearts & Leaves):**
-- Ytterligare 3,000-8,000 SEK-ekvivalent/månad
-- Utbetalas i Hearts och/eller Leaves
-- Belönar omsorgs- och ekologiskt arbete
-- Cirkulerar inom bioregional ekonomi
-
-**Exempel på kombinerad inkomst:**
-- Grundtrygghet: 15,000 SEK (kronor)
-- Omsorgsarbete: 4,000 SEK-ekvivalent (Hearts)
-- Ekologisk odling: 2,000 SEK-ekvivalent (Leaves)
-- **Total månadsförsörjning: 21,000 SEK-ekvivalent**
-
-#### 2.2 Love Ledger - transparent spårning
-
-**Vad är Love Ledger?**
-En öppen, transparent plattform där:
-- Omsorgs- och ekologiskt arbete dokumenteras
-- Hearts och Leaves tilldelas baserat på verifierat bidrag
-- Gemenskapen kan se vem som bidrar och hur
-- Kvalitetssäkring sker genom peer review
-
-**Proof of Care:**
-- Dokumentation av utfört omsorgsarbete
-- Validering av mottagare eller gemenskap
-- Transparent men integritetsrespekterande
-- Förhindrar bedrägeri och missbruk
-
-### 3. Praktisk implementation i Sverige
-
-#### 3.1 Pilotprojekt i Upplands Väsby
-
-**Fas 1: Etablering (År 1-2)**
-
-**Månad 1-6: Grundläggande infrastruktur**
-- Etablera BAZ-råd för Upplands Väsby
-- Utveckla digital Love Ledger-plattform (byggd på DidiS)
-- Identifiera och chartra första omsorgsgivare
-- Lansera informationskampanj
-
-**Chartrade omsorgsgivare (exempel):**
-- Lokala dagis och förskolor
-- Äldreomsorgstjänster
-- Kulturföreningar och studiecirklar
-- Reparationscaféer och verkstäder
-- Lokalbibliotek och bildningsverksamhet
-
-**Månad 7-12: Första utbetalningar**
-- 100 pilotdeltagare får AUBI Layer 1 + 2
-- Hearts för barnpassning, äldrevård, kulturarbete
-- Leaves för kompostering, stadsnära odling, cykelverkstäder
-- Månatlig uppföljning och justering
-
-**År 2: Expansion**
-- Öka till 500 deltagare
-- Fler chartrade omsorgsgivare
-- Integration med kommunala tjänster
-- Dokumentation av effekter
-
-**Fas 2: Skalning (År 3-5)**
-- Expansion till 2,000 deltagare
-- Flera BAZ i olika delar av kommunen
-- Samarbete med angränsande kommuner
-- Integration med regional ekonomi
-
-#### 3.2 Hearts i praktiken
-
-**Exempel: Barnpassning**
-Anna, 32, föräldraledig:
-- Grundtrygghet: 15,000 SEK/månad
-- Passning av 3 grannbarn, 10h/vecka: 2,500 Hearts/månad
-- Kan använda Hearts för:
-  - Egen barnpassning när hon behöver det
-  - Kulturaktiviteter (musik, teater, bibliotek)
-  - Reparationscafé
-  - Gemenskapsmåltider
-  - Träning och friskvård
-
-**Exempel: Kulturarbete**
-Sven, 67, pensionär och musiker:
-- Pension: 17,000 SEK/månad
-- Musikundervisning för barn, 8h/vecka: 2,000 Hearts/månad
-- Spelningar på äldreboenden: 1,000 Hearts/månad
-- Kan använda Hearts för:
-  - Kulturevenemang
-  - Gemenskapsaktiviteter
-  - Lokal mat och hantverk
-
-**Exempel: Äldrevård**
-Fatima, 45, undersköterska:
-- Lön: 28,000 SEK/månad (oförändrad)
-- Extra hembesök utanför arbetstid, 6h/vecka: 1,500 Hearts/månad
-- Kan använda Hearts för:
-  - Egen framtida äldreomsorg
-  - Barnpassning
-  - Kultur och fritidsaktiviteter
-
-#### 3.3 Leaves i praktiken
-
-**Exempel: Stadsodling**
-Erik, 29, student:
-- Studiemedel: 12,000 SEK/månad
-- Kollektivodling 15h/vecka: 2,500 Leaves/månad
-- Kan använda Leaves för:
-  - Ekologiska livsmedel från lokalproducenter
-  - Cykelreparation och kollektivverktyg
-  - Delning av solpanelsproducerad el
-
-**Exempel: Skogsrestaurering**
-Lisa, 52, naturvårdsarbetare:
-- Lön: 32,000 SEK/månad
-- Restaurering av våtmarker på fritid, 10h/vecka: 3,000 Leaves/månad
-- Kan använda Leaves för:
-  - Ekologiska byggmaterial
-  - Lokalt producerad mat
-  - Deltagande i naturskogskooperativ
-
-**Exempel: Hållbara transporter**
-Mohammed, 38, cykelmekaniker:
-- Lön: 27,000 SEK/månad
-- Reparation av cyklar för låginkomsttagare: 1,500 Leaves/månad
-- Kan använda Leaves för:
-  - Verktyg och reservdelar
-  - Lokalt producerade varor
-  - Delad elförsörjning
-
-### 4. Ekonomisk struktur och stabilitet
-
-#### 4.1 Hearts Treasury
-
-**Kapitalisering:**
-- Initial fond: 50 miljoner SEK från pilotbudget
-- Täcker inlösen av Hearts från omsorgsgivare
-- Administreras av lokala kreditföreningar
-- Genomskinlig redovisning
-
-**Funktionssätt:**
-1. Medborgare tjänar Hearts genom omsorgsarbete
-2. Medborgare spenderar Hearts hos chartrade omsorgsgivare
-3. Omsorgsgivare löser in Hearts mot kronor från Treasury
-4. Treasury återkapitaliseras genom:
-   - Kommunala bidrag för insparad omsorgskostnad
-   - Regional ekonomisk utvecklingsfond
-   - Nationell AUBI-budget
-
-**Inlösenkurs:**
-- 1 Heart = ca 20-25 SEK i inlösenvärde för omsorgsgivare
-- Justeras baserat på lokal ekonomi och Treasury-kapital
-- Transparent och förutsägbar
-
-#### 4.2 Leaves ekonomi
-
-**Verifiering:**
-- Ekologiska bidrag mäts genom:
-  - Biologisk mångfaldsindikatorer
-  - Koldioxidbindning
-  - Markhälsa och vattenkvalitet
-  - Traditionell ekologisk kunskap (TEK)
-  
-**Värdering:**
-- Baserad på ekosystemtjänsternas värde
-- Lokalt anpassad efter bioregionens behov
-- Transparent algoritm i Love Ledger
-
-**Circulation:**
-- Leaves kan användas inom BAZ
-- Chartrade ekologiska producenter accepterar Leaves
-- Kan konverteras till Hearts vid specifika tillfällen
-- Får INTE konverteras direkt till kronor (förhindrar spekulation)
-
-#### 4.3 Förhindra missbruk
-
-**Kvalitetssäkring:**
-- Peer review av dokumenterat arbete
-- Stickprovskontroller av BAZ-råd
-- Transparens genom Love Ledger
-- Community weavers som lokala facilitatorer
-
-**Anti-spekulation:**
-- Hearts och Leaves kan INTE handlas på öppna marknader
-- Kan INTE konverteras direkt till kronor av individer
-- Begränsad giltighetstid (uppmuntrar cirkulation, inte hamstring)
-- Lokalt bunden användning
-
-### 5. Juridiskt och administrativt ramverk
-
-#### 5.1 Nödvändiga lagändringar
-
-**Skattelagstiftning:**
-- Hearts och Leaves klassificeras som "icke-monetära förmåner"
-- Undantagna från inkomstskatt upp till visst värde
-- Särskilda regler för omsorgsgivares inlösen
-
-**Valutareglering:**
-- Komplementära valutor erkända som "lokala värdebevis"
-- Inte klassificerade som elektroniska pengar enligt EU-regler
-- Begränsad konvertibilitet till nationell valuta
-
-**Socialförsäkring:**
-- AUBI Layer 2 (Hearts/Leaves) räknas inte som arbetsinkomst
-- Påverkar inte andra förmåner
-- Särskild kategori i socialförsäkringssystemet
-
-#### 5.2 Integration med befintliga system
-
-**Kommunal nivå:**
-- BAZ-råd samarbetar med kommunstyrelse
-- Chartrade omsorgsgivare kan vara kommunala eller privata
-- Kommunen bidrar till Hearts Treasury baserat på insparade kostnader
-
-**Regional nivå:**
-- Samordning mellan BAZ i olika kommuner
-- Regional utvecklingsfond stödjer valutasystem
-- Kunskapsdelning och best practices
-
-**Nationell nivå:**
-- AUBI Layer 1 finansieras nationellt
-- Ramverk för Layer 2 (Hearts/Leaves) nationellt
-- Lokal implementation och anpassning
-
-### 6. Förväntade effekter
-
-#### 6.1 Ekonomiska effekter
-
-**Ökad ekonomisk resiliens:**
-- Mindre sårbarhet för nationella ekonomiska chocker
-- Lokala ekonomiska kretslopp stärks
-- Diversifierad ekonomisk bas
-
-**Minskad offentlig kostnad:**
-- Mer omsorg utförs av gemenskapen
-- Förebyggande hälsoeffekter minskar vårdbehov
-- Ökad social sammanhållning minskar sociala problem
-
-**Ny ekonomisk aktivitet:**
-- Omsorgs- och ekologiskt arbete som tidigare var obetalat blir ekonomiskt möjligt
-- Lokala företag och kooperativ växer fram
-- Grön omställning accelereras
-
-#### 6.2 Sociala effekter
-
-**Stärkt gemenskap:**
-- Ökad tillit mellan grannar
-- Fler mellanmänskliga möten
-- Aktivt deltagande i lokalsamhället
-
-**Minskad ojämlikhet:**
-- Värderar arbete som tidigare varit osynligt
-- Ger ekonomisk makt till omsorgsarbetare (ofta kvinnor)
-- Skapar möjligheter för personer utanför arbetsmarknaden
-
-**Kulturell vitalitet:**
-- Kultur och bildning blir ekonomiskt hållbart
-- Lokala traditioner och språk stärks
-- Kreativitet uppmuntras
-
-#### 6.3 Ekologiska effekter
-
-**Accelererad grön omställning:**
-- Ekologiskt arbete blir ekonomiskt möjligt
-- Fler engagerar sig i naturvård
-- Lokal matproduktion ökar
-
-**Biologisk mångfald:**
-- Incitament för restaurering av ekosystem
-- Traditionell ekologisk kunskap värderas
-- Långsiktig hållbarhet belönas
-
-### 7. Risker och motstrategier
-
-#### 7.1 Identifierade risker
-
-**Risk: Inflationseffekter**
-- Motstrategi: Begränsad konvertibilitet, lokal cirkulation
-- Motstrategi: Transparent värdering och justering
-
-**Risk: Fusk och missbruk**
-- Motstrategi: Peer review och community oversight
-- Motstrategi: Stickprovskontroller
-- Motstrategi: Transparent Love Ledger
-
-**Risk: Teknisk komplexitet**
-- Motstrategi: Användarvänlig design
-- Motstrategi: Flera åtkomstvägar (digital, analog, telefon)
-- Motstrategi: Community weavers som support
-
-**Risk: Motstånd från etablerade intressen**
-- Motstrategi: Frivilligt deltagande
-- Motstrategi: Tydliga vinster för alla parter
-- Motstrategi: Bred allians av stödorganisationer
-
-#### 7.2 Kontinuerlig utvärdering
-
-**Kvartalsvis uppföljning:**
-- Användarundersökningar
-- Ekonomiska indikatorer
-- Social sammanhållning
-- Ekologiska resultat
-
-**Årlig revidering:**
-- Justering av värderingsmodeller
-- Uppdatering av chartrade omsorgsgivare
-- Policyrekommendationer
-- Skalningsplan
-
-### 8. Vägen framåt
-
-#### 8.1 Kortfristiga åtgärder (År 1)
-
-**Q1:**
-- Finalisera juridisk struktur
-- Utveckla Love Ledger-plattform
-- Rekrytera pilotdeltagare
-- Etablera BAZ-råd
-
-**Q2:**
-- Lansera första Hearts-utbetalningar
-- Chartra första omsorgsgivare
-- Börja dokumentation
-
-**Q3-Q4:**
-- Expansion av deltagare
-- Fler omsorgsgivare
-- Första Leaves-implementation
-- Utvärdering och justering
-
-#### 8.2 Medellång sikt (År 2-3)
-
-- Skalning till 2,000 deltagare
-- Integration med kommunala tjänster
-- Samarbete med angränsande kommuner
-- Nationell uppmärksamhet och replikering
-
-#### 8.3 Långsiktig vision (År 5-10)
-
-- Hearts och Leaves etablerat i flera svenska kommuner
-- Integration med nordiska grannländer
-- Erkännande som modell för komplementära valutor
-- Bidrag till europeisk och global rörelse för ekonomisk mångfald
-
-### Avslutning
-
-Hearts och Leaves representerar inte en utopisk dröm utan en praktisk väg att värdera och möjliggöra det arbete som håller samhället och ekosystemen vid liv. Genom att komplettera svenska kronor med valutor som värderar omsorg och ekologisk hälsa, bygger vi en mer resilient, rättvis och hållbar ekonomi - från grunden upp, bioregion för bioregion.
-
-Detta är ekonomisk mångfald i praktiken: inte ett ersättande av det befintliga systemet, utan en berikning som gör det möjligt för fler människor att bidra på meningsfulla sätt och för lokala gemenskaper att blomstra på sina egna villkor.
-
----
-
-*"Värde är inte bara det marknaden mäter. Det verkliga värdet finns i omsorg om varandra, omsorg om jorden, och skapande av den gemenskap där alla kan blomstra."*
+Den tidigare versionens belopp, föreslagna BAZ-råd, tidslinjer, Love Ledger-design och konkreta räkneexempel bevaras i versionshistoriken som tidigare designskisser. De är inte aktuella åtaganden. Målet är att ge värdefullt arbete bättre förutsättningar utan att allt värdefullt arbete behöver bli en transaktion.

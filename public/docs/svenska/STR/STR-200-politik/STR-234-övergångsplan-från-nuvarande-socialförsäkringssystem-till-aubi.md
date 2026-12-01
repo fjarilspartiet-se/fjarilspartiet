@@ -1,179 +1,52 @@
 # STR-234
 ---
 dokumentid: STR-234
-titel: Övergångsplan från nuvarande socialförsäkringssystem till AUBI
-version: 1.0
-senast-uppdaterad: 2024-12-10
+titel: Trygg övergång – förändra systemen utan att överge människor
+version: 2.0
+status: Utkast för diskussion – ekonomisk konsolidering H8-E1
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och visionär
+roll: Grundare
 relaterade-dokument:
-  - STR-203 # Adaptiv universell basinkomst (AUBI)
-  - STR-214 # AUBI - Ekonomisk analys och finansiering
-  - STR-232 # Nödvändiga lagreformer för AUBI och livsstilsfrihet
-  - STR-233 # Detaljerad analys av nyckelreformer
+  - STR-245
+  - STR-203
+  - STR-246
+  - STR-232
+  - STR-233
+  - STR-110
+  - STR-237
 ---
 
-## Övergångsplanens struktur
+# Trygg övergång – förändra systemen utan att överge människor
 
-### Fas 1: Förberedelse och pilotprojekt (År 1)
+## Övergången är en del av reformen
 
-#### Digital infrastruktur
-- Utveckling av AUBI-utbetalningssystem
-- Integration med befintliga myndighetssystem
-- Testning av automatiska beräkningar
-- Säkerhets- och integritetsskydd
+En ny ordning ska inte bedömas enbart efter hur den skulle fungera när allt redan är på plats. Människor behöver kunna betala hyran och leva tryggt medan regler, organisation och teknik förändras. Den äldre planen byggde på förutbestämd kommunal pilot, regional expansion och nationellt införande inom några år. Här ersätts tidtabellen av beslutspunkter som också kan leda till att en reform ändras eller inte går vidare.
 
-#### Pilotområden
-- Val av 2-3 kommuner med olika förutsättningar
-  * En större stad (t.ex. Uppsala)
-  * En medelstor kommun (t.ex. Östersund)
-  * En landsbygdskommun (t.ex. Storuman)
-- Frivilligt deltagande med 1000-2000 personer per kommun
-- Parallellt med befintliga system
+## Bevara funktioner, inte nödvändigtvis konstruktioner
 
-#### Initial implementering
-- Grundbelopp 12,000 kr/månad
-- Begränsade behovs- och bidragstillägg
-- Bibehållna kompletterande stöd
-- Omfattande datainsamling och utvärdering
+Kartlägg dagens grundskydd, inkomstbortfallsförsäkringar, sjukdoms- och funktionsrelaterade stöd, barn- och familjestöd, pensioner, bostadsstöd, vård och andra tjänster. För varje funktion: vem omfattas, hur finansieras den, vad skyddar den, vilka problem finns och vad skulle ersätta den? Grundinkomst är inte automatiskt ersättning för inkomstbortfall eller särskilda behov. Gällande lagstiftning, ansvar och rättigheter behöver verifieras separat.
 
-### Fas 2: Regional expansion (År 2-3)
+| Beslutspunkt | Underlag innan nästa steg |
+|---|---|
+| Problem och alternativ | Jämför förbättringar av befintliga stöd med nya modeller; identifiera vilka som faktiskt har problem |
+| Design och fördelning | Hushållssimuleringar, finansiering, kapacitet, rättslig behörighet, stöd som måste finnas kvar |
+| Begränsad prövning om motiverad | Frivilligt deltagande, tryggt samspel med befintliga förmåner, tillgänglighet, finansierad avslutning |
+| Utvidgning eller avstående | Resultat, överförbarhet, förlorare, reala och finansiella begränsningar, legitimt beslut |
+| Stabil drift och omprövning | Betalningskontinuitet, rättelse, budget, ansvar och konsekvenser för berörda |
 
-#### Geografisk utökning
-- Expansion till hela regioner
-- Integration med regionala välfärdssystem
-- Anpassning efter lokala förhållanden
-- Successiv utrullning
+Inga kommuner, deltagarantal, nivåer eller tidsperioder är beslutade. Lokala försök behöver inte föregå varje nationell reform; avgör vad de kan bidra med. Ingen får bli beroende av ett tidsbegränsat försök utan ett tydligt och finansierat skydd när det slutar.
 
-#### Systemintegration
-- Gradvis integration med:
-  * Försäkringskassan
-  * Arbetsförmedlingen
-  * Kommunala socialförvaltningar
-  * Pensionsmyndigheten
-- Utveckling av övergångsregler
+## Särskilda övergångsskydd
 
-#### Stödfunktioner
-- Utbildning av myndighetspersonal
-- Information till allmänheten
-- Stöd för särskilda grupper
-- Hantering av övergångsproblem
+- Jämför disponibel inkomst, nödvändiga kostnader, rättigheter och faktisk service före och efter. Identifiera förlorare också inom genomsnittligt gynnade grupper.
+- Säkra kontinuitet för personer med stora eller varaktiga behov, barnfamiljer, pensionärer och människor med pågående sjukdom, arbetslöshet eller andra livsskiften. Intjänade rättigheter och försäkringsfunktioner kräver särskild bedömning.
+- Där försämringar ändå föreslås krävs öppna skäl, legitim prövning, rimlig framförhållning och vid behov finansierad kompensation. Ingen försämring av ett tillräckligt grundskydd får döljas i ett genomsnitt.
+- Innan en gammal utbetalningsväg stängs ska den nya kunna betala rätt belopp i tid, inklusive alternativa kontaktvägar, manuell rättelse, nödväg och möjlighet till överprövning. Testa även felaktig behörighetsmarkering, förlorad digital åtkomst och driftstopp.
+- Separera nödvändiga uppgifter för utbetalning från frivilligt stöd, arbete och deltagande. Integritetsrisker, åtkomst, gallring och rättelse behöver hanteras innan system kopplas ihop.
 
-### Fas 3: Nationell implementering (År 3-5)
+## Finansiering och personal
 
-#### Full utrullning
-- Successiv nationell implementering
-- Region för region
-- Kontinuerlig utvärdering
-- Anpassning efter behov
+Parallella system, utbildning och säker övergång kan initialt kosta mer, även om en ny ordning på sikt förenklar. Räkna inte bort gamla kostnader innan de faktiskt upphör; personal som får nya uppgifter är inte automatiskt en budgetbesparing. Involvera berörda verksamheter och personal, och redovisa hur ansvar och finansiering fördelas mellan stat, region och kommun. Se STR-246.
 
-#### Integration av befintliga system
-- Samordning med pensionssystem
-- Övergång från a-kassa
-- Integration av sjukförsäkring
-- Anpassning av föräldraförsäkring
-
-#### Särskilda övergångsregler
-- Skydd för sårbara grupper
-- Garantier mot försämringar
-- Temporära kompensationsmekanismer
-- Flexibla lösningar
-
-## Särskilda hänsyn för olika grupper
-
-### Pensionärer
-- Garanterad minsta nivå
-- Övergångsregler för tjänstepension
-- Integration med AUBI-systemet
-- Särskilt informationsstöd
-
-### Sjukskrivna och funktionsvarierade
-- Bevarande av särskilda stöd
-- Integration av hjälpmedel
-- Anpassade övergångsregler
-- Förstärkt behovstillägg
-
-### Arbetslösa
-- Gradvis övergång från a-kassa
-- Stöd för kompetensutveckling
-- Integration med arbetsmarknadsåtgärder
-- Flexibla övergångslösningar
-
-### Barnfamiljer
-- Integration med barnbidrag
-- Anpassning av föräldraförsäkring
-- Särskilt stöd för ensamstående
-- Flexibla familjelösningar
-
-## Ekonomiska aspekter
-
-### Finansiell övergång
-- Gradvis implementering av nya skattekällor
-- Integration med befintliga system
-- Budgetanpassningar
-- Kostnadseffektiv administration
-
-### Kostnadskontroll
-- Löpande budgetuppföljning
-- Effektivitetsmätning
-- Kostnadsoptimering
-- Transparens i redovisning
-
-## Administrativ hantering
-
-### Myndighetssamordning
-- Koordinerad övergång mellan myndigheter
-- Gemensamma riktlinjer
-- Integrerade IT-system
-- Effektiv ärendehantering
-
-### Personalövergång
-- Omställning av myndighetspersonal
-- Kompetensutveckling
-- Nya arbetsroller
-- Stöd vid förändring
-
-## Kommunikation och stöd
-
-### Informationsstrategi
-- Tydlig kommunikation om förändringar
-- Målgruppsanpassad information
-- Löpande uppdateringar
-- Transparent process
-
-### Stödtjänster
-- Hjälp vid övergång
-- Personlig rådgivning
-- Digital assistans
-- Språkstöd
-
-## Utvärdering och anpassning
-
-### Uppföljningssystem
-- Kontinuerlig datainsamling
-- Effektmätning
-- Användarfeedback
-- Systemjusteringar
-
-### Kvalitetssäkring
-- Regelbundna granskningar
-- Externa utvärderingar
-- Systemförbättringar
-- Erfarenhetsåterföring
-
-## Långsiktig utveckling
-
-### Systemoptimering
-- Kontinuerlig förbättring
-- Anpassning till nya behov
-- Integration av innovation
-- Hållbar utveckling
-
-### Framtidssäkring
-- Flexibelt system
-- Skalbarhet
-- Teknologisk anpassning
-- Global koordinering
-
-## Slutsats
-En välplanerad och gradvis övergång från nuvarande system till AUBI är avgörande för framgångsrik implementation. Genom att fokusera på olika gruppers behov och säkerställa robust systemintegration kan vi skapa en smidig transformation som bevarar trygghet samtidigt som vi möjliggör nya friheter.
+Följ ett fåtal betydelsefulla mått tillsammans med människors erfarenheter. Avbrott i grundtrygghet, allvarliga fel eller oförmåga att tillgodose nödvändiga behov ska utlösa rättelse och vid behov stopp för fortsatt utvidgning. Att återgå till en tidigare ordning kräver också övergångsskydd; människor får inte bli försöksmaterial. Den nya designen behöver visa att den kan bära de funktioner den avser att ersätta.

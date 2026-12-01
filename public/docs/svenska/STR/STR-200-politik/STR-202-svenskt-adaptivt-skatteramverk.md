@@ -14,6 +14,9 @@ relaterade-dokument:
   - TAK-103 # Finansiellt ramverk
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E1):** Äldre svensk tillämpningsskiss. Belopp, skattesatser, Hearts/Leaves-behandling, prognoser och kod är illustrativa, inte gällande svenska skatteregler eller verifierade effekter. Läs STR-246 och STR-238 för nyare, öppna alternativ.
+
+
 # Svenskt adaptivt skatteramverk
 ## En praktisk guide för systemisk förändring
 

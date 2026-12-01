@@ -14,6 +14,9 @@ relaterade-dokument:
   - STR-214 # AUBI - Ekonomisk analys och finansiering
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E1):** Äldre adaptiv skattesystemskiss. Automatiska skattesatsändringar, verifierade samhällsbidrag som skattegrund och plattformsarkitekturen är inte aktuella reformåtaganden. Bevara tanken om anpassning och ekologiska incitament, men pröva tydliga skattebaser, förutsebarhet och demokratisk behörighet enligt STR-246.
+
+
 # Adaptivt skatteramverk
 ## Ett systembaserat tillvägagångssätt för hållbar finansiering av välfärd
 

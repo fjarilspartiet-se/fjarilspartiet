@@ -14,6 +14,9 @@ relaterade-dokument:
   - STR-234 # Övergångsplan från nuvarande socialförsäkringssystem till AUBI
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E1):** Äldre reformskiss, inte en aktuell paragraf- eller finansieringsanalys. Kapitelsreferenser, skatte- och tekniklösningar och föreslagna rättigheter är inte verifierade. STR-234 och STR-246 beskriver den nyare prövningsordningen. Inga nya krav på samhällsbidrag för grundtrygghet.
+
+
 ## 1. Omstrukturering av socialförsäkringssystemet
 
 ### Grundläggande förändringar

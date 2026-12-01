@@ -159,6 +159,8 @@
     "STR-218",
     "STR-237",
     "STR-245",
+    "STR-231",
+    "STR-246",
     "STR-250",
     "STR-251"
   ],
@@ -172,11 +174,12 @@
     "STR-214": {
       "editorialStatus": "historiskt",
       "function": "Ekonomisk systemskiss",
-      "note": "Äldre finansieringsskiss; inte verifierad finansieringsmodell. Se STR-245 och STR-246 för senare diskussionsunderlag.",
+      "note": "Den äldre kalkylen är inte en finansieringsplan. De angivna automations-, resurs- och transaktionsskatterna, besparingarna och skatteåtertaget behöver separata verifierade underlag; överlapp och realiserbarhet har inte visats. Räkna inte intäkterna eller besparingarna som säkrade. STR-246 ersätter kalkylens funktion som ekonomiskt analysunderlag.",
       "relatedReading": [
-        "STR-245",
         "STR-246"
-      ]
+      ],
+      "knowledgeStatus": "Äldre illustrationer eller designantaganden; ej nyvaliderade",
+      "successor": "STR-246"
     },
     "FALLSTUDIE-GGF-001": {
       "function": "Hypotetiskt scenario",
@@ -185,7 +188,12 @@
     },
     "STR-204": {
       "function": "Fallstudie / illustration",
-      "note": "Läs som illustration av AUBI-idén; inga verifierade pilotresultat etableras här."
+      "note": "Äldre fallillustrationer. Enskilda exempel kan vara inspirerade av verkliga erfarenheter, men utfallen, stödnivåerna och systemeffekterna är hypotetiska och inte verifierade pilotresultat. Läs STR-203 och STR-245 för den reviderade modellen; personliga beskrivningar bör inte återanvändas utan berördas samtycke.",
+      "relatedReading": [
+        "STR-245",
+        "STR-203"
+      ],
+      "knowledgeStatus": "Äldre illustrationer eller designantaganden; ej nyvaliderade"
     },
     "TAK-502": {
       "note": "Kostnadskalkylen behöver kontrolleras och civilpliktsförslaget omprövas (FP-H4-F11).",
@@ -317,10 +325,25 @@
       "function": "Policyankare"
     },
     "STR-245": {
-      "function": "Policyankare"
+      "function": "Policyankare – grundtrygghet",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Normativ inriktning och öppna designfrågor",
+      "relatedReading": [
+        "STR-203",
+        "STR-246",
+        "STR-231",
+        "STR-234"
+      ]
     },
     "STR-246": {
-      "function": "Policyankare"
+      "function": "Policyankare – ekonomi",
+      "editorialStatus": "utkast",
+      "knowledgeStatus": "Analysram och illustrativ aritmetik; ingen verifierad finansieringsmodell",
+      "relatedReading": [
+        "STR-245",
+        "STR-212",
+        "STR-234"
+      ]
     },
     "STR-247": {
       "function": "Policyankare"
@@ -387,6 +410,121 @@
     },
     "STR-210": {
       "note": "Barn och ungas perspektiv har ett värde här och nu; deltagandeformer ska vara frivilliga, åldersanpassade och skydda integritet. Att lyssna på barn innebär inte automatiskt att en viss panel, röstregel eller digital identitet får beslutanderätt. Se STR-250. Tidigare mekanismer och juridiska förslag behöver separat prövning."
+    },
+    "STR-203": {
+      "editorialStatus": "utkast",
+      "function": "Möjlig reformmodell",
+      "knowledgeStatus": "Designhypotes; belopp och finansiering öppna",
+      "relatedReading": [
+        "STR-245",
+        "STR-246",
+        "STR-234"
+      ]
+    },
+    "STR-231": {
+      "editorialStatus": "utkast",
+      "function": "Arbetslivspolitik",
+      "knowledgeStatus": "Normativ inriktning och möjliga reformer",
+      "relatedReading": [
+        "STR-245",
+        "STR-238"
+      ]
+    },
+    "STR-205": {
+      "editorialStatus": "utkast",
+      "function": "Frivilligt stödramverk",
+      "knowledgeStatus": "Normativt förslag, inte etablerad verksamhet",
+      "relatedReading": [
+        "STR-245",
+        "STR-206"
+      ]
+    },
+    "STR-238": {
+      "editorialStatus": "utkast",
+      "function": "Utforskande ersättningsmekanismer",
+      "knowledgeStatus": "Designhypoteser; ingen etablerad valuta eller pilot",
+      "relatedReading": [
+        "STR-245",
+        "STR-246",
+        "STR-231"
+      ]
+    },
+    "STR-234": {
+      "editorialStatus": "utkast",
+      "function": "Övergångsramverk",
+      "knowledgeStatus": "Förslag till skydd och beslutspunkter, inte införandeplan",
+      "relatedReading": [
+        "STR-245",
+        "STR-246"
+      ]
+    },
+    "STR-201": {
+      "note": "Äldre adaptiv skattesystemskiss. Automatiska skattesatsändringar, verifierade samhällsbidrag som skattegrund och plattformsarkitekturen är inte aktuella reformåtaganden. Bevara tanken om anpassning och ekologiska incitament, men pröva tydliga skattebaser, förutsebarhet och demokratisk behörighet enligt STR-246.",
+      "relatedReading": [
+        "STR-246"
+      ],
+      "knowledgeStatus": "Äldre illustrationer eller designantaganden; ej nyvaliderade",
+      "editorialStatus": "historiskt",
+      "successor": "STR-246"
+    },
+    "STR-202": {
+      "note": "Äldre svensk tillämpningsskiss. Belopp, skattesatser, Hearts/Leaves-behandling, prognoser och kod är illustrativa, inte gällande svenska skatteregler eller verifierade effekter. Läs STR-246 och STR-238 för nyare, öppna alternativ.",
+      "relatedReading": [
+        "STR-246"
+      ],
+      "knowledgeStatus": "Äldre illustrationer eller designantaganden; ej nyvaliderade",
+      "editorialStatus": "historiskt",
+      "successor": "STR-246"
+    },
+    "STR-219": {
+      "note": "Äldre design av etisk beskattning. Detaljerade indexvikter och skattesatser är inte aktuella reformförslag. Mätbar miljöbelastning och andra avgränsade skattebaser bör jämföras med företagsövergripande poängsystem, inklusive rättssäkerhet, kontrollkostnader och risk för strategisk anpassning. Se STR-246.",
+      "relatedReading": [
+        "STR-246"
+      ],
+      "knowledgeStatus": "Äldre illustrationer eller designantaganden; ej nyvaliderade",
+      "editorialStatus": "historiskt",
+      "successor": "STR-246"
+    },
+    "STR-212": {
+      "note": "Resursdistinktionen bevaras som analytiskt stöd till STR-246. Rikligt är inte gränslöst: energi och beräkning har materiella och ekologiska kostnader. Omsorgens närvaro och tid har egenvärde, även när administration och vissa andra uppgifter kan effektiviseras. Effektivisering kan frigöra omsorgstid men garanterar inte lägre totala utgifter eller en viss framtida kostnadsandel.",
+      "relatedReading": [
+        "STR-246"
+      ],
+      "knowledgeStatus": "Analytiska distinktioner och hypoteser; ej nyvaliderade"
+    },
+    "STR-230": {
+      "note": "Äldre illustrativ text om värdeskapande. De beskrivna KMSI-effekterna och ekonomiska följderna är möjligheter, inte uppmätta effekter. Värdeskapande behöver inte vara en förutsättning för trygghet. Se STR-231, STR-238, STR-206 och STR-245.",
+      "relatedReading": [
+        "STR-245",
+        "STR-203"
+      ],
+      "knowledgeStatus": "Äldre illustrationer eller designantaganden; ej nyvaliderade"
+    },
+    "STR-232": {
+      "note": "Äldre juridisk önskelista, inte rättsutredning. Påståenden om nuvarande lagkrav, nödvändiga grundlagsändringar och föreslagna rättigheter är inte verifierade. Behåll frågorna om självbestämmande och rättighetsskydd, men utgå från funktionskartläggning och aktuell rättslig prövning enligt STR-234 och STR-245.",
+      "relatedReading": [
+        "STR-234"
+      ],
+      "knowledgeStatus": "Äldre illustrationer eller designantaganden; ej nyvaliderade",
+      "editorialStatus": "historiskt",
+      "successor": "STR-234"
+    },
+    "STR-233": {
+      "note": "Äldre reformskiss, inte en aktuell paragraf- eller finansieringsanalys. Kapitelsreferenser, skatte- och tekniklösningar och föreslagna rättigheter är inte verifierade. STR-234 och STR-246 beskriver den nyare prövningsordningen. Inga nya krav på samhällsbidrag för grundtrygghet.",
+      "relatedReading": [
+        "STR-234"
+      ],
+      "knowledgeStatus": "Äldre illustrationer eller designantaganden; ej nyvaliderade",
+      "editorialStatus": "historiskt",
+      "successor": "STR-234"
+    },
+    "MOTIVERING-TILL-AUBI": {
+      "note": "Äldre visionär motivering; effekterna är hypoteser, inte verifierade resultat.",
+      "relatedReading": [
+        "STR-245",
+        "STR-246"
+      ],
+      "knowledgeStatus": "Vision och möjliga effekter"
     }
   }
 }

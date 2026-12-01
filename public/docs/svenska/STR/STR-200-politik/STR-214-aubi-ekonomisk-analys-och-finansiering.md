@@ -17,6 +17,9 @@ relaterade-dokument:
   - TAK-103 # Finansiellt ramverk
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E1):** Den äldre kalkylen är inte en finansieringsplan. De angivna automations-, resurs- och transaktionsskatterna, besparingarna och skatteåtertaget behöver separata verifierade underlag; överlapp och realiserbarhet har inte visats. Räkna inte intäkterna eller besparingarna som säkrade. STR-246 ersätter kalkylens funktion som ekonomiskt analysunderlag.
+
+
 # AUBI - Ekonomisk analys och finansiering
 ## En realistisk väg till implementering
 

@@ -13,6 +13,9 @@ relaterade-dokument:
   - OPS-104 # Försäkran om icke-korruption för digitala lösningar
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E1):** Äldre design av etisk beskattning. Detaljerade indexvikter och skattesatser är inte aktuella reformförslag. Mätbar miljöbelastning och andra avgränsade skattebaser bör jämföras med företagsövergripande poängsystem, inklusive rättssäkerhet, kontrollkostnader och risk för strategisk anpassning. Se STR-246.
+
+
 # Ramverk för etisk beskattning
 ## Ett system för värderingsbaserad ekonomisk styrning
 

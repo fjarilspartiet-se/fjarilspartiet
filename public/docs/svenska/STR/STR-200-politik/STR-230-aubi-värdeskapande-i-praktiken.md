@@ -14,6 +14,9 @@ relaterade-dokument:
 
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E1):** Äldre illustrativ text om värdeskapande. De beskrivna KMSI-effekterna och ekonomiska följderna är möjligheter, inte uppmätta effekter. Värdeskapande behöver inte vara en förutsättning för trygghet. Se STR-231, STR-238, STR-206 och STR-245.
+
+
 ## Sammanfattning
 
 Detta dokument presenterar konkreta exempel på hur AUBI möjliggör värdeskapande arbete som är svårt att genomföra inom traditionella ekonomiska ramar. Exemplen visar hur systemet frigör mänsklig potential för innovation, samhällsförbättring och kulturell utveckling, samt dess effekter enligt kärleks-, menings- och sammanhangsindexet KMSI (LMCI på engelska).

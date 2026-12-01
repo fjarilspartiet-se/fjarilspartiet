@@ -25,11 +25,11 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 ### STR-200 – Politiska strategier
 
 - STR-200 – Politisk strategi
-- STR-201 – Adaptivt skatteramverk
-- STR-202 – Svenskt adaptivt skatteramverk
-- STR-203 – Adaptiv universell basinkomst (AUBI)
+- STR-201 – Adaptivt skatteramverk (historiskt)
+- STR-202 – Svenskt adaptivt skatteramverk (historiskt)
+- STR-203 – Adaptiv universell basinkomst (AUBI) – en möjlig reformmodell (utkast)
 - STR-204 – AUBI fallstudie
-- STR-205 – AUBI - Holistiskt stödramverk
+- STR-205 – Frivilligt stöd för trygghet och egna livsvägar (utkast)
 - STR-206 – Frihet, trygghet och mänsklig blomstring (utkast)
 - STR-207 – Existentiell öppenhet och religiös, andlig och metafysisk mångfald (utkast)
 - STR-208 – Ramverk för alternativa livsstilar
@@ -43,7 +43,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-216 – Enteogener och psykedelisk forskning
 - STR-217 – Ungas ekonomiska och demokratiska rättigheter
 - STR-218 – Integrerad flernivådemokrati (utkast)
-- STR-219 – Ramverk för etisk beskattning
+- STR-219 – Ramverk för etisk beskattning (historiskt)
 - STR-220 – Datasuveränitet och digital autonomi
 - STR-221 – AI-etik och utvecklingsriktlinjer
 - STR-222 – Ramverk för hållbar och hälsosam stadsutveckling
@@ -55,22 +55,22 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-228 – Utvecklingsramverk och systemförståelse
 - STR-229 – Evolution av medielandskapet
 - STR-230 – AUBI - Värdeskapande i praktiken
-- STR-231 – Arbetslivsflexibilitet och livsvägsmångfald
-- STR-232 – Nödvändiga lagreformer för AUBI och livsstilsfrihet
-- STR-233 – Detaljerad analys av nyckelreformer för AUBI och livsstilsfrihet
-- STR-234 – Övergångsplan från nuvarande socialförsäkringssystem till AUBI
+- STR-231 – Arbete, tid och livsvägsmångfald (utkast)
+- STR-232 – Nödvändiga lagreformer för AUBI och livsstilsfrihet (historiskt)
+- STR-233 – Detaljerad analys av nyckelreformer för AUBI och livsstilsfrihet (historiskt)
+- STR-234 – Trygg övergång – förändra systemen utan att överge människor (utkast)
 - STR-235 – Rekommenderade resurser för utveckling och fördjupning
 - STR-236 – Bioregionala autonoma zoner - lokal resiliens och ekologisk integration
 - STR-237 – Framtidskommuner – lokalt lärande och regional samverkan (utkast)
-- STR-238 – Hearts och Leaves - komplementära valutor i svensk kontext
+- STR-238 – Hearts och Leaves – möjliga former för erkännande och ersättning (utkast)
 - STR-239 – Samisk medbestämmande och bioregionala autonoma zoner
 - STR-240 – GGF-integration översikt
 - STR-241 – Strategi för inkludering av statslösa och nomadiska grupper
 - STR-242 – Adaptiv trygghets- och brottsförebyggande strategi (utkast)
 - STR-243 – Adaptiv vård- och hälsopolitik (utkast)
 - STR-244 – Adaptiv skol- och utbildningspolitik (utkast)
-- STR-245 – Adaptiv grundtrygghet och trygghet i omställning (utkast)
-- STR-246 – Adaptiv skatte- och utgiftspolitik (utkast)
+- STR-245 – Grundtrygghet och frihet genom livets skiften (utkast)
+- STR-246 – En möjliggörande ekonomi – resurser, skatter och gemensamma åtaganden (utkast)
 - STR-247 – Adaptiv migrations- och integrationspolitik (utkast)
 - STR-248 – Adaptiv klimat- och energipolitik (utkast)
 - STR-249 – Adaptiv bostadspolitik (utkast)

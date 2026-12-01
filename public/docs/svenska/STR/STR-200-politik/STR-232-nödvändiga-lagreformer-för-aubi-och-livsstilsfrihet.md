@@ -16,6 +16,9 @@ relaterade-dokument:
   - TAK-101 # Juridiskt ramverk
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E1):** Äldre juridisk önskelista, inte rättsutredning. Påståenden om nuvarande lagkrav, nödvändiga grundlagsändringar och föreslagna rättigheter är inte verifierade. Behåll frågorna om självbestämmande och rättighetsskydd, men utgå från funktionskartläggning och aktuell rättslig prövning enligt STR-234 och STR-245.
+
+
 ## Nödvändiga lagreformer
 
 ### 1. Socialförsäkringssystemet

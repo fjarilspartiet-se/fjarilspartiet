@@ -16,6 +16,9 @@ relaterade-dokument:
   - STR-001 # Långsiktig vision och transformativa mål
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E1):** Resursdistinktionen bevaras som analytiskt stöd till STR-246. Rikligt är inte gränslöst: energi och beräkning har materiella och ekologiska kostnader. Omsorgens närvaro och tid har egenvärde, även när administration och vissa andra uppgifter kan effektiviseras. Effektivisering kan frigöra omsorgstid men garanterar inte lägre totala utgifter eller en viss framtida kostnadsandel.
+
+
 # Överflöd och knapphet
 ## Vad som kan bli rikligt, vad som inte kan, och varför skillnaden är politisk
 

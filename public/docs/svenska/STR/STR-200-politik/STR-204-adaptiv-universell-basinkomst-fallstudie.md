@@ -17,6 +17,9 @@ relaterade-dokument:
   - TAK-103 # Finansiellt ramverk
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-E1):** Äldre fallillustrationer. Enskilda exempel kan vara inspirerade av verkliga erfarenheter, men utfallen, stödnivåerna och systemeffekterna är hypotetiska och inte verifierade pilotresultat. Läs STR-203 och STR-245 för den reviderade modellen; personliga beskrivningar bör inte återanvändas utan berördas samtycke.
+
+
 # Adaptiv Universell Basinkomst (AUBI)
 ## Fallstudie: Möjliggöra Innovation och Socialt Bidrag
 

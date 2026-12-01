@@ -121,6 +121,20 @@ export default function SolutionsPage() {
 
           {/* AUBI Section */}
           <div className={`transition-opacity duration-300 ${activeTab === 'aubi' ? 'opacity-100' : 'opacity-0 hidden'}`}>
+            <div className="mb-8 rounded-lg border border-green-200 bg-green-50 p-5">
+              <h3 className="text-xl font-semibold mb-2">Nyare ekonomiska idéunderlag</h3>
+              <p className="mb-3">Grundtrygghet, behovsstöd och frivillig ersättning för värdeskapande skiljs nu åt. AUBI är en möjlig reformmodell bland flera. Belopp, finansiering och effekter är öppna frågor.</p>
+              <p className="flex flex-wrap gap-3">
+                <Link href="/dokument?doc=str-245" className="underline">Grundtrygghet</Link>
+                <Link href="/dokument?doc=str-203" className="underline">AUBI</Link>
+                <Link href="/dokument?doc=str-246" className="underline">Ekonomi och finansiering</Link>
+                <Link href="/dokument?doc=str-231" className="underline">Arbete och tid</Link>
+                <Link href="/dokument?doc=str-238" className="underline">Hearts och Leaves</Link>
+              </p>
+            </div>
+            <details className="mb-8 rounded-lg border border-gray-200 p-4">
+              <summary className="cursor-pointer font-semibold">Tidigare AUBI-skisser och illustrationer</summary>
+              <p className="my-4">Det äldre innehållet nedan bevaras som idéhistoria. Belopp, effektpåståenden och finansiering är inte verifierade eller aktuella åtaganden. Diagrammen visar hypoteser, inte uppmätta effekter.</p>
             <ContentSection
               id="aubi"
               title={AUBI_CONTENT.title}
@@ -139,16 +153,17 @@ export default function SolutionsPage() {
             {/* New KMSI Effects Diagram */}
             <div className="mb-12">
               <h3 className="text-2xl font-bold text-center mb-6">
-                AUBI:s effekter på mänskligt välbefinnande
+                Möjliga samband mellan AUBI och välbefinnande
               </h3>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto mb-8 text-center">
-                Utforska hur ekonomisk grundtrygghet möjliggör djupare kärlek, mening och sammanhang.
+                Utforska hypoteser om hur ekonomisk grundtrygghet kan påverka kärlek, mening och sammanhang.
                 Klicka på de olika delarna för att lära dig mer.
               </p>
               <AUBIKMSIEffectsDiagram className="max-w-4xl mx-auto" />
             </div>
 
             <EvidenceCard items={AUBI_CONTENT.evidence} />
+            </details>
           </div>
 
           {/* Hållbarhet Section */}
