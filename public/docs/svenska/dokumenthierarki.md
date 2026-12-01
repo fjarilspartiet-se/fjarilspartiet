@@ -20,7 +20,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-105 – Bortom symboler (historiskt)
 - STR-106 – Vanliga frågor om bortom symboler (historiskt)
 - STR-107 – Regenerativa system och metoder
-- STR-110 – Adaptiv styrningsmodell (ASM)
+- STR-110 – Adaptiv styrningsmodell (ASM) – att pröva, lära och ompröva (utkast)
 
 ### STR-200 – Politiska strategier
 
@@ -37,7 +37,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-210 – Demokratiskt deltagande för barn och ungdomar
 - STR-211 – Vägar till Sjukdomsbekämpning genom Teknologi och Social Utveckling
 - STR-212 – Överflöd och knapphet – vad som kan bli rikligt och vad som inte kan (utkast)
-- STR-213 – Styrningens evolution: hur ett styrsystem ändrar sig självt (utkast)
+- STR-213 – Styrningens evolution – från förståelse till legitim handling (utkast)
 - STR-214 – AUBI - Ekonomisk analys och finansiering (historiskt)
 - STR-215 – Mystik och kontemplation - ramverk
 - STR-216 – Enteogener och psykedelisk forskning
@@ -61,7 +61,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-234 – Övergångsplan från nuvarande socialförsäkringssystem till AUBI
 - STR-235 – Rekommenderade resurser för utveckling och fördjupning
 - STR-236 – Bioregionala autonoma zoner - lokal resiliens och ekologisk integration
-- STR-237 – Vision för reformerad regional och kommunal styrning
+- STR-237 – Framtidskommuner – lokalt lärande och regional samverkan (utkast)
 - STR-238 – Hearts och Leaves - komplementära valutor i svensk kontext
 - STR-239 – Samisk medbestämmande och bioregionala autonoma zoner
 - STR-240 – GGF-integration översikt

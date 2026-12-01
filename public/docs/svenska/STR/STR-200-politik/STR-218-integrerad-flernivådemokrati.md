@@ -2,9 +2,9 @@
 ---
 dokumentid: STR-218
 titel: Integrerad flernivådemokrati
-version: 3.0
+version: 3.1
 status: Utkast för diskussion – omarbetning efter strukturell granskning
-senast-uppdaterad: 2026-08-10
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och teknisk samordnare
 relaterade-dokument:
@@ -23,7 +23,7 @@ relaterade-dokument:
 
 Version 2.0 av det här dokumentet byggde på en tilltalande idé: att demokratins problem är att nivåerna inte pratar med varandra, och att lösningen är att koppla ihop dem så att lokala röster "når hela vägen upp". Vi har prövat den idén mot vad som faktiskt går att veta om informationsflöden i flernivåsystem, och den håller inte. Att koppla ihop nivåer löser inte problemet, eftersom problemet inte är avsaknaden av en kanal utan vad som händer med informationen *i* kanalen.
 
-Varje steg uppåt är en sammanfattning. Sammanfattningar tar bort spridning och behåller medelvärden. Det som tagits bort går inte att återskapa längre upp – ingen mängd analys, AI-stöd eller god vilja på nationell nivå kan rekonstruera den variation som redan komprimerats bort i den regionala syntesen. Bortom ett par led är det som når toppen inte längre en signal om vad människor vill, utan brus som ser ut som en signal.
+Varje sammanfattande steg kan förlora variation. Det som faktiskt tagits bort går inte att återskapa ur enbart sammanfattningen, men originalunderlag, direkt representation och andra kanaler kan bevara eller tillföra information. Det finns ingen här fastställd gräns för antalet led.
 
 Den här versionen gör tre saker. Den byter ut löftet "din röst når nationell nivå" mot ett hederligare och mer användbart löfte. Den delar upp det som färdas mellan nivåer i tre olika kanaler med olika krav. Och den flyttar tekniken från lösning till stödfunktion, eftersom teknik verkar på signalen *efter* att den anlänt och inte kan rädda det som redan gått förlorat.
 
@@ -41,7 +41,7 @@ Den bärande omformuleringen: **integration handlar inte om att låta allt färd
 
 **Var den ledde fel.**
 
-**"Lokala röster ska nå nationell nivå" är ett löfte kanalen inte kan hålla.** Preferensöverföring fungerar när avståndet mellan människor och beslut är ett eller två led. Då finns spridningen kvar, då går det att se vem som tycker vad och hur mycket. Bortom det leden försvinner spridningen först, och därefter mönstret. Att lova att en enskild kommuninvånares förslag ska forma riksdagsbeslut är inte ambitiöst, det är oärligt – och när löftet inte infrias betalar vi i förtroende.
+**Lokala röster är inte automatiskt nationell folkvilja.** Upprepade sammanfattningar kan dölja fördelning, minoritetsuppfattningar och sammanhang. Enskilda förslag kan ändå nå och påverka nationella beslut genom direkta kanaler. En sådan möjlighet är inte samma sak som en garanti om faktiskt inflytande.
 
 **"Regional syntes" är namnet på förlusten, inte på lösningen.** Version 2.0 beskrev ett steg där lokala initiativ från olika kommuner "sammankopplas för att identifiera gemensamma mönster". Det som händer i praktiken är att det som är gemensamt behålls och det som är avvikande försvinner. Men den kommun där något går katastrofalt fel är oftast den viktigaste informationen i hela systemet, och den ser i en syntes ut som en avvikelse att jämna ut.
 
@@ -55,7 +55,7 @@ Den bärande omformuleringen: **integration handlar inte om att låta allt färd
 
 **Bevarande före koppling.** Innan vi bygger en kanal uppåt bestämmer vi vad som inte får försvinna i den.
 
-**Bindande inflytande nära, koordination långt bort.** Ju längre från människorna ett beslut fattas, desto mindre ska det handla om att representera preferenser och desto mer om att sätta ramar, jämna ut resurser och upprätthålla regler alla vinner på att alla följer.
+**Beslut nära när det är möjligt; legitimering på varje relevant nivå.** Lokala preferenser ska inte förväxlas med nationella preferenser genom att aggregeras i flera led. Nationella och andra gemensamma politiska beslut behöver egna legitima former för representation och inflytande. Samordning är inte ett undantag från demokratiskt ansvar.
 
 **Sensor och mandat är inte samma sak.** Vi ärver skillnaden från STR-250. Självvalda kanaler upptäcker problem. De avgör inte vad allmänheten vill.
 
@@ -67,26 +67,26 @@ Den bärande omformuleringen: **integration handlar inte om att låta allt färd
 
 Version 2.0 hade en kanal som skulle bära allt. Det är den kanalen som kollapsar. Vi delar den i tre, med olika krav och olika räckvidd.
 
-**Preferenskanalen – vad människor vill.** Bär värderingar och prioriteringar. Fungerar på ett till två led. Här hör bindande inflytande hemma: kommunala beslut, stadsdelsbeslut, lottade paneler med verklig koppling till beslut, lokala folkomröstningar i värde- och gränsfrågor. Denna kanal **skalas inte uppåt**. Vi bygger den bred och kort i stället för lång.
+**Preferenskanalen – vad människor vill.** Bär värderingar och prioriteringar. Riskerar att förlora variation vid flera sammanfattande led; det finns ingen här fastställd gräns på två led. Bygg korta vägar till relevant beslutsnivå och ge nationella frågor egna representativa och deliberativa processer. Bindande inflytande kräver behörighet; se STR-250.
 
 **Tillståndskanalen – hur det faktiskt är.** Bär mätvärden om verkligheten: bostadsbrist, skolresultat, väntetider, utsläpp, otrygghet. Denna kanal ska nå hela vägen upp, men med krav på vad som måste överleva varje steg (avsnitt 5.1). Den är en observationskanal, inte en viljekanal – att veta att en kommun har akut bostadsbrist är inte samma sak som att veta vad dess invånare vill att någon ska göra åt det, och att blanda ihop dem är ett av de vanligaste felen i svensk utredningstradition.
 
 **Koordinationskanalen – vad vi kommit överens om att alla följer.** Bär protokoll, miniminivåer, standarder, finansieringsvillkor och utjämning. Går uppifrån och ned och behöver ingen hög upplösning nedifrån. Det är den här kanalen som gör att kommuner kan vara olika utan att bli ojämlika.
 
-Nationell och europeisk nivå är, i den här uppdelningen, primärt koordinationsnivåer. Det är inte en degradering. Att sätta miniminivåer, finansiera utjämning, upprätthålla rättssäkerhet och bära det som ingen kommun kan bära ensam är en av de mest omfördelande saker en stat gör. Det är bara inte samma sak som att representera enskilda medborgares preferenser, och vi slutar låtsas att det är det.
+Nationell och europeisk samordning kan bära gemensamma åtaganden, utjämning och standarder. Men mål, fördelning, ramar och prioriteringar är också politiska val och behöver legitimeras på den nivå där de beslutas. Kanalmodellen beskriver informationsfunktioner, inte en begränsning av demokratins räckvidd.
 
 ## 5. Mekanismer att pröva
 
 Mekanismerna drar delvis åt olika håll – en kortar kedjor, en annan kräver mer rapportering uppåt. Det är avsiktligt. Vi vill pröva dem parallellt och låta utfallen avgöra.
 
-### 5.1 Distributionskrav i all uppåtrapportering
+### 5.1 Distributionskrav i relevant uppåtrapportering
 
-**Vad vi vill:** Göra det olagligt i praktiken att rapportera bara medelvärden.
+**Vad vi vill:** Bevara relevant variation där medelvärden kan dölja skador. Omfattning och eventuella rättsliga krav behöver utredas.
 
 **Så vill vi pröva det:**
-- Varje mått som rapporteras från kommun till region eller stat följs av spridningen: värsta decilen, bästa decilen, och antalet enheter under en förutbestämd golvnivå.
+- För relevanta mått prövas spridning, exempelvis deciler eller antal under en motiverad golvnivå. Undvik identifiering i små grupper och onödig rapportering; kvalitativa avvikelser behöver också kunna nå fram.
 - Automatisk eskalering: när en enhet passerar ett i förväg definierat larmvärde utlöses en granskning som inte kan jämnas ut i en sammanställning, oavsett hur riksgenomsnittet ser ut.
-- Statsbidrag och utjämning beräknas på behovsspridning, inte på befolkningsstorlek eller genomsnitt.
+- Utred om fördelningsmått tillför något till befintlig behovs- och utjämningsberäkning; befolkningsstorlek och genomsnitt kan fortfarande vara relevanta.
 
 **Prioriterar:** Att den enhet där något går sönder är den mest synliga, inte den minst synliga.
 **Offrar:** Enkelhet och administrativ lätthet. Detta är mer rapportering, och rapportering har en kostnad som betalas av samma frontlinjepersonal som redan är överbelastad. Om vi inte tar bort något annat samtidigt blir mekanismen ett pålägg.
@@ -121,8 +121,8 @@ Mekanismerna drar delvis åt olika håll – en kortar kedjor, en annan kräver 
 **Vad vi vill:** Ersätta "automatisk ärendekoordinering mellan nivåer" med en prövning av var beslutet hör hemma.
 
 **Så vill vi pröva det:**
-- När kommunala beslut kolliderar prövas inte vem som har formellt företräde, utan var konsekvenserna faller. Bärs de utanför den beslutande kretsen flyttas frågan uppåt; bärs de lokalt ligger den kvar.
-- Prövningen görs öppet och motiverat, med möjlighet för kommunen att få sin sak prövad – den subsidiaritetsnämnd som föreslås i STR-250.
+- När beslut kolliderar kartläggs både befintlig behörighet och konsekvenser. Pröva funktionell subsidiaritet: närhet, räckvidd, kapacitet, legitimitet, rättigheter och samordningskostnad. Skilj beslut, finansiering, genomförande, observation och överprövning; de kan höra hemma på olika nivåer. Välj minsta tillräckliga samordning: lokal hantering, kapacitetsstöd, horisontella avtal, gemensamma standarder eller först därefter en avgränsad överföring av befogenhet. Dokumentera alternativ, vem som får besluta, berördas inflytande, resurser, prövningsväg och villkor för omprövning eller återföring. Inget gränsöverskridande problem medför automatiskt överföring av makt.
+- Prövningen görs öppet och motiverat, inom behörig beslutsordning. Kartlägg befintliga vägar först; en särskild subsidiaritetsnämnd är ett öppet alternativ, inte en färdig institution.
 
 **Prioriterar:** Att gränsdragningen mellan nivåer blir en levande, prövbar och öppet motiverad fråga.
 **Offrar:** Snabbhet, och en reell risk för centralisering. "Konsekvenserna bärs utanför" är ett argument som nästan alltid går att konstruera om man vill. Detta är mekanismens centrala svaghet och den behandlas i avsnitt 7.2.
@@ -177,7 +177,7 @@ Vi säger därför rakt ut att gränsdragningen mellan nivåer är ett politiskt
 
 Version 2.0 följde Maria i Växjö från ett cykelvägsförslag till nationell lagstiftning. Historien var uppbygglig och missvisande. Så här ser den ut med den arkitektur vi föreslår.
 
-Maria föreslår ett sammanhängande cykelvägnät i Växjö. Förslaget bereds på kommunal nivå – ett led mellan henne och beslutet. Det diskuteras öppet, trafikplanerare bidrar med underlag, en lottad panel med bindande koppling väger det mot andra prioriteringar. Kommunen fattar beslut och motiverar det. Om svaret blir nej får hon veta varför.
+Maria föreslår ett sammanhängande cykelvägnät i Växjö. Förslaget bereds på kommunal nivå – ett led mellan henne och beslutet. Det diskuteras öppet, trafikplanerare bidrar med underlag, en lottad panel med på förhand beslutad rådgivande koppling kan väga det mot andra prioriteringar. Kommunen fattar beslut och motiverar det. Om svaret blir nej får hon veta varför.
 
 Ljungby och Älmhult ser Växjös underlag i det öppna registret – hela underlaget, inte en sammanfattning – och kontaktar Växjö direkt. Ingen regional syntes behövs för att tre kommuner ska kunna prata med varandra. Regionen bidrar där den har rådighet: sammanhängande stråk över kommungränser, kollektivtrafikens knutpunkter.
 

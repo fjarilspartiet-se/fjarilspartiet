@@ -2,8 +2,8 @@
 ---
 dokumentid: STR-239
 titel: Samisk medbestämmande och bioregionala autonoma zoner
-version: 1.0
-senast-uppdaterad: 2025-10-19
+version: 1.1
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och strategisk samordnare
 relaterade-dokument:
@@ -13,6 +13,9 @@ relaterade-dokument:
   - TAK-501 # Landsbygdsutveckling och decentralisering
   - STR-240 # GGF-integration översikt
 ---
+
+> **Redaktionell läsanvisning (H8-D, 2026-12-01):** Samiska rättigheter och självbestämmande har en egen grund och får inte villkoras av BAZ eller Fjärilspartiets modell. Territorier, representation, befogenheter och ekonomiska förslag i den äldre texten är inte överenskomna lösningar. Berörda samiska människor och institutioner behöver själva medverka i att definiera problem och lösningar; respektera intern mångfald och rättigheter. Rättsliga hänvisningar behöver verifieras separat. Se STR-218 och STR-237.
+
 
 # Samisk medbestämmande och bioregionala autonoma zoner
 ## Från konsultation till verkligt självbestämmande

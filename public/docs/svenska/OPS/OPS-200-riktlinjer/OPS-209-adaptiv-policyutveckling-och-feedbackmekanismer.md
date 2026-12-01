@@ -2,8 +2,8 @@
 ---
 dokumentid: OPS-209
 titel: Adaptiv policyutveckling och feedbackmekanismer
-version: 1.0
-senast-uppdaterad: 2024-10-30
+version: 1.1
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och teknisk samordnare
 relaterade-dokument:
@@ -12,6 +12,9 @@ relaterade-dokument:
 - TAK-104 # Kvalitetssäkringsramverk
 - MED-106 # Kommunikation och samhällsdialog
 ---
+
+> **Redaktionell läsanvisning (H8-D, 2026-12-01):** Den äldre arbetsmallen är ett möjligt stöd, inte en obligatorisk process eller pågående verksamhet. STR-110 v2.0 ersätter antagandet att varje reform måste gå genom en pilot; använd dess kort när osäkerhet och risk motiverar det. STR-213 och STR-250 anger mandat, ansvar och prövning.
+
 
 # Adaptiv policyutveckling och feedbackmekanismer
 ## Fjärilspartiet

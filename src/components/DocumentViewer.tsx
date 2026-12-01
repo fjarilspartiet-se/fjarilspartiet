@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 import ShareButtons from './ShareButtons';
 import { documentFileUrl, type Document } from '../data/documentIndex';
 import { documentAssetUrl, splitDocument } from '../lib/documentMarkdown';
@@ -36,7 +37,22 @@ export default function DocumentViewer({ doc }: { doc: Document }) {
   return (
     <div className="card">
       <article className="prose prose-lg max-w-none break-words">
-        <ReactMarkdown components={{
+      <ReactMarkdown
+        remarkPlugins={[remarkGfm]}
+        components={{
+          table: ({ node, ...props }) => {
+            void node;
+            return (
+              <div
+                className="fp-table-scroll"
+                tabIndex={0}
+                role="region"
+                aria-label="Dokumenttabell"
+              >
+                <table {...props} />
+              </div>
+            );
+          },
           a: ({ node, href, ...props }) => {
             void node;
             return <a {...props} href={documentAssetUrl(href, url)} />;

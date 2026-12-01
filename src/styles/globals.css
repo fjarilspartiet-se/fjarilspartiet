@@ -354,3 +354,63 @@ body { padding: 0; }
   html { scroll-behavior: auto; }
   .fp-shell *, .fp-shell *::before, .fp-shell *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* Markdown tables */
+
+.fp-table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 1.75rem 0;
+  border: 1px solid #dce5df;
+  border-radius: 0.6rem;
+}
+
+.fp-table-scroll table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  background: #fffdfb;
+}
+
+.fp-table-scroll thead {
+  background: #edf4ee;
+}
+
+.fp-table-scroll th {
+  color: #355b49;
+  font-weight: 600;
+  text-align: left;
+}
+
+.fp-table-scroll th,
+.fp-table-scroll td {
+  padding: 0.85rem 1rem;
+  vertical-align: top;
+  border-bottom: 1px solid #dce5df;
+  min-width: 8rem;
+}
+
+.fp-table-scroll tbody tr:nth-child(even) {
+  background: #f8f6f3;
+}
+
+.fp-table-scroll tbody tr:hover {
+  background: #edf4ee;
+}
+
+.fp-table-scroll tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  .fp-table-scroll table {
+    font-size: 0.85rem;
+  }
+
+  .fp-table-scroll th,
+  .fp-table-scroll td {
+    padding: 0.65rem 0.75rem;
+  }
+}

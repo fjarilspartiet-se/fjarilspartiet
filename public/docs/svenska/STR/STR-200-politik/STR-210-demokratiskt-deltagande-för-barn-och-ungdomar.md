@@ -2,8 +2,8 @@
 ---
 dokumentid: STR-210
 titel: Demokratiskt deltagande för barn och ungdomar
-version: 1.0
-senast-uppdaterad: 2024-10-29
+version: 1.1
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och teknisk samordnare
 relaterade-dokument:
@@ -12,6 +12,9 @@ relaterade-dokument:
   - OPS-102 # Digital partioperationsplattform - specifikation
   - STR-206 # Meningsfull tillvaro som social rättighet
 ---
+
+> **Redaktionell läsanvisning (H8-D, 2026-12-01):** Barn och ungas perspektiv har ett värde här och nu; deltagandeformer ska vara frivilliga, åldersanpassade och skydda integritet. Att lyssna på barn innebär inte automatiskt att en viss panel, röstregel eller digital identitet får beslutanderätt. Se STR-250. Tidigare mekanismer och juridiska förslag behöver separat prövning.
+
 
 # Barn och ungdomar i demokratin
 ## Ett policyramverk för barn och ungdomars röster och rättigheter

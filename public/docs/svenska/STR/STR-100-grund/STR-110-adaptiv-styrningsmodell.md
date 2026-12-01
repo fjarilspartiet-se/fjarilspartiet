@@ -1,374 +1,75 @@
 # STR-110
 ---
 dokumentid: STR-110
-titel: Adaptiv styrningsmodell (ASM)
-version: 1.0
-senast-uppdaterad: 2026-05-02
+titel: Adaptiv styrningsmodell (ASM) – att pröva, lära och ompröva
+version: 2.0
+status: Utkast för diskussion – omarbetning efter helhetsgranskning
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och teknisk samordnare
+roll: Grundare
 relaterade-dokument:
-  - STR-101 # Partigrund
-  - STR-001 # Långsiktig vision och transformativa mål
-  - OPS-100 # Digital infrastruktur
-  - TAK-200 # Utvecklingsramverk
-  - STR-200 # Politisk strategi
-
+  - STR-101
+  - STR-213
+  - STR-218
+  - STR-237
+  - STR-250
+  - STR-251
+  - OPS-209
 ---
 
-# Adaptiv styrningsmodell (ASM)
+# Adaptiv styrningsmodell (ASM) – att pröva, lära och ompröva
 
-## Ett levande ramverk för styrning som lär sig tillsammans med sina medborgare
+## En metod, inte ett styrelseskick
 
----
+ASM är en lärandemetod inom legitim samhällsstyrning. Den avgör inte vad människor ska värdera, vem som får fatta beslut eller vilka rättigheter som gäller. Den hjälper oss att lära om ett problem och en åtgärd, inklusive när det är problemformuleringen som behöver ändras. Den kan användas i befintliga institutioner utan nya plattformar eller organisationsformer.
 
-### Inledning
+## 1. Välj väg efter situation
 
-Styrning är inte ett tekniskt problem som väntar på rätt lösning. Det är ett mänskligt projekt — fyllt av osäkerhet, lärande och ständig förändring. Fjärilspartiet tror att den mest ärliga och respektfulla saken vi kan säga till medborgarna är: *vi vet inte allt, men vi förbinder oss att lära oss tillsammans med er, öppet och ansvarsfullt.*
+| Situation | Lämplig utgångspunkt |
+|---|---|
+| Känt problem, etablerad åtgärd, behörighet finns | Genomför och följ upp; ingen pilot för sin egen skull. |
+| Osäker lokal metod med begränsad risk | Litet reversibelt försök eller stegvis införande. |
+| Osäker orsak eller värdekonflikt | Lyssna, jämför förklaringar och alternativ; demokratisk prioritering när värden kolliderar. |
+| Saknat mandat, resurser eller kapacitet | Ändra förutsättningar legitimt eller avstå; mätning ersätter inte handling. |
+| Systemomfattande eller irreversibel reform | Scenarioanalys, förhandsgranskning, demokratisk och rättslig prövning, övergångsskydd; lokala försök räcker inte ensamma. |
+| Akut fara | Agera inom behörighet, skydda människor och följ upp i efterhand. |
 
-Den Adaptiva Styrningsmodellen (ASM) är vårt svar på frågan: hur omsätter vi denna övertygelse i praktiken? Den är inte ett managementsystem eller en administrativ procedur — den är ett uttryck för hur vi tror att samhällen faktiskt förändras och förbättras: steg för steg, med ödmjukhet inför komplexiteten, och med djup respekt för de människor som berörs av varje beslut.
+## 2. En återkommande men flexibel lärandecykel
 
-Likt fjärilen som inte kan skynda sin förvandling — och som genomgår den fullständigt, inte halvhjärtat — tror vi att verklig samhällsförändring kräver tålamod, helhet och mod att faktiskt testa vad vi tror på.
+Lyssna och förstå → formulera alternativ och hypotes → välj legitim åtgärd eller prövning → genomför → observera konsekvenser och lyssna igen → besluta om fortsättning, ändring eller avslut → dela erfarenheten. Vid nya insikter kan processen gå tillbaka till problemformuleringen. Det kan också vara riktigt att behålla det som fungerar.
 
----
+Fyra osäkerhetsnivåer bevaras från v1.0: genomförande (gör vi rätt?), hypotes (verkar medlet?), problemförståelse (ställer vi rätt fråga?) och världsbild (vilka djupare antaganden styr oss?). Normativa konflikter är en femte, separat fråga: vilken riktning ska vi välja? Ett positivt utfall enligt ett mått avgör inte den frågan.
 
-### Grundprinciper
+## 3. Minsta användbara besluts- och lärandekort
 
-1. **Styrning som hypotes, inte dogm**
-   Vi formulerar policyinitiativ som testbara antaganden snarare än färdiga sanningar. Det är inte svaghet att säga "vi tror att detta kan fungera" — det är intellektuell ärlighet. Medborgarna förtjänar beslutsfattare som skiljer mellan vad de vet och vad de hoppas.
+Använd kortet där förändringen är tillräckligt osäker eller betydande. För små vardagsbeslut kan det vara några rader i befintlig dokumentation.
 
-2. **Lärande som kärnvärde**
-   Varje beslut är ett steg i en pågående process, inte en slutpunkt. När något inte fungerar som förväntat är det inte ett misslyckande att dölja — det är information att dela och bygga vidare på. Vi skapar strukturer där institutioner kan lära sig precis som människor lär sig: genom erfarenhet, reflektion och justering.
+- Behov, berörda och alternativa förklaringar; vad händer om vi inte ändrar något?
+- Mål, rättighetsgränser, fördelningskonflikter och rimliga alternativ, inklusive befintlig verksamhet.
+- Beslutsmandat, ansvarig utförare, verkliga resurser, tid, beroenden och eventuell rättslig prövning.
+- Vad är osäkert? Vad ska vi observera, med vilken jämförelse, och vad skulle ändra vår bedömning?
+- Skydd, deltagande eller samtycke där det behövs, klagoväg, stoppvillkor och plan för kontinuitet efter avslut.
+- När och av vem tas nästa beslut? Hur redovisas effekter, kostnader, fördelning, avvikande erfarenheter och oväntade skador?
 
-3. **Transparens som respekt**
-   Att öppet redovisa våra antaganden, våra data och våra misstag är inte bara god förvaltning — det är ett sätt att visa medborgarna att vi tar dem på allvar. Verklig transparens är inte information som *finns tillgänglig* om man letar — det är information som *aktivt delas* på ett begripligt sätt.
+Öppenhet betyder begripliga skäl, inte publicering av personuppgifter eller känsliga ärenden. Registrera versioner och ändrade bedömningar på lämplig nivå; ge inte tekniska system mandat de saknar. Utgå från befintliga besluts- och granskningssystem.
 
-4. **Delaktighet med verklig påverkan**
-   Medborgares engagemang ska inte vara symboliskt. Vi strävar efter processer där människors röster faktiskt formar beslut — inte bekräftar dem i efterhand. Detta inkluderar alla åldersgrupper, med särskild omsorg om att barn och unga är genuina medskapare, inte framtida åhörare.
+## 4. Prövningens kvalitet
 
-5. **Skalning grundad i verklighet**
-   Vi skalar inte upp det som låter bra. Vi skalar upp det som faktiskt fungerar, dokumenterat och granskat. Denna princip skyddar både medborgarna och förtroendet för styrningen som institution.
+Vid högre risk behövs starkare jämförelser, oberoende granskning, uppföljning över rimlig tid och tydliga skydd. Vid låg risk kan observationer och återkoppling räcka. Om en effekt inte kan isoleras ska den inte tillskrivas reformen som säker. Mät både önskad effekt och negativa följder; kvalitativa erfarenheter, avvikande röster och spridning kan vara lika viktiga som genomsnitt. Undvik att belasta deltagare med ständig mätning. Ingen människas värdighet, stöd eller rättigheter ska bero på ett utvecklings- eller välbefinnandepoäng.
 
----
+En pilot behöver inte vara en kommunal pilot. Simulering, historiska jämförelser, begränsad tjänsteutveckling och stegvis reform kan vara lämpligare. Testa inte genom att dra undan nödvändigt stöd. En frivillig pilotpopulation kan ge skeva resultat; dokumentera urval och möjligheten att lämna. Vid skalning prövas särskilt kapacitet, kostnad, överförbarhet, nätverkseffekter och konsekvenser för dem som inte deltog.
 
-## Fördjupade Osäkerhetsfält – att öppna för omprövning på djupet
+## 5. Vad händer när någon vet men ingen agerar?
 
-### När vi inte vet om vi ställer rätt frågor
+ASM måste kopplas till STR-213:s handlingsarkitektur. Vem kan ändra något? Om mandatet eller budgeten saknas, för ärendet vidare till behörig instans med tydlig begäran och återkoppling. Vid en fördelningskonflikt behövs politiskt ansvar, inte ett nytt experiment för att skjuta upp valet. Ett stopp kan vara legitimt – ange skäl och möjlighet till omprövning. Lärandekortet får inte bli ett parallellt styrsystem.
 
-ASM bygger på ärlighet om vad vi är osäkra på. I varje policymodul redovisar vi öppet våra tvivel kring genomförande, metod och effekt. Men det finns en djupare osäkerhet som sällan får plats i politiska dokument: *tänk om vår grundläggande förståelse av problemet är fel?*
+## 6. Lärande som kultur
 
-Denna fråga är obekväm. Den utmanar inte bara våra lösningar utan själva sättet vi har formulerat uppgiften. Ändå måste ett genuint lärande styrelseskick hålla dörren öppen även här.
+Det ska vara möjligt att erkänna fel utan att varje misslyckande blir en skuldfråga; uppsåt, vårdslöshet och kränkningar måste samtidigt kunna granskas. Det går att lära även av det som inte ändrades. Vid tidsbegränsade försök beslutas i förväg vem som ansvarar för återgång eller övergång, så att de som hunnit bli beroende av en tjänst inte lämnas i sticket.
 
-#### Fyra nivåer av osäkerhet
+### Bilaga – tidigare illustrativa policymoduler
 
-Vi skiljer mellan olika djup av osäkerhet, och förbinder oss att vara transparenta kring samtliga:
-
-**Nivå 1: Genomförandeosäkerhet**
-*Gör vi saker på rätt sätt?*
-Fungerar våra metoder? Når vi rätt personer? Är våra processer effektiva? Detta är den vanligaste formen av osäkerhet i offentlig förvaltning, och den vi är mest tränade att hantera.
-
-**Nivå 2: Hypotesosäkerhet**
-*Tror vi rätt sak?*
-Stämmer vårt antagande om vad som skulle hjälpa? Har vi identifierat rätt mekanismer? Detta är den nivå där ASM:s cykel är särskilt utformad för att lära — vi testar, mäter, justerar.
-
-**Nivå 3: Problemförståelseosäkerhet**
-*Har vi förstått problemet rätt från början?*
-Tänk om det vi ser som ett utbildningsproblem egentligen är ett bostadsproblem? Tänk om det vi kallar integrationsproblem i själva verket handlar om makt, erkännande eller mening? Här utmanas inte bara lösningen utan själva problemformuleringen.
-
-**Nivå 4: Världsbildsosäkerhet**
-*Ser vi verkligheten så som den faktiskt är?*
-Tänk om våra grundläggande antaganden om mänsklig natur, ekonomins funktionssätt eller teknikens roll är ofullständiga eller felaktiga? Detta är den djupaste formen av osäkerhet — och den svåraste att fånga i en policymodul. Men det betyder inte att vi kan låtsas att den inte finns.
-
-#### Hur vi arbetar med djupare osäkerhet
-
-För varje policymodul ställer vi, utöver de specifika osäkerheter som rör genomförandet, följande frågor:
-
-- **Vilka antaganden vilar vår problembeskrivning på?** Och vad skulle kunna få oss att ompröva dem?
-- **Vems perspektiv saknas i hur vi har formulerat frågan?** Finns det röster vi inte har hört som skulle beskriva problemet annorlunda?
-- **Vad skulle vara ett tecken på att vi löser fel problem?** Och hur skulle vi upptäcka det i tid?
-- **Vad skulle vi göra om vi hade helt fel?** Inte bara fel om metoden, utan fel om situationen i grunden.
-
-Dessa frågor är inte avsedda att paralysera handling. De är avsedda att hålla vårt lärande ärligt. De påminner oss om att verkligheten alltid är mer komplex än våra modeller — och att ödmjukhet inför detta inte är svaghet, utan klarsyn.
-
-#### Exempel på djupare osäkerhet i praktiken
-
-I exemplet *Hållbar trygghet — att minska rekrytering till kriminella nätverk* har vi beskrivit osäkerheter kring vilka insatser som fungerar och hur vi bygger tillit. Men på en djupare nivå måste vi också fråga:
-
-- Tänk om rekryteringen till kriminella nätverk inte främst drivs av brist på stöd, utan av en grundläggande känsla av meningslöshet som inga institutionella program kan adressera?
-- Tänk om vår närvaro i området, hur välmenande den än är, upplevs som ytterligare ett lager av kontroll snarare än genuin solidaritet?
-- Tänk om de mest verksamma krafterna inte finns på kommunal nivå alls, utan i globala ekonomiska strukturer eller digitala subkulturer?
-- Tänk om vårt fokus på *individuell* rekrytering missar att det är *gruppen*, *tillhörigheten* och *identiteten* som är det verkliga fästet?
-
-Vi vet inte svaren på dessa frågor. Det är just därför vi måste ställa dem — och vara uppmärksamma på ledtrådar i den data och de berättelser vi samlar in. Om verkligheten pekar i en annan riktning än vår hypotes, är det vår hypotes som ska ge vika, inte verkligheten.
-
----
-
-### Kärnstruktur
-
-#### 1. Policymoduler — levande dokument, inte fattade beslut
-
-All politik organiseras i moduler som är öppna, versionerade och kontinuerligt uppdaterade. En policymodul är inte ett färdigt beslut — den är ett pågående samtal mellan styrning och verklighet.
-
-Varje modul innehåller:
-
-- Vilket mänskligt behov eller problem den adresserar
-- Den hypotes som ligger till grund för initiativet
-- Vilka antaganden vi gör — och vilka vi är osäkra på
-- Hur vi mäter om det fungerar
-- Vem som berörs och hur de kan bidra
-- Nuvarande status och nästa beslutspunkt
-
-Modulerna versioneras, så att varje förändring är spårbar och förklarad. Ingen ändring sker tyst.
-
----
-
-#### 2. ASM-cykeln — styrning som lär sig
-
-Alla initiativ genomgår en återkommande cykel som aldrig egentligen avslutas — den återupptas med ny kunskap:
-
-1. **Lyssna och förstå** — Vad är det faktiska problemet, sett från de som lever det?
-2. **Formulera hypotesen** — Vad tror vi kan hjälpa, och varför?
-3. **Designa piloten** — Hur testar vi detta på ett begränsat, reversibelt sätt?
-4. **Genomför med närvaro** — Inte bara implementera, utan vara uppmärksam på vad som händer.
-5. **Mät och lyssna igen** — Vad säger datan? Vad säger människorna?
-6. **Besluta öppet** — Skala upp, justera, eller avsluta — och förklara varför.
-
-Det sjunde steget är underförstått: *dela vad vi lärde oss*, så att andra kommuner och nivåer kan dra nytta av erfarenheten.
-
----
-
-#### 3. Transparenslager — strukturerad öppenhet
-
-Transparens kräver struktur för att vara meningsfull. ASM etablerar ett öppet lager där följande alltid är tillgängligt och begripligt:
-
-- Alla aktiva och avslutade policymoduler
-- De antaganden och värderingar som ligger bakom beslut
-- Data och utfall, presenterade utan selektiv filtrering
-- En logg över beslut och deras motiveringar
-- Vad som inte fungerade, och vad vi lärde oss av det
-
-Misslyckanden dokumenteras med samma omsorg som framgångar. Det är i dem vi ofta lär oss mest.
-
----
-
-#### 4. Medborgargränssnitt — dialog, inte information
-
-Medborgares delaktighet handlar inte om att ha tillgång till information — det handlar om att ha en röst som räknas. ASM:s medborgargränssnitt utformas kring frågan: *hur skapar vi meningsfulla möten mellan styrning och de människor den påverkar?*
-
-Detta inkluderar:
-
-- Tydlig, lättillgänglig presentation av pågående initiativ och deras status
-- Kanaler för feedback som faktiskt läses och besvaras
-- Möjlighet att delta i prioriteringar och utformning av pilotprojekt
-- Medskapandeprocesser för utvalda frågor
-- Särskilt utformade former för barns och ungas deltagande
-
-Digitala plattformar kombineras alltid med fysiska forum — inte alla medborgare nås bäst genom en skärm.
-
----
-
-#### 5. Granskning och expertfunktion — klokskap utifrån
-
-God styrning kräver att vi aktivt söker perspektiv vi själva kan missa. ASM inkluderar strukturerade former för:
-
-- Rådgivande expertgrupper inom relevanta områden
-- Oberoende granskning av policymodulernas design och utfall
-- Etisk prövning av initiativ som berör sårbara grupper
-- Kvalitetssäkring av data och metodval
-
-Dessa funktioner är inte kontrollinstanser — de är resurser för lärande och förbättring.
-
----
-
-### Implementeringsnivåer
-
-ASM är utformat för att fungera på alla nivåer, från lokal till global, med kommunen som den primära testmiljön.
-
-**Kommunal nivå** är där styrning möter det vardagliga livet. Det är här piloter genomförs, här medborgardialogen är mest direkt, och här resultaten syns tydligast. Fjärilspartiet ser kommunen inte bara som en administrativ enhet utan som en levande gemenskap med förmågan att visa vägen.
-
-**Regional nivå** möjliggör samordning och erfarenhetsutbyte mellan kommuner — att lära av varandras piloter utan att tvingas kopiera dem.
-
-**Nationell nivå** integrerar beprövade modeller i bredare policy, med respekt för lokal variation och autonomi.
-
-**Internationell nivå** innebär kunskapsdelning och samverkan — goda idéer tillhör mänskligheten, inte ett land.
-
----
-
-### ASM och systemskiften – när piloten möter strukturen
-
-ASM är utformat för att testa, lära och skala stegvis. Detta fungerar väl för många av de utmaningar en kommun möter. Men vissa av vår tids mest angelägna frågor är inte avgränsade problem som kan lösas genom en serie lyckade piloter. De är *systemutmaningar* — mönster som är inbäddade i själva strukturen av hur samhället är organiserat.
-
-Integration, klimatomställning, organiserad brottslighet, växande ojämlikhet, psykisk ohälsa bland unga — dessa är inte problem som en enskild kommun kan "pilota sig ur." Kommunen är både en plats där problemen visar sig och en del av det större system som producerar dem.
-
-#### Vad är ett systemskifte?
-
-Ett systemskifte är inte en stor reform. Det är en förändring av de underliggande mönster, regler och relationer som formar hur ett system beter sig. Det kan handla om:
-
-- **Maktförskjutningar:** Vem fattar beslut om vad, och på vilken nivå?
-- **Resursflöden:** Hur fördelas pengar, tid, mark och kunskap?
-- **Regelverk och incitament:** Vilka beteenden belönas, vilka bestraffas, och vem har skrivit reglerna?
-- **Föreställningar och berättelser:** Vad tar vi för givet om hur ekonomin fungerar, vad som är möjligt, eller vilka "vi" är?
-
-Dessa faktorer kan sällan ändras genom en enskild pilot i en enskild kommun. Men piloter kan spela en avgörande roll i ett systemskifte — om de utformas strategiskt.
-
-#### Pilotens roll i systemskiftet: tre funktioner
-
-**1. Piloten som bevis**
-
-En väl utformad pilot kan demonstrera att ett alternativt sätt att organisera något är praktiskt möjligt och önskvärt. När en kommun visar att medborgarbudgetering fungerar, att fossilfri kollektivtrafik är genomförbar, eller att åldersintegrerat beslutsfattande ger bättre resultat, förändrar det samtalet på regional och nationell nivå. Piloten blir ett *existensbevis* — den visar att något som sades vara omöjligt faktiskt går att göra.
-
-**2. Piloten som lärande infrastruktur**
-
-Vissa piloter utformas inte för att lösas och skalas upp i sin helhet, utan för att generera insikter om hur ett system fungerar. Genom att testa en intervention på en plats och noggrant studera vad som händer — inklusive oväntade effekter, motstånd, och förskjutningar i andra delar av systemet — kan vi lära oss om systemets dynamik. Detta lärande kan sedan informera strategier på högre nivåer.
-
-**3. Piloten som organiseringspunkt**
-
-En pilot kan fungera som en samlingspunkt kring vilken människor organiserar sig för bredare förändring. När boende, tjänstepersoner och lokala företagare tillsammans testar en ny modell för lokal energi, skapar de inte bara data — de bygger relationer, förtroende och gemensam analys som kan bära vidare in i regionala och nationella påverkansprocesser.
-
-#### När systemet är större än kommunen
-
-För systemutmaningar som överskrider det kommunala måste ASM kompletteras med strategier på andra nivåer:
-
-- **Regionalt:** Samordning av piloter överkommungränser, gemensamt lärande, och gemensam påverkan på region och stat.
-- **Nationellt:** Politiskt arbete för att ändra de regelverk, resursflöden och institutionella strukturer som sätter ramarna för det kommunala handlingsutrymmet.
-- **Internationellt:** Kunskapsutbyte, gemensamma standarder, och samordnat påverkansarbete mot överstatliga strukturer.
-
-Detta innebär att ASM på kommunal nivå alltid måste vara kopplat till ett strategiskt arbete på andra nivåer. En kommunal pilot för att motverka segregation, till exempel, är värdefull i sig — men den adresserar inte bostadsmarknadens struktur, skolvalssystemets logik, eller arbetsmarknadens segmentering. Dessa faktorer formas på nationell nivå. Piloten kan visa vad som är möjligt och generera lärande, men den kan inte ensam åstadkomma systemskiftet.
-
-#### Hur ASM förhåller sig till detta
-
-ASM gör inte anspråk på att vara hela svaret på systemutmaningar. Det är ett verktyg för det lokala lärandet — och det är ett kraftfullt sådant. Men det måste kompletteras av:
-
-- En **politisk strategi** (se STR-200) för hur lärdomar från piloter översätts till påverkansarbete på högre nivåer
-- En **internationell strategi** (se STR-300) för hur kunskap delas och samordnas över gränser
-- En **narrativ strategi** för hur berättelsen om vad som är möjligt förändras — för systemskiften är alltid också skiften i vad ett samhälle föreställer sig
-
-#### ASM:s ärligaste position
-
-Vi ska inte lova att ASM löser systemproblemen. Det vore att göra våld på modellens egen ärlighet. Vad vi kan lova är detta:
-
-- Vi kommer att använda ASM för att testa, lära och demonstrera vad som är möjligt på lokal nivå.
-- Vi kommer att vara öppna med vad som ligger bortom kommunens rådighet.
-- Vi kommer att använda det lärande som ASM genererar som grund för påverkansarbete på de nivåer där systemets djupare strukturer formas.
-- Vi kommer att bygga allianser med andra kommuner, regioner, organisationer och länder som delar vår övertygelse om att styrning kan vara ärlig, lärande och mänsklig.
-
-Och vi kommer att vara tålmodiga. Systemskiften tar tid. De sker inte i en valperiod. De sker genom att tillräckligt många människor, på tillräckligt många platser, börjar göra saker annorlunda — och genom att deras erfarenheter så småningom förändrar vad som är politiskt möjligt.
-
-Förvandlingen tar den tid den tar. Men den börjar här, och den börjar nu.
-
----
-
-### Datainfrastruktur
-
-Data är i detta sammanhang inte ett maktmedel — det är ett gemensamt verktyg för förståelse. ASM förutsätter en datainfrastruktur byggd på:
-
-- Öppna plattformar med öppen källkod där möjligt
-- Integritetsskyddande arkitektur som standard, inte tillägg
-- Standardiserade indikatorer som möjliggör jämförelse utan att reducera komplexitet
-- Realtidsuppföljning där det tillför verkligt värde
-- Tillgänglig presentation för medborgare utan teknisk bakgrund
-
-Data samlas inte in för sin egen skull — varje datapunkt ska kunna motiveras med frågan: *hjälper detta oss att förstå om vi verkligen gör skillnad för människors liv?*
-
----
-
-### Vad vi mäter — och varför
-
-Siffror mäter det vi värdesätter. Därför väljer vi indikatorer med omsorg:
-
-- Välbefinnande och upplevd livskvalitet
-- Social sammanhållning och tillit — mellan människor och mot institutioner
-- Ekologisk påverkan och långsiktig hållbarhet
-- Ekonomisk aktivitet och mångfald, inte enbart tillväxt
-- Graden av meningsfull delaktighet i demokratiska processer
-
-Dessa indikatorer kompletterar varandra — ingen enskild siffra berättar hela historien om ett samhälles hälsa.
-
----
-
-### Kultur och förhållningssätt
-
-ASM är inte bara en metod — det är ett förhållningssätt. Det kräver en kulturell förflyttning i hur vi tänker om styrning:
-
-- Från *vi vet bäst* → till *vi lär oss tillsammans*
-- Från *beslut som prestige* → till *beslut som ansvar*
-- Från *dölja misstag* → till *dela lärdomar*
-- Från *kontroll* → till *tillit och uppföljning*
-
-Ledarskapets djupaste uppgift i detta ramverk är inte att ha rätt — det är att skapa förutsättningar för att rätt saker kan upptäckas, testas och växa fram.
-
----
-
-### Sammanfattning
-
-Den Adaptiva Styrningsmodellen är Fjärilspartiets sätt att leva upp till löftet om att styrning kan vara ärlig, lärande och djupt mänsklig. Den operationaliserar våra kärnprinciper utan att reducera dem till procedurer.
-
-Vi tror att samhällen förändras när institutioner vågar vara ödmjuka nog att lära sig — och modiga nog att agera på vad de lär sig. ASM är vår inbjudan till medborgarna: *låt oss bygga detta tillsammans, öppet, steg för steg, med omsorg om varandra och om de som kommer efter oss.*
-
-Förvandlingen tar den tid den tar. Men den börjar nu, och den börjar här.
-
----
-
-### Hur piloter initieras – vägar in i det gemensamma lärandet
-
-ASM beskriver hur piloter genomförs, utvärderas och skalas upp. Men minst lika viktigt är frågan om hur en pilot blir till från början. Vem formulerar hypotesen? Vems problem Prioriteras? Hur säkerställer vi att initiativkraften inte enbart kommer från partiet eller förvaltningen, utan från hela samhället?
-
-Vi erkänner att denna fråga innehåller en genuin spänning. Ett politiskt parti har ett mandat att leda och prioritera — det är en del av det demokratiska kontraktet. Samtidigt är ASM:s löfte att styrning ska lära sig tillsammans med medborgarna, inte ovanför dem. Initieringsprocessen måste balansera dessa två sanningar.
-
-#### Tre vägar till en pilot
-
-**Väg 1: Partiinitierade piloter**
-
-Dessa utgår från Fjärilspartiets politiska plattform och de behov vi har identifierat genom vår analys och våra samtal med medborgare. Partiinitierade piloter är viktiga eftersom de bär vårt demokratiska mandat och vår riktning. Men de initieras aldrig i slutenhet:
-
-- Innan en pilot utformas, publiceras en *avsiktsförklaring* öppet
-- Medborgare och berörda grupper bjuds in att kommentera och påverka utformningen
-- Den slutgiltiga pilotdesignen motiveras offentligt, med redovisning av vilken återkoppling som kom in och hur den påverkade (eller inte påverkade) utformningen
-
-**Väg 2: Medborgarinitierade piloter**
-
-Medborgare, föreningar, lokala nätverk eller grupper av boende kan föreslå piloter. Detta är avgörande för att ASM inte ska bli ett system där förvaltningen bestämmer och medborgarna bara reagerar.
-
-Processen för medborgarinitierade piloter:
-
-1. **Förslag lämnas in** — via digital plattform, fysiskt möte, eller genom kontakt med kommunens ASM-samordnare. Förslaget behöver inte vara tekniskt detaljerat; det räcker att beskriva vilket behov man ser och vad man tror skulle kunna hjälpa.
-
-2. **Gemensam bearbetning** — förslaget möts av en resurs (en person, inte enblankett) som hjälper till att utveckla det till en testbar hypotes. Detta steg är centralt: många goda idéer faller på att de inte formuleras på ett sätt som går att testa. Hjälpen ska vara generös, inte granskande.
-
-3. **Prioritering** — alla inkomna förslag kan inte bli piloter samtidigt. Prioritering sker genom en kombination av:
-   - Medborgarröstning (digitalt och fysiskt)
-   - Bedömning av genomförbarhet och resursbehov
-   - Hänsyn till bredd i vilka grupper och frågor som adresseras
-   - Särskild uppmärksamhet på förslag från grupper som sällan kommer till tals
-
-4. **Återkoppling** — varje förslag får ett svar. Även de som inte går vidare just nu motiveras öppet, och förslagsställaren får veta varför och vad som skulle kunna förändras för att förslaget ska kunna prövas senare.
-
-**Väg 3: Samskapade piloter**
-
-Vissa av de mest angelägna frågorna ägs av ingen enskild aktör utan av hela lokalsamhället. I dessa fall initierar vi piloter genom gemensamma processer:
-
-- **Öppna utforskande forum** där medborgare, tjänstepersoner, föreningsliv och näringsliv tillsammans formulerar frågan innan svaret söks
-- **Medborgarpaneler** som under en begränsad tid fördjupar sig i en fråga och utformar en pilothypotes
-- **Ungdomsinitiativ** där unga människor själva formulerar vad de vill testa, med stöd men utan styrning från vuxna
-
-#### Principer för initiering, oavsett väg
-
-- **Ingen pilot initieras i hemlighet.** Även de tidigaste idéerna delas öppet.
-- **Ingen pilot är för liten för att synas.** Även ett lokalt, avgränsat test är en del av det gemensamma lärandet.
-- **Ingen grupp har monopol på initiativ.** Vi söker aktivt upp förslag från dem som sällan hörs.
-- **Varje initiativ är en inbjudan.** Att föreslå en pilot är att säga: "Jag tror att vi kan göra detta bättre." Den impulsen ska mötas med respekt, oavsett om den kommer från en expert, en förälder eller ett barn.
-
-#### Vad händer när initiativ krockar?
-
-Resurser är begränsade. Olika grupper har olika syn på vad som är viktigast. Detta är inte ett problem att lösa en gång för alla — det är demokratins grundvillkor.
-
-När prioriteringar krockar, tillämpar vi följande:
-
-1. **Transparens om spänningen.** Vi döljer inte att det finns motstridiga önskemål. Vi namnger dem öppet.
-2. **Samtal före beslut.** Innan prioritering sker, bjuds företrädare för olika perspektiv in att mötas och höra varandra.
-3. **Motiverade val.** När ett beslut fattas, förklaras öppet vilka hänsyn som vägde tyngst och varför.
-4. **Skuld för kommande cykler.** Den pilot som inte blir av nu kan bli av senare. Detta är inte ett tomt löfte — det är inbyggt i modellen genom att cykeln återkommer.
-
----
+Följande exempel är bevarade från v1.0 som historiska arbetsillustrationer. De är inte granskade eller godkända pilotplaner, evidensbelagda åtgärder eller beslut. De ska läsas mot det nya lärandekortet ovan och respektive nyare policyunderlag. Äldre löften, siffermål eller formuleringar om vad initiativet gör är inte faktiska åtaganden.
 
 ### Exempel på  policymoduler
 

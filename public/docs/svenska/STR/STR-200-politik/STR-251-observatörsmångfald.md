@@ -4,9 +4,9 @@
 ---
 **dokumentid:** STR-251  
 **titel:** Observatörsmångfald och samhällets förmåga att se sig självt  
-**version:** 0.1  
+**version:** 0.2
 **status:** Utkast för diskussion – förslag att pröva, inte färdig politik  
-**senast-uppdaterad:** 2026-08-10  
+**senast-uppdaterad:** 2026-12-01
 **ansvarig:** Björn Kenneth Holmström  
 **roll:** Grundare och teknisk samordnare, Fjärilspartiet  
 **relaterade-dokument:**
@@ -21,11 +21,11 @@
 
 ## Sammanfattning
 
-Det här dokumentet handlar om en egenskap hos samhället som ingen myndighet ansvarar för och som därför försvinner utan att någon beslutar om det: att de som iakttar verkligheten gör det på tillräckligt olika sätt.
+Det här dokumentet handlar om värdet av att de som iakttar verkligheten gör det på tillräckligt olika sätt. Det är en hypotes om sårbarhet, inte en kartläggning som visar att ingen befintlig aktör bär ansvaret.
 
 Poängen är enkel och obekväm. Ett systematiskt fel som delas av alla observatörer är osynligt inifrån. Det finns ingen avvikande observation att jämföra mot, och därför inget som kan avslöja felet. Ett samhälle kan ha utmärkt statistik, väl fungerande tillsyn och hög rapporteringsgrad, och ändå vara blint för exakt det som alla dess mätsystem missar på samma sätt.
 
-Detta är på väg att bli mer akut, inte mindre. Kommuner, myndigheter och utredare konvergerar mot samma konsultbolag, samma metoder och nu samma modellfamiljer. Varje enskilt steg är rationellt och sparar pengar. Sammantaget byter vi 290 delvis oberoende observationspunkter mot många kopior av samma öga.
+Risken kan öka om kommuner, myndigheter och utredare konvergerar mot samma leverantörer, metoder och modellfamiljer. Om och i vilken grad detta faktiskt sker behöver kartläggas. En gemensam metod kan också ha värde, exempelvis jämförbarhet; det avgörande är vilka fel och perspektiv som då delas.
 
 Vi föreslår att observatörsmångfald behandlas som en samhällsfunktion att skydda, ungefär som vi behandlar beredskap: dyr i vardagen, avgörande den dag den behövs, och omöjlig att bygga upp i efterhand.
 
@@ -35,7 +35,7 @@ Om tio mätningar av samma sak görs med samma metod, av personer med samma utbi
 
 Värdet i flera observatörer ligger i att deras fel går åt olika håll. Slumpmässiga fel jämnar ut sig; systematiska fel som skiljer sig åt mellan observatörer avslöjar varandra. Men fel som alla delar syns inte alls, oavsett hur många observatörerna är eller hur noggranna de är var för sig.
 
-Det ger en praktisk regel som går emot nästan all effektiviseringslogik i offentlig sektor: **när man ska spara på mätning ska man dra ned på upplösning, inte på antalet oberoende kanaler.** Det är bättre att två olika aktörer mäter grovt än att en aktör mäter fint.
+Det ger en praktisk regel som går emot nästan all effektiviseringslogik i offentlig sektor: **pröva värdet av oberoende kanaler innan de tas bort.** Två grova observationer kan vara bättre än en fin vid risk för gemensamma systematiska fel, men en tillräckligt precis och tillförlitlig kanal kan vara bättre i andra fall.
 
 ## 2. Vad vår loop-diagnos fångar – och var den passar sämre
 
@@ -53,7 +53,7 @@ Vår grundmodell beskriver problem som byggs upp tyst tills de blir kris, därf�
 
 **Oberoende före mängd.** Fler mätpunkter med samma metod är inte fler ögon.
 
-**Den som finansierar en granskning ska inte vara den som granskas.** Detta är den enskilt mest verkningsfulla regeln och den mest sällan tillämpade.
+**Granskningens oberoende ska skyddas.** Finansiering, tillsättning, uppdrag, tillgång till underlag och publiceringsrätt behöver granskas tillsammans; oberoende finansiering kan vara en väg, inte en garanti.
 
 **Redundans är försäkring, inte slöseri – och den kostar.** Vi säger båda delarna.
 
@@ -128,9 +128,9 @@ Mekanismerna drar delvis åt olika håll – några kostar pengar i ett läge d�
 
 ### Mekanism 6: Vi tillämpar det själva
 
-**Vad vi gör redan:** Politikutveckling där samma fråga körs genom flera AI-modeller som uttryckligen instrueras att vara oense, och där det är konvergensen *trots* instruerad oenighet som räknas som signal.
+**Vad som har prövats:** Grundarens AI-stödda dokumentarbete har använt flera modeller för kritik och jämförelse. Modellerna kan dela träningsmaterial, metoder, instruktioner och blinda fläckar. Samstämmighet, även efter adversariella instruktioner, är inte oberoende bekräftelse. Verifiera viktiga påståenden mot originalkällor och berörda människors erfarenheter; sök även fall där modellerna gemensamt har fel.
 
-**Vad vi lägger till:** Metoden dokumenteras öppet, inklusive fallen där modellerna var eniga och hade fel. Vi redovisar också vad det kostar, eftersom vår starkaste invändning mot mekanism 1 är priset och vi är den enda som kan visa vad priset faktiskt blir.
+**Vad vi vill lägga till:** Dokumentera modellernas roll, osäkerhet, källkontroll, fel och kostnader där det är relevant. En människa tar ansvar för texten. Fjärilspartiets egen erfarenhet visar inte kostnad eller nytta för offentlig förvaltning.
 
 ## 5. Två obekväma bedömningar
 
@@ -161,7 +161,7 @@ Det kriteriet är inte skarpt i varje enskilt fall, och det kommer att bli före
 
 **Hur stor den faktiska risken är.** Vi vet att korrelerade observationsfel är osynliga inifrån. Vi vet inte hur nära svensk förvaltning är den punkt där det spelar roll, och vi kan inte veta det, eftersom det är precis den sortens sak man inte ser.
 
-**Om modellerna faktiskt divergerar** på de uppgifter offentlig sektor använder dem till. Om de gör det sällan är mekanism 1 dyr och verkningslös i sin nuvarande form.
+**Om modellerna faktiskt divergerar** på de uppgifter offentlig sektor använder dem till. Om de gör det sällan kan mekanism 1 ha låg nytta, men frånvaro av divergens kan också bero på gemensamma fel. Jämför mot oberoende referensunderlag, inte enbart mot varandra.
 
 **Var gränsen går i 5.2.** Kriteriet om oberoende av utfallet är rimligt men inte skarpt, och det kommer att prövas hårt av den som vill använda principen i motsatt syfte.
 
@@ -169,7 +169,7 @@ Det kriteriet är inte skarpt i varje enskilt fall, och det kommer att bli före
 
 ## 8. Förhållande till övriga dokument
 
-STR-250 är policyankaret för demokrati och inflytande; det här dokumentet behandlar en förutsättning för att den adaptiva styrningen i STR-110 ska fungera alls – man kan inte lära av utfall man inte kan se. STR-218 behandlar vad som bevaras i kanalen uppåt; det här dokumentet behandlar om kanalerna är oberoende av varandra. STR-213 avsnitt 3.1 anger upptäckandeförmågan som en av tre förmågor och hänvisar hit för den svenska tillämpningen. STR-505 behandlar AI-styrning etiskt – maktkoncentration och rättigheter – och behöver kompletteras med den epistemiska frågan som mekanism 1 gäller.
+STR-250 är policyankaret för demokrati och inflytande; det här dokumentet behandlar en förutsättning för att den adaptiva styrningen i STR-110 ska fungera alls – man kan inte lära av utfall man inte kan se. STR-218 behandlar vad som bevaras i kanalen uppåt; det här dokumentet behandlar om kanalerna är oberoende av varandra. STR-213 v3.0 placerar observation i den större kedjan från upptäckt till legitim handling och lärande. STR-505 behandlar AI-styrning etiskt – maktkoncentration och rättigheter – och behöver kompletteras med den epistemiska frågan som mekanism 1 gäller.
 
 ---
 

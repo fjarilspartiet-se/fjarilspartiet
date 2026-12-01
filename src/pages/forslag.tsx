@@ -100,6 +100,9 @@ export default function SolutionsPage() {
                 Till översikten över politiska idéer →
               </Link>
             </p>
+            <p className="mt-3 text-base">
+              Nyare underlag: <Link href="/dokument?doc=str-237" className="underline">Framtidskommuner</Link> · <Link href="/dokument?doc=str-250" className="underline">Demokrati och inflytande</Link> · <Link href="/dokument?doc=str-213" className="underline">Styrningens evolution</Link>
+            </p>
           </div>
           <Tabs 
             tabs={TABS}

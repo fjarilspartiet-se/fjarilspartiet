@@ -2,8 +2,8 @@
 ---
 dokumentid: STR-240
 titel: GGF-integration översikt
-version: 1.0
-senast-uppdaterad: 2025-10-19
+version: 1.1
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och strategisk samordnare
 relaterade-dokument:
@@ -13,6 +13,9 @@ relaterade-dokument:
   - STR-239 # Samisk medbestämmande och BAZ
   - FALLSTUDIE-GGF-001 # Community Work Teams i praktiken
 ---
+
+> **Redaktionell läsanvisning (H8-D, 2026-12-01):** Texten dokumenterar en tidigare idé om svensk GGF-implementering. Fjärilspartiet är ett självständigt initiativ, inte en nationell gren med uppdrag att genomföra GGF. Ramverken kan inspirera och prövas ömsesidigt, inte överföras automatiskt. Tidslinjer, piloter och resultat i denna text är äldre förslag och scenarier, inte pågående verksamhet. Se STR-011 och STR-213.
+
 
 # GGF-integration översikt
 ## Hur Fjärilspartiets politik integreras med Global Governance Frameworks

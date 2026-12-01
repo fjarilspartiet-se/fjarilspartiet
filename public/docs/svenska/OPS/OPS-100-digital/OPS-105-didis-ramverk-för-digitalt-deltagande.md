@@ -2,9 +2,9 @@
 ---
 dokumentid: OPS-105
 titel: DidiS - ramverk för digitalt deltagande
-version: 2.0
+version: 2.1
 status: Utkast för diskussion – omarbetning efter strukturell granskning
-senast-uppdaterad: 2026-08-10
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och teknisk samordnare
 relaterade-dokument:
@@ -16,6 +16,9 @@ relaterade-dokument:
   - OPS-205 # Säkerhetsramverk
   - TAK-105 # Intern demokrati och hybridstyrning
 ---
+
+> **Redaktionell läsanvisning (H8-D, 2026-12-01):** DidiS är ett möjligt digitalt verktyg, inte ett styrelseskick eller en etablerad plattform. Läge B (mandat) innebär i första hand deliberativt underlag med tydligt beslutad koppling; lottning ger inte i sig rättslig beslutanderätt. Läge C förutsätter behörighet och separat prövning. STR-250 v0.2 skiljer mellan rådgivning, motiveringsplikt och möjliga rättsliga reformer. Sensorstatistik ska vara proportionerlig, skydda små grupper och inte kräva känsliga uppgifter för att kunna framföra kritik. Nationell legitimering behöver egna kanaler, inte aggregerade lokala röster. Icke-digitala vägar ska finnas.
+
 
 # DidiS – ramverk för digitalt deltagande
 ## Tre lägen, olika nivåer, olika tyngd
@@ -42,13 +45,13 @@ Version 2.0 delar DidiS i tre lägen med olika nivågränser och olika tyngd, oc
 
 **Nivåer:** alla, inklusive nationell och internationell. En sensor tål långa avstånd eftersom den inte gör anspråk på representativitet.
 
-**Krav i gränssnittet:** varje sensorvy ska visa vem som deltagit – åldersfördelning, upplåtelseform, geografisk spridning – bredvid resultatet, inte i en separat rapport. Ett resultat utan deltagarsammansättning ska inte gå att exportera.
+**Krav i gränssnittet:** när det är relevant och säkert redovisas deltagarsammansättning på aggregerad nivå och osäkerhet om urvalet. Okänd sammansättning ska framgå, inte blockera möjligheten att framföra kritik. Samla inte in mer personuppgifter än nödvändigt.
 
-### Läge B: mandat (slumpvis urval)
+### Läge B: deliberation och möjlig mandatkoppling (slumpvis urval)
 
-**Vad det är.** Lottade paneler och medborgarjuryer med bindande eller starkt vägande koppling till beslut, understödda av plattformen: material, tidsbokning, dokumentation, uppföljning.
+**Vad det är.** Lottade paneler och medborgarjuryer med tydlig, i första hand rådgivande koppling till beslut, understödda av plattformen: material, tidsbokning, dokumentation, uppföljning. Bindande befogenheter kräver separat legitimering och rättslig prövning.
 
-**Varför lottning.** Ett slumpmässigt urval som accepterar deltagande är den enda mekanism vi har som ger ett rimligt tvärsnitt av befolkningen. Det bindande inflytandet ska luta hit.
+**Varför lottning.** Ett väl genomfört slumpurval kan bredda deltagandet. Bortfall och utformning påverkar representativiteten; lottning ensam skapar inte mandat.
 
 **Nivåer:** kommunal och regional, undantagsvis nationell för avgränsade frågor. Ju större population, desto svårare att både få ett tvärsnitt och ge deltagarna tillräcklig tid att sätta sig in i frågan.
 
@@ -56,7 +59,7 @@ Version 2.0 delar DidiS i tre lägen med olika nivågränser och olika tyngd, oc
 
 ### Läge C: omröstning
 
-**Vad det är.** Bindande beslut genom röstning, med flera röstningsmetoder.
+**Vad det är.** Röstning som rådgivande underlag eller, endast där behörig beslutsordning medger det, bindande beslut.
 
 **Nivåer:** stadsdel och kommun. Vi föreslår inte nationella folkomröstningar via DidiS, och vi föreslår inte regionala annat än i avgränsade gränsfrågor.
 
@@ -66,7 +69,7 @@ Version 2.0 delar DidiS i tre lägen med olika nivågränser och olika tyngd, oc
 
 ## 2. Vad som utgår ur version 1.0
 
-**Global och nationell direktröstning.** DidiS lägger inte ut policyfrågor för omröstning över kommunnivå. Skälet är inte tekniskt: en preferens som färdas många sammanfattande led fram till beslutsnivån bär till slut ingen information om vad någon ville. Se STR-218 avsnitt 4 och STR-304 avsnitt 1. Referenser i STR-304 och STR-011 till global röstning via DidiS är borttagna i respektive dokument.
+**Global och nationell direktröstning.** DidiS lägger inte ut policyfrågor för omröstning över kommunnivå. Skälet är att DidiS inte i sig kan etablera demokratisk legitimitet eller behörighet; sammanfattningskedjor är dessutom en risk. Detta utesluter inte andra direkt legitimerade demokratiska processer på relevanta nivåer. Se STR-218 avsnitt 4 och STR-304 avsnitt 1. Referenser i STR-304 och STR-011 till global röstning via DidiS är borttagna i respektive dokument.
 
 **"Fas 3: nationell utrullning (18 månader)."** Ersatt av villkorade steg (avsnitt 7). Utrullning ska dessutom förstås som spridning av läge A och B till fler kommuner, inte som en flytt av läge C uppåt.
 

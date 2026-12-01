@@ -2,9 +2,9 @@
 ---
 dokumentid: STR-304
 titel: Globalt konstitutionellt ramverk och etisk styrning
-version: 2.0
+version: 2.1
 status: Utkast för diskussion – omarbetning efter strukturell granskning
-senast-uppdaterad: 2026-08-10
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och teknisk samordnare
 relaterade-dokument:
@@ -18,24 +18,27 @@ relaterade-dokument:
   - OPS-400 # Internationella samarbetsmekanismer
 ---
 
+> **Redaktionell läsanvisning (H8-D, 2026-12-01):** Globala funktioner behöver egna legitima former för representation, ansvar och prövning. Att undvika en global omröstningsapp eller långa kedjor av sammanfattade preferenser innebär inte att global samordning kan legitimeras utan berördas inflytande. Pröva avtal, regional samordning, standarder och befintliga institutioner före nya befogenheter; ange efterlevnad, resurser och skydd mot maktmissbruk. Se STR-213 och STR-218. Textens globala finansierings- och rättighetsförslag är inte gällande rätt.
+
+
 # Globalt konstitutionellt ramverk och etisk styrning
 ## Vad en global nivå kan bära – och vad den inte kan
 
 ### Sammanfattning
 
-Version 1.0 lovade direkt röstning om globala policyer för varje människa på jorden. Det löftet går inte att hålla, och inte av praktiska skäl som teknik eller resurser kan lösa. En preferens som ska färdas från en enskild människa till en planetär beslutsnivå passerar så många sammanfattande led att det som kommer fram inte längre bär information om vad någon faktiskt ville. Kanalen finns, men den transporterar brus.
+Version 1.0 lovade direkt röstning om globala policyer för varje människa på jorden. Ett sådant verktyg etablerar inte i sig representativitet, legitimitet eller behörighet. Upprepade sammanfattande led kan dessutom förlora betydelsefull variation; det är ett problem med en viss kanal, inte ett bevis för att alla former av global representation är omöjliga.
 
-Det betyder inte att en global nivå är meningslös. Det betyder att den har en annan uppgift än vi tidigare påstod. En global nivå kan förvalta gemensamma resurser, upprätthålla protokoll och miniminivåer, jämna ut resurser mellan rika och fattiga delar av världen, och observera tillståndet på planeten. Det är omfattande, omfördelande och radikalt nog. Det är bara inte representation av enskilda medborgares vilja.
+Det betyder inte att en global nivå är meningslös. Det betyder att den har en annan uppgift än vi tidigare påstod. En global nivå kan förvalta gemensamma resurser, upprätthålla protokoll och miniminivåer, jämna ut resurser mellan rika och fattiga delar av världen, och observera tillståndet på planeten. Det är omfattande, omfördelande och radikalt nog. Dessa funktioner är inte i sig representation av människors vilja, men behöver legitimt inflytande och ansvarsutkrävande.
 
 Den här versionen byter ut representationslöftet mot de fyra funktionerna, ärver den försonade subsidiaritetsprincipen från STR-250, och lägger till ett avsnitt om det vi inte har löst: vem som ska verkställa ett globalt ramverk och varför de skulle vilja det.
 
-## 1. Tes: koordination, inte representation
+## 1. Tes: avgränsad koordination med egen legitimitet
 
-Ju längre från människorna ett beslut fattas, desto mindre kan det handla om att representera deras preferenser och desto mer måste det handla om att sätta ramar som alla vinner på att alla följer.
+Ju större räckvidd ett beslut har, desto viktigare att avgränsa vad som behöver beslutas gemensamt och ge berörda legitimt inflytande på den nivå där ansvaret ligger. Gemensamma ramar kan också innebära verkliga fördelningskonflikter.
 
-Detta är inte en reträtt från demokrati. Det är en fördelning av arbetet. Bindande inflytande över hur människor lever hör hemma nära dem, där kanalen är kort nog att bära verklig information om vad de vill. Den globala nivån gör det som ingen lokal nivå kan göra ensam – och den gör det bäst om den inte samtidigt låtsas vara en världsriksdag.
+Detta är en fördelning av uppgifter, inte ett avståndsbaserat undantag från demokrati. Beslut nära människor är en utgångspunkt när kapacitet, rättigheter och konsekvenser medger det. För globala åtaganden återstår frågan om vilken kombination av representation, avtal, deltagande och granskning som kan bära legitimitet.
 
-Ett globalt organ som påstår sig representera mänsklighetens vilja gör två saker på en gång: det kan inte leverera vad det lovar, och det använder löftet som legitimitet för beslut som i praktiken fattas av ett fåtal. Det är den kombinationen som gjort människor med rätta misstänksamma mot global styrning, och den misstänksamheten möter vi bäst genom att sluta göra påståendet.
+Ett globalt organ får inte tillskriva sig mandat bara genom att påstå sig representera mänskligheten. Legitimitet och verkställighet måste visas i den faktiska institutionella ordningen; hur detta kan ske är en öppen fråga.
 
 ## 2. Vad vi tagit bort ur version 1.0
 
@@ -75,13 +78,13 @@ Listan är avsiktligt kortare än i version 1.0. Ett globalt ramverk som gör f�
 
 **Observation.** Att veta hur det faktiskt står till med planeten, med spridningen bevarad. Ett globalt system som bara känner till medelvärden kan inte se den region där något håller på att kollapsa. Kravet på bevarad spridning från STR-218 gäller med särskild kraft här, eftersom kedjan är som längst.
 
-Ingen av dessa funktioner kräver att den globala nivån vet vad enskilda människor vill. Alla fyra kräver att den vet hur det står till – vilket är en annan sorts information, med andra krav.
+Alla fyra behöver tillförlitliga observationer om tillståndet. De normativa valen av ramar, finansiering och fördelning behöver dessutom legitimt politiskt mandat och inflytande från berörda.
 
 ## 5. Subsidiaritet i global form
 
 Vi ärver den försonade principen från STR-250 och tillämpar den uppåt.
 
-Beslut fattas så nära människorna som möjligt, men inte längre ner än den nivån har **räckvidd och kapacitet**. Räckvidd betyder att nivån bär konsekvenserna av sitt beslut. En nation som släpper ut i atmosfären fattar ett beslut vars konsekvenser bärs av människor som inte röstar i den nationen – det är per definition ett beslut utan räckvidd, och att flytta det uppåt är inte ett brott mot suveräniteten utan en tillämpning av subsidiariteten.
+Beslut fattas så nära människorna som möjligt, men inte längre ner än den nivån har **räckvidd och kapacitet**. Räckvidd betyder att nivån bär konsekvenserna av sitt beslut. En nation som släpper ut i atmosfären fattar ett beslut vars konsekvenser bärs av människor som inte röstar i den nationen – det visar ett behov av att pröva gemensam samordning. Välj minsta tillräckliga åtagande med legitim behörighet, inte automatisk överföring av makt.
 
 Formulerat som i STR-250: **maximalt utrymme att avgöra *hur* gemensamma åtaganden uppfylls, minimalt utrymme att avvika från *vilket* ansvar som bärs.**
 
@@ -145,7 +148,7 @@ Praktiskt betyder det att vi inte vill se ett globalt ramverk införas snabbt ge
 
 Ett globalt observationssystem som bygger på en gemensam infrastruktur – en modellfamilj, ett mätprotokoll, ett dataflöde – har inte många ögon utan många kopior av samma öga. Systematiska fel som delas av alla mätpunkter är osynliga från insidan, eftersom det inte finns någon avvikande observation att jämföra mot. På global nivå är det särskilt farligt, eftersom det inte finns någon utanförliggande nivå som kan upptäcka felet.
 
-Vi ställer därför tre krav på global observation: att mätningar av samma sak görs av minst två av varandra oberoende system, att lokalt och traditionellt förvaltarskap räknas som en egen observationskanal och inte som lokalfärg, och att den som finansierar en mätning inte är den som utvärderas av den.
+Vid höga risker bör global observation ha oberoende kompletterande kanaler, inklusive lokal och traditionell förvaltarkunskap där berörda vill bidra. Skydda granskningsoberoende i finansiering, uppdrag och publicering. Dimensionera redundans efter risk och faktisk kostnad, inte ett generellt antal mätningar (STR-251 v0.2).
 
 Detta är också ett skäl att motstå frestelsen att harmonisera all global miljöövervakning till ett enda system, hur mycket effektivare det än vore.
 
@@ -181,9 +184,9 @@ Version 1.0:s beskrivning av parallella globala demokratiska strukturer som "eta
 
 ## 15. Förhållande till övriga dokument
 
-STR-250 bär subsidiaritetsprincipen; avsnitt 5 är dess globala tillämpning. STR-218 bär kanaluppdelningen; avsnitt 1 och 4 är dess globala konsekvens. STR-213 bär övergångsteorin; avsnitt 12 följer dess villkorade logik.
+STR-218 bär den funktionella subsidiaritetsprincipen; avsnitt 5 behandlar dess globala tillämpning. STR-250 behandlar demokratisk legitimitet. STR-218 bär kanaluppdelningen; avsnitt 1 och 4 är dess globala konsekvens. STR-213 bär övergångsteorin; avsnitt 12 följer dess villkorade logik.
 
-STR-301, STR-303, STR-305 och STR-306 behöver samma omarbetning. STR-306 innehåller globala ekonomiska demokratiråd med representationsanspråk som faller under avsnitt 1, och STR-011 innehåller formuleringen att varje individ har en röst i globalt beslutsfattande, som bör strykas.
+STR-301, STR-303, STR-305 och STR-306 behöver samma omarbetning. STR-306:s globala ekonomiska demokratiråd behöver egen prövning av mandat, representation och ansvar. STR-011 v3.1 är den nyare internationella orienteringen; konkreta institutioner är öppna frågor.
 
 ---
 

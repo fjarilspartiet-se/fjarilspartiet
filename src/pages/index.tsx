@@ -43,7 +43,7 @@ export default function Home() {
     <Section title="Vad kan idéerna innebära i praktiken?">
       <div className="fp-grid fp-grid-three">
         <TopicCard title="Grundtrygghet" href="/det-har-star-vi-for#grundtrygghet" linkLabel="Ekonomisk frihet"><p>Hur skulle ett tryggare ekonomiskt golv kunna ge större frihet att arbeta, skapa, vårda andra och vila?</p></TopicCard>
-        <TopicCard title="Framtidskommuner" href="/forslag?tab=framtidskommuner" linkLabel="Läs det fördjupade förslaget"><p id="framtidskommun">Kan lokala försök ge nya lärdomar när rätt mandat, resurser och skydd finns på plats? Idén är inte ett pågående pilotprogram.</p></TopicCard>
+        <TopicCard title="Framtidskommuner" href="/dokument?doc=str-237" linkLabel="Läs det nya idéunderlaget"><p id="framtidskommun">Kan lokala försök ge nya lärdomar när rätt mandat, resurser och skydd finns på plats? Idén är inte ett pågående pilotprogram.</p></TopicCard>
         <TopicCard title="Vård, skola och natur" href="/det-har-star-vi-for" linkLabel="Alla politikområden"><p>Vad kan förbättras, vad måste bevaras, och vilka intressen och behov behöver vägas samman?</p></TopicCard>
       </div>
     </Section>

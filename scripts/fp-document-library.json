@@ -154,7 +154,10 @@
     "STR-104",
     "STR-206",
     "STR-207",
+    "STR-213",
     "STR-110",
+    "STR-218",
+    "STR-237",
     "STR-245",
     "STR-250",
     "STR-251"
@@ -207,7 +210,8 @@
       "knowledgeStatus": "Vision och normativa förslag; inte prognos eller genomförandebeslut"
     },
     "STR-011": {
-      "function": "Filosofi och vision"
+      "function": "Filosofi och vision",
+      "note": "Internationell vision, inte beslutad eller pågående verksamhet. Den nya övergripande styrningsarkitekturen (STR-213) utgår från minsta tillräckliga samordning, legitimt mandat, skydd och faktisk verkställighet. GGF och andra ramverk är självständiga inspirations- och prövningskällor."
     },
     "STR-102": {
       "function": "Utforskande filosofi",
@@ -275,22 +279,33 @@
       "knowledgeStatus": "Vision och normativa förslag; inte prognos eller genomförandebeslut"
     },
     "STR-110": {
-      "function": "Styrningsramverk och metod"
+      "function": "Adaptiv lärandemetod",
+      "knowledgeStatus": "Normativt ramverk och prövbara hypoteser; inte validerad styrmodell",
+      "note": "Omarbetat i H8-D. Diskussionsunderlag, inte antagen politik. Tidigare version bevarad i revisionspaket och Git-historik."
     },
     "STR-213": {
-      "function": "Styrningsramverk och metod"
+      "function": "Övergripande styrningsarkitektur",
+      "knowledgeStatus": "Normativt ramverk och prövbara hypoteser; inte validerad styrmodell",
+      "note": "Omarbetat i H8-D. Diskussionsunderlag, inte antagen politik. Tidigare version bevarad i revisionspaket och Git-historik."
     },
     "STR-218": {
-      "function": "Styrningsramverk och metod"
+      "function": "Styrningsramverk och metod",
+      "note": "H8-D: kanaluppdelningen bevaras; funktionell subsidiaritet, direkt legitimering på relevant nivå och riskanpassad rapportering förtydligas. Tidigare generella sakpåståenden och exempel i texten behöver egen verifiering. Se STR-213 och STR-250.",
+      "knowledgeStatus": "Idéunderlag och hypoteser; inte verifierat i sin helhet"
     },
     "STR-251": {
-      "function": "Styrningsramverk och metod"
+      "function": "Styrningsramverk och metod",
+      "note": "H8-D: observatörsmångfald som riskanpassad försäkring, inte generellt dubbleringskrav. Mekanismerna är hypoteser; använd befintliga motvikter först. Samstämmiga AI-svar är inte oberoende evidens.",
+      "knowledgeStatus": "Idéunderlag och hypoteser; inte verifierat i sin helhet"
     },
     "OPS-105": {
-      "function": "Styrningsramverk och metod"
+      "function": "Styrningsramverk och metod",
+      "note": "DidiS är ett möjligt digitalt verktyg, inte ett styrelseskick eller en etablerad plattform. Läge B (mandat) innebär i första hand deliberativt underlag med tydligt beslutad koppling; lottning ger inte i sig rättslig beslutanderätt. Läge C förutsätter behörighet och separat prövning. STR-250 v0.2 skiljer mellan rådgivning, motiveringsplikt och möjliga rättsliga reformer. Sensorstatistik ska vara proportionerlig, skydda små grupper och inte kräva känsliga uppgifter för att kunna framföra kritik. Nationell legitimering behöver egna kanaler, inte aggregerade lokala röster. Icke-digitala vägar ska finnas.",
+      "knowledgeStatus": "Verktygsidé och öppna designfrågor; inte implementerat eller validerat"
     },
     "OPS-209": {
-      "function": "Styrningsramverk och metod"
+      "function": "Styrningsramverk och metod",
+      "note": "Den äldre arbetsmallen är ett möjligt stöd, inte en obligatorisk process eller pågående verksamhet. STR-110 v2.0 ersätter antagandet att varje reform måste gå genom en pilot; använd dess kort när osäkerhet och risk motiverar det. STR-213 och STR-250 anger mandat, ansvar och prövning."
     },
     "STR-242": {
       "function": "Policyankare"
@@ -317,7 +332,9 @@
       "function": "Policyankare"
     },
     "STR-250": {
-      "function": "Policyankare"
+      "function": "Demokratiskt policyankare",
+      "knowledgeStatus": "Normativt ramverk och prövbara hypoteser; inte validerad styrmodell",
+      "note": "Omarbetat i H8-D. Diskussionsunderlag, inte antagen politik. Tidigare version bevarad i revisionspaket och Git-historik."
     },
     "GUIDE-101": {
       "editorialStatus": "historiskt",
@@ -349,6 +366,27 @@
         "STR-101",
         "STR-206"
       ]
+    },
+    "STR-237": {
+      "function": "Lokala och regionala utvecklingsvägar",
+      "knowledgeStatus": "Normativt ramverk och prövbara hypoteser; inte validerad styrmodell",
+      "note": "Omarbetat i H8-D. Diskussionsunderlag, inte antagen politik. Tidigare version bevarad i revisionspaket och Git-historik."
+    },
+    "STR-236": {
+      "note": "Bioregional samverkan är en möjlig väg, inte en förutbestämd ny förvaltningsindelning. Börja med den konkreta ekologiska funktionen, befintliga aktörer och minsta tillräckliga samordning. BAZ:s siffermål, institutioner och geografier är äldre förslag som behöver egen utredning. Se STR-218 och STR-237."
+    },
+    "STR-239": {
+      "note": "Samiska rättigheter och självbestämmande har en egen grund och får inte villkoras av BAZ eller Fjärilspartiets modell. Territorier, representation, befogenheter och ekonomiska förslag i den äldre texten är inte överenskomna lösningar. Berörda samiska människor och institutioner behöver själva medverka i att definiera problem och lösningar; respektera intern mångfald och rättigheter. Rättsliga hänvisningar behöver verifieras separat. Se STR-218 och STR-237."
+    },
+    "STR-240": {
+      "note": "Texten dokumenterar en tidigare idé om svensk GGF-implementering. Fjärilspartiet är ett självständigt initiativ, inte en nationell gren med uppdrag att genomföra GGF. Ramverken kan inspirera och prövas ömsesidigt, inte överföras automatiskt. Tidslinjer, piloter och resultat i denna text är äldre förslag och scenarier, inte pågående verksamhet. Se STR-011 och STR-213."
+    },
+    "STR-304": {
+      "note": "Globala funktioner behöver egna legitima former för representation, ansvar och prövning. Att undvika en global omröstningsapp eller långa kedjor av sammanfattade preferenser innebär inte att global samordning kan legitimeras utan berördas inflytande. Pröva avtal, regional samordning, standarder och befintliga institutioner före nya befogenheter; ange efterlevnad, resurser och skydd mot maktmissbruk. Se STR-213 och STR-218. Textens globala finansierings- och rättighetsförslag är inte gällande rätt.",
+      "knowledgeStatus": "Normativt ramverk och öppna institutionella frågor; inte validerat"
+    },
+    "STR-210": {
+      "note": "Barn och ungas perspektiv har ett värde här och nu; deltagandeformer ska vara frivilliga, åldersanpassade och skydda integritet. Att lyssna på barn innebär inte automatiskt att en viss panel, röstregel eller digital identitet får beslutanderätt. Se STR-250. Tidigare mekanismer och juridiska förslag behöver separat prövning."
     }
   }
 }

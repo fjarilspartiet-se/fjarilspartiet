@@ -2,9 +2,9 @@
 ---
 dokumentid: STR-011
 titel: Internationell integration och global samverkan
-version: 3.0
+version: 3.1
 status: Utkast för diskussion – omarbetning efter strukturell granskning
-senast-uppdaterad: 2026-08-10
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och teknisk samordnare
 ersätter: STR-010 (utgår)
@@ -15,6 +15,9 @@ relaterade-dokument:
   - STR-001 # Långsiktig vision och transformativa mål
   - STR-250 # Adaptiv demokrati- och inflytandepolitik (subsidiaritetsprincipen)
 ---
+
+> **Redaktionell läsanvisning (H8-D, 2026-12-01):** Internationell vision, inte beslutad eller pågående verksamhet. Den nya övergripande styrningsarkitekturen (STR-213) utgår från minsta tillräckliga samordning, legitimt mandat, skydd och faktisk verkställighet. GGF och andra ramverk är självständiga inspirations- och prövningskällor.
+
 
 # Internationell integration och global samverkan
 ## Vad vi vill, och vad vi inte påstår oss veta

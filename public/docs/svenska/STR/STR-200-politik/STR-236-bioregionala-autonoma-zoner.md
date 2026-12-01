@@ -2,8 +2,8 @@
 ---
 dokumentid: STR-236
 titel: Bioregionala autonoma zoner - lokal resiliens och ekologisk integration
-version: 1.0
-senast-uppdaterad: 2025-10-19
+version: 1.1
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och strategisk samordnare
 relaterade-dokument:
@@ -14,6 +14,9 @@ relaterade-dokument:
   - FALLSTUDIE-GGF-001 # Community Work Teams i praktiken
   - STR-203 # AUBI
 ---
+
+> **Redaktionell läsanvisning (H8-D, 2026-12-01):** Bioregional samverkan är en möjlig väg, inte en förutbestämd ny förvaltningsindelning. Börja med den konkreta ekologiska funktionen, befintliga aktörer och minsta tillräckliga samordning. BAZ:s siffermål, institutioner och geografier är äldre förslag som behöver egen utredning. Se STR-218 och STR-237.
+
 
 # Bioregionala autonoma zoner (BAZ)
 ## Ekologiskt grundad lokal autonomi och resiliens
