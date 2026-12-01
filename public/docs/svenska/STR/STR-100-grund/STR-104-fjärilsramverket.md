@@ -1,246 +1,45 @@
 # STR-104
 ---
 dokumentid: STR-104
-titel: Fjärilsramverket
-version: 1.0
-senast-uppdaterad: 2024-10-29
+titel: Fjärilsramverket – metamorfos och korspollinering
+version: 2.0
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och teknisk samordnare
+roll: Initiativets grundare
+status: Utkast för diskussion – H8-C, ej antagen partipolitik
 relaterade-dokument:
-  - STR-101 # Partigrund
-  - STR-105 # Bortom symboler
-  - STR-106 # Vanliga frågor om bortom symboler
-  - OPS-204 # Symbolriktlinjer
-  - OPS-202 # Kommunikationsstrategi
+  - STR-101 # Förslag till gemensam grund
+  - STR-103 # Etisk orientering
+  - STR-105 # Äldre symbolutforskning
+  - STR-106 # Äldre frågor om symboler
 ---
 
 # Fjärilsramverket
-## En levande symbol för politisk evolution, enighet och systemisk förändring
 
-### Kärnsymbolik
+En fjäril är inte en blomma som försöker bli störst på ängen. Den rör sig mellan blommorna och bidrar till deras blomstring. Den är också själv beroende av ängen. Det är en bild av vad Fjärilspartiet skulle kunna vara: ett initiativ som bär idéer mellan människor, traditioner och samhällsområden, men också förändras genom mötena.
 
-#### Dubbel metamorfisk betydelse
-1. **Förvandlingsmetaforen**
-   - Partiets egen utveckling genom stadier
-   - Samhällets transformation
-   - Personlig och kollektiv utveckling
-   - Evolutionär förändring
+## Metamorfos
 
-2. **Fjärilseffekten**
-   - Små förändringar kan ha stora systemiska effekter
-   - Medvetna handlingars transformativa potential
-   - Sammankoppling mellan lokalt och globalt
-   - Ansvarsfull systemförändring
+Förvandling är inte alltid tillväxt. Den kan innebära att något tar form, att det gamla får upplösas, att det fungerande bevaras eller att något finner en annan väg än den som från början var tänkt. Fjärilen påminner om att former inte behöver vara eviga för att det de möjliggör ska ha värde.
 
-#### Ängsmetaforen
-- Den svenska politiska landskapet som en mångfaldig äng
-- Varje parti som en unik blomma med sitt eget värde
-- Fjärilspartiet som en fjäril som möjliggör korspollinering
-- Betoning på ömsesidigt beroende och gemensamt blomstrande
+I äldre dokument beskrevs ägg, larv, puppa och fjäril som organisatoriska utvecklingsstadier. Bilderna får finnas kvar som metaforer, inte som en tidtabell eller rangordning av människor och organisationer. Fröstadiet betecknar här det verkliga nuläget: ett initiativ med en aktiv grundare och ännu öppna möjligheter. Den framtida formen är inte förprogrammerad i ett färdigt politiskt DNA. Om människor tillkommer får de faktiskt forma vad som växer fram.
 
-#### Evolutionsstadier
-1. **Äggstadiet** (Bildande)
-   - Litet men fullt av potential
-   - Skyddat av noggrann planering
-   - Innehåller komplett DNA för framtida tillväxt
-   - Grund för värderingar och principer
+## Korspollinering
 
-2. **Larvstadiet** (Tidigt uppvaknande)
-   - Aktiv tillväxt och utveckling
-   - Konsumerar och bearbetar idéer
-   - Bygger styrka genom lärande
-   - Förbereder sig för transformation
+Varje politisk tradition kan bära insikter som är värda att lyssna till. Det betyder inte att alla ståndpunkter är lika välgrundade eller att alla mål går att förena. Att lära av andra innebär också att kunna säga emot och att själv bli motsagd.
 
-3. **Puppstadiet** (Transformation)
-   - Period av intensiv omorganisering
-   - Intern utveckling
-   - Skyddat utrymme för förändring
-   - Framväxt av nya strukturer
+Om en god idé får liv genom en kommun, en förening, ett annat parti eller en enskild människa har den inte misslyckats för att Fjärilspartiets namn inte står på den. Samarbete ska heller inte förutsätta att andra aktörer underordnar sig vår vision. Forskning, civilsamhälle och politisk viljebildning behöver olika former av självständighet.
 
-4. **Fjärilsstadiet** (Mogen form)
-   - Fullständig förverkligande av potential
-   - Aktiv korspollinering av idéer
-   - Möjliggör blomstring av hela ekosystemet
-   - Fortsatt anpassning och utveckling
+## Fjärilseffekten och ansvarsfull förändring
 
-### Praktisk implementering
+Små handlingar kan ibland bidra till stora följder. I komplexa system kan effekter förstärkas, dämpas, fördröjas eller ändra riktning. Fjärilseffekten är en påminnelse om känslighet och osäkerhet, inte ett löfte om att varje liten god handling ger stora positiva resultat.
 
-#### Visuell representation
-- Enkel, igenkännbar fjärilsdesign
-- Färger som reflekterar svensk natur
-- Valfritt: Inkludera stadieindikatorer
-- Anpassningsbart för olika sammanhang
+Vi kan börja skapa små oaser av framtiden där det är möjligt: odling, reparation, samtal, kunskapsutbyte, omsorg. Samtidigt kan det behövas gemensam politisk makt, samordning i stor skala och försvar av rättigheter. Subtilitet är en möjlighet, inte ett krav att undvika konflikt eller beslutsam handling.
 
-#### Användningsriktlinjer
-- Betoning på den kompletta livscykeln
-- Erkännande av nuvarande stadium
-- Flexibilitet för evolution
-- Balans mellan enkelhet och mening
+## En symbol som får leva
 
-#### Kommunikationsapplikationer
-- Utbildningsmaterial som förklarar stadier
-- Framstegsindikatorer i dokument
-- Webbsida och digital närvaro
-- Officiell kommunikation
+Den befintliga fjärilen kan vara igenkännbar utan att vara orörlig eller helig. Uttrycket får förändras när det tjänar sitt syfte; det behöver inte förändras bara för att bevisa utveckling. Logotyp, namn och framtida organisationsform kan bli frågor för gemensamt medskapande. Ingen viss valsedelssymbol, rotationsordning eller formell beslutsprocess är etablerad genom detta dokument.
 
-### Symbolisk betydelse
+Måttet på vår framgång är inte hur stor fjärilen blir, utan vad den och andra kan bidra till på den gemensamma ängen.
 
-#### Politisk evolution
-- Rörelse bortom traditionella partier
-- Kontinuerlig transformation
-- Anpassning till nya utmaningar
-- Tillväxt genom stadier
-
-#### Enighet genom mångfald
-- Korspollinering av idéer
-- Respekt för olika perspektiv
-- Ömsesidig nytta och tillväxt
-- Ekosystemtänkande
-
-### Systemisk Påverkan
-
-#### Påverkanskedjor
-- Kartläggning av potentiella spridningsvägar
-- Förståelse för systemiska återkopplingar
-- Identifiering av förstärkande faktorer
-- Medvetenhet om oväntade konsekvenser
-
-#### Ansvarsfull förändring
-- Etisk bedömning av potentiella effekter
-- Förebyggande av negativa konsekvenser
-- Främjande av positiva återkopplingar
-- Långsiktig konsekvensanalys
-
-#### Strategisk intervention
-- Identifiering av systemiska hävstångspunkter
-- Medveten design av interventioner
-- Övervakning av spridningseffekter
-- Förstärkning av positiva förändringskedjor
-
-### Strategisk anslutning
-
-#### Med partiets värderingar
-- Systemtänkande och medvetenhet om sammankopplingar
-- Evolutionärt tillvägagångssätt med förståelse för spridningseffekter
-- Inkluderande deltagande som katalysator för förändring
-- Ekologisk medvetenhet och systemisk hållbarhet
-- Transformativ förändring genom medvetna interventioner
-
-#### Med partiets mål
-- Politisk transformation genom strategiska "vingslag"
-- Brobyggande som skapar positiva återkopplingseffekter
-- Miljöansvar med förståelse för systemiska konsekvenser
-- Social utveckling genom förstärkande nätverk
-- Demokratisk innovation som sprider sig organiskt
-
-### Implementeringstidslinje
-
-#### Initial fas
-- Utveckla grundläggande fjärilsdesign med systemisk symbolik
-- Skapa stadieindikatorer som visar påverkanspotential
-- Förbered utbildningsmaterial om systemförändring
-- Börja använda i kommunikation med betoning på spridningseffekter
-
-#### Tillväxtfas
-- Förfina visuella element för att illustrera systemisk påverkan
-- Utöka metaforanvändningen med konkreta exempel på fjärilseffekter
-- Samla in feedback om spridning och påverkan
-- Anpassa efter observerade systemeffekter
-
-### Användningsriktlinjer
-
-#### Att göra
-- Använd metaforen för att förklara både förändring och påverkan
-- Betona den evolutionära naturen och systemiska effekter
-- Visa respekt för alla partier som delar av ett större ekosystem
-- Lyfta fram sammankopplingar och återkopplingseffekter
-
-#### Att undvika
-- Undvik att hävda överlägsenhet i systemförståelse
-- Undvik stelbenta tolkningar av påverkanskedjor
-- Använd inte symbolen för mycket utan fokusera på effekter
-- Minimera inte andras roller i det systemiska samspelet
-
-### Utbildningskomponenter
-
-#### För medlemmar
-- Fullständig förklaring av metaforen och systemdynamik
-- Träning i stadieigenkänning och påverkansanalys
-- Användningsriktlinjer med systemiskt perspektiv
-- Kommunikationsråd för att förmedla spridningseffekter
-
-#### För allmänheten
-- Enkla, tydliga förklaringar av systemisk förändring
-- Visuella demonstrationer av fjärilseffekter
-- Relaterbara exempel på positiv systemförändring
-- Interaktiva element som visar påverkanskedjor
-
-### Framtida utveckling
-
-#### Anpassningsförmåga
-- Symbolen kan utvecklas i takt med systemförståelse
-- Metaforen kan expandera för att omfatta nya insikter
-- Nya tolkningar välkomna
-- Kontinuerlig förfining baserad på observerade resultat
-
-#### Tillväxtpotential
-- Ytterligare symboliska lager
-- Fördjupning av mening
-- Nya tillämpningar
-- Förbättrad förståelse
-
-### Praktiska tillämpningar
-
-#### Internt användande
-- Dokumenthuvuden med systemiska indikatorer
-- Framstegsspårning av spridningseffekter
-- Stadieindikatorer med påverkansanalys
-- Mötesmaterial som betonar systemtänkande
-
-#### Extern kommunikation
-- Webbdesign som illustrerar systemiska kopplingar
-- Sociala medier med spridningsexempel
-- Kampanjmaterial som visar påverkanskedjor
-- Offentliga presentationer om systemisk förändring
-
-### Kulturell integration
-
-#### Svensk kontext
-- Koppling till naturen som sammanlänkat system
-- Miljömedvetenhet genom systemförståelse
-- Samverkanskultur som förstärkande nätverk
-- Innovationshistoria som exempel på fjärilseffekter
-
-#### Global relevans
-- Universell symbolik
-- Tvärkulturell förståelse
-- Internationell tillämpning
-- Brobyggande över skillnader
-
-### Implementeringsstöd
-
-#### Resurser
-- Designriktlinjer med systemiskt perspektiv
-- Användarmanualer för påverkansanalys
-- Utbildningsmaterial om systemförändring
-- Kommunikationsverktyg för spridningseffekter
-
-#### Stödsystem
-- Designhjälp med fokus på systemisk symbolik
-- Användarvägledning i påverkansanalys
-- Svar på frågor om systemeffekter
-- Feedbackinsamling om observerade förändringar
-
-### Mätning och utvärdering
-
-#### Systemisk påverkansmätning
-- Spårning av direkta och indirekta effekter
-- Kartläggning av spridningsmönster
-- Analys av återkopplingseffekter
-- Dokumentation av oväntade resultat
-
-#### Lärandeprocess
-- Systematisk insamling av erfarenheter
-- Identifiering av framgångsrika interventioner
-- Analys av förstärkande faktorer
-- Kontinuerlig utveckling av påverkansstrategier
+*Hjälper Sverige att blomstra.*

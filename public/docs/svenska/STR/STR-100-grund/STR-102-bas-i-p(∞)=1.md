@@ -2,10 +2,12 @@
 ---
 dokumentid: STR-102
 titel: Bas i p(∞)=1
-version: 1.0
-senast-uppdaterad: 2024-10-29
+version: 1.1
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och teknisk samordnare
+status: Äldre idéunderlag – läs med redaktionell notis H8-C
+omfattning: Redaktionell läsanvisning H8-C; ursprunglig brödtext bevarad
 relaterade-dokument:
   - STR-100 # Inledande skiss av grundläggande ramverk
   - STR-101 # Partigrund
@@ -13,6 +15,8 @@ relaterade-dokument:
   - STR-206 # Meningsfull tillvaro som social rättighet
   - STR-302 # Mening och meningsfullhet som universell rättighet
 ---
+
+> **Redaktionell läsanvisning (2026-12-01):** Filosofisk inspirationskälla från 2024. Uttrycket p(∞)=1 och de metafysiska resonemangen är inte etablerade matematiska eller naturvetenskapliga resultat. De kan inspirera till frågor om enhet, mångfald och anpassning men är inte nödvändiga premisser för politiken. Ingen deltagare behöver dela dessa antaganden. Se STR-101 och STR-207 för förslaget till gemensam grund.
 
 Artikeln *p(∞)=1* [https://bjornkennethholmstrom.wordpress.com/2024/10/20/what-if-the-probability-of-infinity-equals-one/] presenterar några fascinerande filosofiska perspektiv som kan informera en balanserad politisk strategi med fokus på övergång! Här är en syntes av hur dessa idéer kan komplettera den politiska ramen för Fjärilspartiet:
 

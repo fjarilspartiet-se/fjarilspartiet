@@ -2,10 +2,12 @@
 ---
 dokumentid: STR-307
 titel: Vetenskaplig-spirituell integration för mänsklig utveckling
-version: 1.0
-senast-uppdaterad: 2024-12-15
+version: 1.1
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och strategisk samordnare
+status: Äldre idéunderlag – läs med redaktionell notis H8-C
+omfattning: Redaktionell läsanvisning H8-C; ursprunglig brödtext bevarad
 relaterade-dokument:
   - STR-215 # Mystik och kontemplation ramverk
   - STR-216 # Enteogener och psykedelisk forskning
@@ -15,6 +17,8 @@ relaterade-dokument:
   - STR-206 # Individuell autonomi och personlig utveckling som social rättighet
   - TAK-304 # Psykisk hälsa och välbefinnande
 ---
+
+> **Redaktionell läsanvisning (2026-12-01):** Utforskande filosofiskt och forskningspolitiskt material från 2024. Antaganden om p(∞)=1, oändlig intelligens och medvetandets natur är spekulativa, inte etablerade vetenskapliga resultat eller gemensam politisk grund. Hänvisningar till matematiska resultat, inklusive Gödel, bevisar inte metafysiska slutsatser. Textens forsknings-, utbildnings-, vård- och teknikförslag är inte evidensgranskade i sin helhet och ska inte läsas som vårdrekommendationer. Frivillighet, samtycke, integritet, professionell bedömning och relevant säkerhets- och evidensprövning krävs. STR-101 och STR-207 uttrycker den nyare, metafysiskt pluralistiska orienteringen.
 
 # Vetenskaplig-spirituell integration för mänsklig utveckling
 ## Ett holistiskt ramverk för medvetandets evolution och samhällelig transformation

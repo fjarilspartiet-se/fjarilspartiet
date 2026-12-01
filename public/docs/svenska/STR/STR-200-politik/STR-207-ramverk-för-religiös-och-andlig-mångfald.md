@@ -1,212 +1,45 @@
 # STR-207
 ---
 dokumentid: STR-207
-titel: Ramverk för religiös och andlig mångfald
-version: 1.0
-senast-uppdaterad: 2024-10-29
+titel: Existentiell öppenhet och religiös, andlig och metafysisk mångfald
+version: 2.0
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och teknisk samordnare
+roll: Initiativets grundare
+status: Utkast för diskussion – H8-C, ej antagen partipolitik
 relaterade-dokument:
-  - STR-208 # Ramverk för alternativa livsstilar
-  - STR-209 # Invandrings- och integrationspolitiskt ramverk
-  - TAK-102 # Svenskt politiskt integrationsramverk
-  - TAK-303 # Tillgänglig och holistisk vård
+  - STR-101 # Förslag till gemensam grund
+  - STR-102 # Utforskande filosofi
+  - STR-103 # Etik
+  - STR-206 # Mänsklig blomstring
+  - STR-208 # Alternativa livsstilar
+  - STR-307 # Utforskande vetenskaplig-spirituell integration
 ---
 
-# Ramverk för religiös och andlig mångfald  
-## Fjärilspartiet
+# Existentiell öppenhet och mångfald
 
-### Sammanfattning  
+Fjärilspartiet har vuxit fram ur ett idéarbete där existentiella och andliga frågor haft en viktig plats. Det är en del av initiativets historia och behöver inte döljas. Samtidigt ska en människa som inte delar dessa övertygelser kunna vara en fullvärdig medskapare av dess framtid.
 
-Fjärilspartiet erkänner den djupa roll som religiösa och andliga övertygelser spelar i många människors liv samtidigt som vi bibehåller en sekulär styrningsinriktning. Detta ramverk beskriver hur vi skapar en inkluderande miljö som respekterar alla övertygelser samtidigt som vi fokuserar på våra gemensamma mål för samhällstransformation.
+## Inkluderande sekularism
 
-### Grundprinciper  
+Den föreslagna grunden är existentiellt öppen och metafysiskt pluralistisk. Den innebär ingen gemensam religiös, andlig eller metafysisk lära. Den omfattar frihet till tro, icke-tro, tvivel, religionsbyte och möjlighet att avstå från religiös eller andlig verksamhet. Offentlig makt ska vara sekulär: beslut ska kunna motiveras inför människor som inte delar beslutsfattarnas världsåskådning. Religiösa och andliga röster får delta i demokratiska samtal på samma villkor som andra, utan särställning eller utestängning.
 
-#### 1. Inkluderande sekularism
+Respekt för människor innebär inte att varje övertygelse, handling eller sakpåstående måste godtas. Kritik av en idé är inte detsamma som förakt för människan som bär den. Grundläggande rättigheter, skydd mot våld och tvång samt individens möjlighet att lämna en gemenskap gäller också inom religiösa och kulturella miljöer.
 
-**Grund**  
-- Sekulär styrning med respekt för religiös och andlig mångfald  
-- Ingen officiell religiös eller andlig ståndpunkt som parti  
-- Lika respekt för alla övertygelser och icke-tro  
-- Fokus på gemensamma värderingar och mål  
+## Olika vägar till förståelse
 
-**Implementering**  
-- Religionsneutrala mötesplatser  
-- Flexibel schemaläggning kring religiösa högtider  
-- Anpassning för religiösa praktiker  
-- Erkännande av olika världsbilder  
+Vetenskaplig kunskap, praktisk erfarenhet, filosofiskt resonemang och kontemplativa traditioner kan bidra med olika slags förståelse. En subjektiv erfarenhet kan vara djupt betydelsefull utan att den därmed etablerar en allmängiltig förklaring till verklighetens natur. Hypoteser om medvetande, oändlighet och intelligens i STR-102 och STR-307 ska därför läsas som utforskande perspektiv, inte bindande grundantaganden eller belägg för en viss politik. Empiriska påståenden och hälsoeffekter behöver prövas med metoder som passar frågan; värdeval behöver demokratisk legitimitet.
 
-#### 2. Kunskap och förståelse
+En människa som betraktar naturen genom ekologi och en människa som upplever den som helig kan samarbeta om att skydda den. Samarbete behöver inte börja i en metafysisk kompromiss. Om däremot en offentlig åtgärd motiveras med att alla måste dela en viss övertygelse, finns ett legitimt skäl att invända.
 
-**Utbildning**  
-- Grundläggande utbildning i religiös läskunnighet  
-- Utveckling av kulturell kompetens  
-- Förståelse för olika världsbilder  
-- Erkännande av intersektionalitet  
+## Praktiskt utrymme för mångfald
 
-**Dialogfacilitering**  
-- Trygga utrymmen för respektfull diskussion  
-- Dialog mellan olika trosinriktningar och övertygelser  
-- Utforskande av gemensamma värderingar  
-- Byggande av gemensam grund  
+I ett samhälle och en framtida organisation bör det finnas tillgängliga, välkomnande mötesformer och rimlig hänsyn till människors olika behov, exempelvis kring högtider, mat, tillgänglighet och praktiker. Ingen ska behöva delta i bön, meditation, personlig utvecklingsövning eller annan trosutövning för att få inflytande eller stöd. Anpassningar behöver bedömas i relation till andra människors rättigheter och verksamhetens faktiska förutsättningar.
 
-### 3. Praktiska riktlinjer
+Utbildning kan främja religionskunskap, filosofiskt tänkande och förmåga att möta olikhet utan att förmedla en föreskriven världsåskådning. I vård kan existentiella samtal erbjudas frivilligt efter människans egna önskemål och behov, utan att ersätta professionell bedömning eller behövlig behandling. Dialog och frivillig medling kan vara värdefulla vid konflikter, men får inte ersätta skydd och opartisk prövning när det handlar om trakasserier, hot eller maktmissbruk.
 
-#### Mötes- och evenemangsplanering  
+Det här är ett förslag till gemensamma principer. Exakta organisatoriska rutiner och former av offentligt stöd behöver utvecklas när verkliga behov finns, inte fastställas i förväg av ett initiativ som ännu inte grundats gemensamt.
 
-**Schemaläggningshänsyn**  
-- Medvetenhet om religiösa högtider  
-- Flexibla mötestider  
-- Alternativa deltagaralternativ  
-- Anpassning för dietbehov  
+## En gemenskap utan trosprov
 
-**Användning av utrymme**  
-- Neutrala lokaler  
-- Bön-/meditationsutrymmen vid behov  
-- Tillgängliga anläggningar  
-- Inkluderande miljöer  
-
-#### 4. Kommunikationsriktlinjer  
-
-**Språkanvändning**  
-- Religionsneutralt språk  
-- Inkluderande terminologi  
-- Respektfullt erkännande  
-- Tydlig kommunikation  
-
-**Innehållshänsyn**  
-- Balanserad representation  
-- Inkludering av olika perspektiv  
-- Kulturell känslighet  
-- Lämplig kontext  
-
-### 5. Konfliktlösning  
-
-#### Hantering av religiösa/andliga konflikter  
-
-**Förebyggande**  
-- Klara gränser mellan personliga övertygelser och partiets aktiviteter  
-- Fokus på gemensamma mål och värderingar  
-- Proaktiv utbildning och medvetenhet  
-- Regelbundna dialogmöjligheter  
-
-**Lösningsprocess**  
-- Neutral medling  
-- Respektfull dialog  
-- Fokus på gemensam grund  
-- Tydliga överklagningsrutiner  
-
-### 6. Integrering i policy
-
-#### Beslutsfattande
-
-**Hänsynstaganden**  
-- Påverkan på religiösa/andliga samhällen  
-- Behov av anpassningar  
-- Kulturella implikationer  
-- Etisk överensstämmelse  
-
-**Balans**  
-- Evidensbaserad policyutformning  
-- Respekt för olika övertygelser  
-- Praktisk implementering  
-- Universell tillgänglighet  
-
-### 7. Etiskt ramverk  
-
-#### Grundläggande tillvägagångssätt  
-
-**Principer**  
-- Erkännande av olika moraliska ramverk  
-- Fokus på gemensamma etiska principer  
-- Respekt för olika källor till visdom  
-- Engagemang för det gemensamma bästa  
-
-**Implementering**  
-- Värdebaserat beslutsfattande  
-- Inkluderande etiska diskussioner  
-- Hänsyn till olika perspektiv  
-- Fokus på praktiska lösningar  
-
-### 8. Gemenskapsengagemang  
-
-#### Relationer mellan olika trosinriktningar  
-
-**Utåtriktat Arbete**
-- Aktivt engagemang med olika gemenskaper  
-- Partnerskapsbyggande  
-- Utveckling av gemensamma projekt  
-- Kulturutbyte  
-
-**Samarbete**
-- Gemensamma samhällsinitiativ  
-- Delad resursförvaltning  
-- Samarbetsbaserad problemlösning  
-- Ömsesidiga stödnätverk  
-
-### 9. Utbildningsresurser  
-
-#### Kunskapsutveckling  
-
-**Intern Utbildning**  
-- Program för religiös läskunnighet  
-- Träning i kulturell kompetens  
-- Medvetenhet om mångfald  
-- Praktiska riktlinjer  
-
-**Externa Resurser**  
-- Samhällsutbildning  
-- Offentlig information  
-- Partnerskapsprogram  
-- Gemensamma lärandeinitiativ  
-
-### 10. Kontinuerlig förbättring  
-
-#### Anpassning och tillväxt  
-
-**Utvärderingsprocess**  
-- Regelbunden bedömning av ramverket  
-- Integrering av gemenskapsfeedback  
-- Uppdateringar av praxis  
-- Förfining av policy  
-
-**Utveckling**  
-- Fortsatt lärande  
-- Utveckling av bästa praxis  
-- Svar på nya behov  
-- Kapacitetsuppbyggnad  
-
-### Praktisk implementering  
-
-1. **Ledarskapets ansvar**  
-   - Upprätthålla en inkluderande miljö  
-   - Föregå med gott exempel i respektfullt beteende  
-   - Säkerställa rättvis behandling  
-   - Stödja anpassningsbehov  
-
-2. **Medlemsriktlinjer**  
-   - Respektera alla övertygelser  
-   - Fokusera på gemensamma mål  
-   - Praktisera aktivt lyssnande  
-   - Stödja en inkluderande kultur  
-
-3. **Resurstillgång**  
-   - Tillgång till information  
-   - Stödtjänster  
-   - Anpassningsverktyg  
-   - Utbildningsmaterial  
-
-### Övervakning och utvärdering  
-
-1. **Framgångsmått**  
-   - Mått på inkludering  
-   - Effektivitet i konfliktlösning  
-   - Framgång för anpassningar  
-   - Gemenskapsfeedback  
-
-2. **Justeringsprocess**  
-   - Regelbunden översyn  
-   - Policyuppdateringar  
-   - Förfining av praxis  
-   - Kontinuerlig förbättring  
-
+Vi kan mötas i en gemensam vilja att värna värdighet, frihet, omsorg och den värld vi delar, även om vi förstår existensen på helt olika sätt. Det är inte ett avståndstagande från andlighet, utan ett försök att skapa verklig frihet också för den.

@@ -2,16 +2,20 @@
 ---
 dokumentid: STR-106
 titel: Vanliga frågor om bortom symboler
-version: 1.0
-senast-uppdaterad: 2024-10-29
+version: 1.1
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och teknisk samordnare
+status: Historiskt idéutkast – bevarat för idéhistoriken
+omfattning: Redaktionell läsanvisning H8-C; ursprunglig brödtext bevarad
 relaterade-dokument:
   - STR-104 # Fjärilsramverket
   - STR-105 # Bortom symboler
   - OPS-204 # Symbolriktlinjer
   - OPS-203 # Extern kommunikation om meningsfull tillvaro
 ---
+
+> **Redaktionell läsanvisning (2026-12-01):** Historiskt frågeutkast från 2024. Formuleringar om registrerade valsedlar, arbetsgrupper, lokala avdelningar och mottagande hos väljare är inte belägg för att sådan verksamhet eller registrering finns. Fjärilspartiet är ett initiativ i fröstadiet. Se STR-104 för senare symbolförståelse.
 
 # Vanliga frågor
 ## Bortom symboler: Detaljerade förklaringar

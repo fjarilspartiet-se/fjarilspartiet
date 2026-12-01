@@ -2,16 +2,20 @@
 ---
 dokumentid: STR-009
 titel: Individens utveckling och självförverkligande i ett transformativt samhälle
-version: 1.0
-senast-uppdaterad: 2024-10-30
+version: 1.1
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och Visionär
+status: Äldre idéunderlag – läs med redaktionell notis H8-C
+omfattning: Redaktionell läsanvisning H8-C; ursprunglig brödtext bevarad
 relaterade-dokument:
 - STR-001 - Långsiktig vision och transformativa mål
 - STR-006 - Mänsklig utveckling och meningsfullt liv
 - STR-200 - Politisk strategi för sociala rättigheter
 
 ---
+
+> **Redaktionell läsanvisning (2026-12-01):** Läs som en utforskande vision. Ingen behöver uppnå självförverkligande eller någon viss utvecklingsnivå för att ha lika värde och rättigheter. Möjliga moraliska rättigheter för framtida AI och andra former av intelligens är öppna frågor, inte etablerade fakta. AUBI är ett möjligt medel, inte en antagen reform. Se STR-101, STR-103 och STR-206.
 
 ### Sammanfattning
 

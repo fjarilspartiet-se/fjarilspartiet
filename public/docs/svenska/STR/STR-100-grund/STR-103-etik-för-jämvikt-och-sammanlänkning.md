@@ -2,55 +2,50 @@
 ---
 dokumentid: STR-103
 titel: Etik för jämvikt och sammanlänkning
-version: 1.0
-senast-uppdaterad: 2024-11-06
+version: 2.0
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och Visionär
+roll: Initiativets grundare
+status: Utkast för diskussion – H8-C, ej antagen partipolitik
 relaterade-dokument:
-- STR-102 Bas i p(∞)=1
-- STR-206 Individuell autonomi och personlig utveckling som en social rättighet
-- STR-400 Hållbarhetsstrategi
-
+  - STR-101 # Förslag till gemensam grund
+  - STR-102 # Utforskande filosofi
+  - STR-206 # Frihet, trygghet och mänsklig blomstring
+  - STR-207 # Existentiell öppenhet
+  - STR-403 # Naturetik
 ---
 
-### Grundläggande etiska principer
+# Etik för jämvikt och sammanlänkning
 
-1. Respekt för alla former av existens
- - Lika levande, lika väsentliga: Denna princip bekräftar det ömsesidiga beroendet mellan alla enheter och utmanar traditionella gränser som skiljer "levande" från "icke-levande." Alla varelser och system anses vara en del av ett större, sammanvävt mönster och varje del har ett eget värde.
- - Utvecklande etisk samstämmighet: Etiken bör reflektera en dynamisk respekt för enheter baserat på deras roll i detta sammankopplade nätverk. Målet är inte bara att skydda det vi konventionellt ser som "liv," utan att visa respekt för system, miljöer och mönster som är avgörande för en hälsosam, balanserad existens.
+Vad händer om vi börjar betrakta världen inte bara som något vi kan använda, utan som något vi tillhör? Den här etiken tar sin utgångspunkt i sammanlänkning, omsorg och respekt för hela existensen. Det är en etisk orientering, inte ett krav på en viss metafysisk förståelse.
 
-2. Icke-hierarkisk respekt för liv och icke-liv
- - Enad värderingsmodell: Värdet av liv eller icke-liv ses genom relationell betydelse snarare än en inneboende hierarki. Mänskliga, ekologiska, mineraliska eller syntetiska enheter ses som en del av en pågående cykel där existensen stödjer ömsesidig utveckling.
- - Adaptiva praktiker för etisk samexistens: Denna princip uppmuntrar praktiska tillvägagångssätt som minimerar skada. Till exempel att gynna lågpåverkande försörjningsmetoder (t.ex. att samla frukter, nötter) och att främja förnybara eller cirkulära resurser när det är möjligt.
+## Värde utan en enda värdeskala
 
-3. Balansera individuella behov med det gemensamma goda
- - Personligt och gemensamt välbefinnande: ”Det gemensamma goda” överensstämmer med individens utveckling. Policyer och praxis ska möjliggöra både individualitet och gemenskap utan att påtvinga en obefogad börda på någon av dem.
- - Icke-konsumtiva vägar: Denna princip stödjer utforskning och antagande av praxis som minskar beroendet av konsumtiva eller exploaterande relationer, och strävar mot en balanserad, ömsesidig utväxling mellan enheter.
+Den ursprungliga formuleringen ”Lika levande, lika väsentliga” uttrycker en vilja att inte på förhand avfärda något i existensen som oväsentligt. Den utmanar uppdelningen mellan det vi anser värt omsorg och det vi behandlar som förbrukningsbart. Den behöver inte förstås som ett biologiskt påstående om att allt är levande, eller som att alla ting har samma intressen, medvetande eller juridiska rättigheter.
 
-4. Ansvar inom systemen
- - Slutna system med öppna möjligheter: Med insikt om att existensen är självreglerande, syftar vi till att våra handlingar är i linje med dess slutna systems tendenser, vilka ofta föredrar ömsesidighet, balans och minimal avfall.
- - Etik av reversibel påverkan: Handlingar ska vara reversibla, eller åtminstone avhjälpande, med tanke på att verklig frihet respekterar kontinuiteten och välbefinnandet i sammankopplade system.
+Värde kan vara relationellt, inneboende, kulturellt, ekologiskt eller förbundet med en varelses förmåga att uppleva. En skog är mer än mängden virke i den. En människa är mer än sin funktion i samhället. En sten kan ha geologisk, kulturell eller existentiell betydelse utan att vi behöver tillskriva den lidande. Hur vi bör handla beror på vilka värden, beroenden, sårbarheter och risker som berörs. Ovillkorliga mänskliga rättigheter och skydd mot allvarlig skada får inte upplösas i en allmän nyttokalkyl.
 
-5. Principen om tillåtelse och tendens
- - Etisk tillåtelse: Även om existensen är tillåtande i sina tendenser, uppmuntrar Fjärilspartiets etik val som främjar harmoni och respekt inom denna breda tillåtelse. Detta begränsar inte innovation eller personlig frihet, utan styr den mot balans.
- - Systemisk tendensmedvetenhet: Erkänn och respektera de tendenser som finns inom systemen. Policyer ska spegla en förståelse för dessa mönster för att harmonisera med dem snarare än att störa dem.
+Frågor om framtida syntetiska eller andra former av intelligens och deras möjliga moraliska ställning bör hållas öppna för undersökning. Att något uppvisar intelligent beteende räcker inte för att avgöra om det har subjektiva erfarenheter. Osäkerhet är varken ett bevis för eller ett bevis mot sådana erfarenheter.
 
----
+## Omsorg som också kan sätta gränser
 
-### Praktiska etiska åtaganden
+Omsorg om helheten får inte innebära att enskilda människors erfarenheter eller motstånd tystas. Ibland kräver omsorg ett tydligt nej, skydd för den utsatta, sanktioner eller svåra prioriteringar. Samtidigt kan rättvisa rymma möjligheter till gottgörelse och återupprättelse där det är möjligt och frivilligt. Kärlek är en orientering för hur vi möter verkligheten, inte en känsla som institutioner ska kräva.
 
-1. Minimal störning av naturliga system
- Policy: Stöd ekologiska initiativ som främjar återväxt, balans och minimal inblandning i naturliga cykler.
+Individens välbefinnande och det gemensamma goda kan förstärka varandra, men är inte alltid identiska. Enhet i mångfald innebär att också verkliga målkonflikter får synas. Beslut bör kunna motiveras öppet, med respekt för minoriteter, rättigheter och dem som bär konsekvenserna.
 
-2. Flexibilitet i etiska modeller
- Policy: Tillåt kontextkänsliga etiska tillämpningar och omfamna mångfald i etiskt tänkande som anpassas till olika kulturella, miljömässiga och individuella behov.
+## Att leva inom och med de system som bär oss
 
-3. Åtagande till icke-utnyttjande teknologier
- Policy: Investera i och stöd teknologier som minimerar konsumtion, stöder cirkulära ekonomier och verkar med lägsta möjliga ekologiska påverkan.
+Naturen rymmer både samarbete och konkurrens, återhämtning och sammanbrott. Att något är naturligt innebär inte i sig att det är gott. Vi behöver förstå systemens faktiska tendenser, inte tillskriva dem ett förutbestämt mål. Att minska exploatering, onödigt lidande och avfall, stödja återväxt och söka mer ömsesidiga former av försörjning är därför praktiska etiska riktningar, inte härledningar ur en naturlag.
 
-4. Riktlinjer för personlig och social utveckling
- Policy: Uppmuntra metoder som främjar självreflektion, empati och medvetenhet, och utrusta individer med verktyg för att fatta etiska beslut som respekterar den bredare existensväven.
+När ett ingrepp övervägs bör vi fråga:
 
-5. Integrerad etisk utbildning
- Policy: Utveckla utbildningsprogram som stödjer Fjärilspartiets filosofi, med fokus på sammankopplad etik, praktisk hållbarhet och holistiskt ansvar.
+- Vilka människor, andra varelser, ekosystem och framtida möjligheter påverkas? Vad eller vem saknar röst i beslutet?
+- Vilka grundläggande rättigheter och behov måste skyddas? Vilka alternativ finns som medför mindre skada?
+- Är konsekvenserna återställbara? Vilka försiktighetsåtgärder och säkerhetsmarginaler krävs om de inte är det?
+- Vem får nyttan, vem bär riskerna, vem har mandat att besluta och vem tar ansvar för återställning om något går fel?
 
+Vid exempelvis akut behov av livräddande vård kan ett ekologiskt ingrepp vara motiverat; det gör inte naturhänsynen betydelselös. Målet är att söka alternativ, begränsa skadan och ta ansvar för konsekvenserna, inte att kräva en renhet som omöjliggör handling.
+
+## En levande etik
+
+Etiskt omdöme behöver kunna fördjupas genom erfarenhet, vetenskap, samtal och självreflektion. Det bör finnas utrymme för etisk utbildning, men inte för indoktrinering i initiativets filosofi. Olika etiska traditioner kan belysa samma fråga på olika sätt. Det som binder dem samman här är en vilja att värna värdighet, frihet och det liv och den värld vi delar, även när vi inte är överens om allt.

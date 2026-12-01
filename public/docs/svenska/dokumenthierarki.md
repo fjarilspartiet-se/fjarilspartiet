@@ -13,12 +13,12 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-010 – Internationell integration och global enhetsstrategi (historiskt)
 - STR-011 – Internationell integration och global samverkan (utkast)
 - STR-100 – Inledande skiss av grundläggande ramverk
-- STR-101 – Partigrund
+- STR-101 – Förslag till gemensam grund – inför Fjärilspartiets möjliga grundande (utkast)
 - STR-102 – Bas i p(∞)=1
-- STR-103 – Etik för jämvikt och sammanlänkning
-- STR-104 – Fjärilsramverket
-- STR-105 – Bortom symboler
-- STR-106 – Vanliga frågor om bortom symboler
+- STR-103 – Etik för jämvikt och sammanlänkning (utkast)
+- STR-104 – Fjärilsramverket – metamorfos och korspollinering (utkast)
+- STR-105 – Bortom symboler (historiskt)
+- STR-106 – Vanliga frågor om bortom symboler (historiskt)
 - STR-107 – Regenerativa system och metoder
 - STR-110 – Adaptiv styrningsmodell (ASM)
 
@@ -30,8 +30,8 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-203 – Adaptiv universell basinkomst (AUBI)
 - STR-204 – AUBI fallstudie
 - STR-205 – AUBI - Holistiskt stödramverk
-- STR-206 – Individuell autonomi, personlig utveckling, kärlek, mening och sammanhang som social rättighet
-- STR-207 – Ramverk för religiös och andlig mångfald
+- STR-206 – Frihet, trygghet och mänsklig blomstring (utkast)
+- STR-207 – Existentiell öppenhet och religiös, andlig och metafysisk mångfald (utkast)
 - STR-208 – Ramverk för alternativa livsstilar
 - STR-209 – Invandrings- och integrationspolitiskt ramverk
 - STR-210 – Demokratiskt deltagande för barn och ungdomar

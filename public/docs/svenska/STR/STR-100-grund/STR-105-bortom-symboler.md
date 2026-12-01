@@ -2,16 +2,20 @@
 ---
 dokumentid: STR-105
 titel: Bortom symboler
-version: 1.0
-senast-uppdaterad: 2024-10-29
+version: 1.1
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och teknisk samordnare
+status: Historiskt idéutkast – bevarat för idéhistoriken
+omfattning: Redaktionell läsanvisning H8-C; ursprunglig brödtext bevarad
 relaterade-dokument:
   - STR-104 # Fjärilsramverket
   - STR-106 # Vanliga frågor om bortom symboler
   - OPS-204 # Symbolriktlinjer
   - OPS-202 # Kommunikationsstrategi
 ---
+
+> **Redaktionell läsanvisning (2026-12-01):** Historiskt idéutkast från 2024, inklusive platshållare för framtida kommunikation och valsedlar. Texten beskriver en möjlig symbolstrategi, inte registrerad valrepresentation eller en etablerad organisation. Bevaras för idéhistoriken. Den nyare orienteringen i STR-104 lämnar utrymme för en igenkännbar men föränderlig fjäril.
 
 # Bortom symboler: Vår syn på politisk identitet
 ## Fjärilspartiet

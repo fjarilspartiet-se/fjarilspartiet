@@ -1,232 +1,99 @@
 # STR-101
 ---
 dokumentid: STR-101
-titel: Partigrund
-version: 2.0
-senast-uppdaterad: 2026-05-02
+titel: Förslag till gemensam grund – inför Fjärilspartiets möjliga grundande
+version: 3.0
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och teknisk samordnare
+roll: Initiativets grundare
+status: Utkast för diskussion – H8-C, ej antagen partipolitik
 relaterade-dokument:
-  - STR-100 # Inledande skiss av grundläggande ramverk
-  - STR-102 # Bas i p(∞)=1
-  - STR-103 # Etik- och värderingsramverk
+  - STR-001 # Långsiktig vision
+  - STR-103 # Etik för jämvikt och sammanlänkning
   - STR-104 # Fjärilsramverket
-  - STR-110 # Adaptiv styrningsmodell
-  - STR-200 # Politisk strategi och policybibliotek
-  - STR-300 # Internationell strategi
-  - TAK-101 # Juridiskt ramverk
+  - STR-206 # Frihet, trygghet och mänsklig blomstring
+  - STR-207 # Existentiell öppenhet och mångfald
+  - STR-110 # Adaptiv styrningsmodell – underlag för vidareutveckling
+  - STR-212 # Överflöd och knapphet
+  - STR-213 # Styrningens evolution
+  - STR-218 # Flernivåstyrning
+  - STR-245 # Grundtrygghet – öppet policyunderlag
+  - STR-250 # Demokrati – öppet policyunderlag
+  - STR-011 # Internationell vision
 ---
 
-# Fjärilspartiet  
-## Partigrund — version 2.0
+# Ett samhälle som både fungerar och är värt att leva i
 
-### Vision
+*Förslag till gemensam grund inför ett möjligt grundande.*
 
-Att underlätta mänsklighetens övergång mot en blomstrande, hållbar framtid genom adaptiv, evidensbaserad styrning som omfamnar både enhet och mångfald, där alla åldersgrupper, inklusive barn och ungdomar, är genuina medaktörer i demokratin.
+Vad är ett samhälle till för? Inte bara att få hjulen att snurra. Inte heller att tala om för människor vad de ska leva för. Det behöver ge oss verkliga möjligheter att leva, älska, skapa, vila, lära, känna samhörighet och ta ansvar för den värld vi är en del av. Det behöver också kunna skydda oss när vi far illa, lösa gemensamma problem och bära de svåra uppgifter som ingen kan klara ensam.
 
-Vår metod är systemisk pragmatism. Vi formulerar politik som testbara hypoteser, inte som färdiga sanningar. Vi designar institutioner som kan lära sig, och vi tror att verklig förändring byggs underifrån — i kommuner, i praktiska piloter, i öppen dialog med medborgarna. Vårt mål är inte att ha rätt, utan att skapa system som gör det möjligt att tillsammans upptäcka vad som fungerar.
+Fjärilspartiet är ett frö till ett politiskt parti, ännu inte en etablerad eller registrerad partiorganisation. Denna text är grundarens förslag till en riktning, utvecklat med AI-stöd och efter en helhetsgranskning av idébiblioteket. Den är varken ett antaget partiprogram eller ett krav på att framtida medgrundare ska dela varje formulering.
 
----
+## 1. Det som är värt att värna
 
-### Grundläggande principer
+**Ovillkorlig värdighet.** Ingen människa behöver förtjäna sitt människovärde genom arbete, hälsa, rätt övertygelse, medvetandenivå eller samhällsnytta. Också den som behöver hjälp, inte vill utvecklas eller har gjort något svårt att förlåta är en människa med rättigheter. Det utesluter inte ansvar för handlingar.
 
-1. **Systemintegration**
-   - Vi erkänner att ekologiska, sociala och ekonomiska system hänger samman.
-   - Vi eftersträvar holistiska lösningar som beaktar flera perspektiv och konsekvenser.
-   - Vi balanserar omedelbara behov med långsiktig hållbarhet.
-   - Varje politiskt område ses som en del av ett större, levande system — inte som isolerade frågor.
+**Reell autonomi.** Frihet är mer än frånvaro av förbud. Den behöver materiella, sociala och rättsliga förutsättningar: trygghet, kunskap, hälsa, tid och möjlighet att säga nej. Friheten att välja sin väg innefattar också friheten att inte ständigt förbättra sig, att leva enkelt och att vara beroende av andra utan att förlora sin värdighet.
 
-2. **Adaptiv och evidensbaserad styrning**
-   - Styrning som hypotes: Varje policy initieras som ett testbart antagande, inte som en slutgiltig sanning.
-   - Modulär policyutveckling: Politik organiseras i versionerade moduler som kan uppdateras, utvärderas och förbättras över tid.
-   - Lokal prövning före nationell skalning: Inga omfattande reformer utan föregående piloter på kommunal nivå, med tydliga mätbara mål och en solnedgångsklausul.
-   - Transparent beslutsfattande: Beslutsunderlag, data och modeller görs öppet tillgängliga. Medborgare ska kunna följa och förstå hur beslut fattas.
-   - Institutionellt lärande: När något inte fungerar dokumenterar och delar vi lärdomarna. Misstag är information, inte skam.
+**Kärlek, omsorg och ansvar.** Kärlek behöver inte betyda en viss känsla, tro eller enighet. Som etisk orientering rymmer den medkänsla, ärlighet, respekt, mod att sätta gränser och vilja att reparera skada. Ett samhälle kan skapa utrymme för kärlek och mening men inte beställa dem av sina invånare.
 
-3. **Teknologisk visdom**
-   - Etisk utveckling och implementering av teknik, med särskild omsorg om integritet och autonomi.
-   - Likvärdig tillgång till digital infrastruktur för alla medborgare.
-   - Öppen källkod och samhällsägda lösningar ska prioriteras där det är möjligt.
-   - Förebyggande av teknologiska monopol och osunda beroenden.
-   - Algoritmisk transparens: Automatiserade beslut ska kunna granskas och förklaras.
+**Enhet i mångfald.** Vi hör samman utan att behöva bli likadana. Olika livssätt, erfarenheter och politiska traditioner kan berika varandra. Vissa konflikter kan lösas genom förståelse; andra måste hanteras genom kompromisser, skydd och legitima beslut. Ingen gemenskap får göra sin enhet till förevändning för att underordna individen.
 
-4. **Ekonomisk mångfald**
-   - Stöd för olika ekonomiska modeller som verkar parallellt — marknad, offentlig sektor, kooperativ, ideell samverkan och informella nätverk.
-   - Övergång till regenerativa och cirkulära ekonomiska metoder.
-   - Välbefinnande och livskvalitet som centrala mått, vid sidan av BNP.
-   - Skydd av allmänningar och offentliga nyttigheter.
-   - Universella grundläggande tjänster som en långsiktig riktning för välfärden.
+**Respekt för existensen.** Människan är del av en större verklighet. Djur, växter, ekosystem, vatten, jord och även det vi kallar icke-levande förtjänar hänsyn bortom sin omedelbara nytta för oss. Det betyder inte identiska rättigheter eller samma prioritet i alla situationer. Hänsyn behöver ta form utifrån lidande, beroenden, sårbarhet, rättigheter och konsekvenser.
 
-5. **Demokratisk innovation**
-   - Ökat medborgardeltagande genom både digitala och traditionella former, inklusive medborgarpaneler och dialogforum.
-   - Möjlighet till delegerad röstning (liquid democracy) i kommunala frågor, som komplement till representativ demokrati.
-   - Barn och unga är genuina medaktörer: barnkonsekvensanalyser, åldersintegrerade beslutsprocesser och särskilt utformade verktyg för ungas deltagande.
-   - Starkt skydd mot korruption, med öppen redovisning av intressekonflikter och visselblåsarskydd.
-   - Lokal autonomi inom ramen för globalt samarbete.
+**Demokratisk legitimitet.** Gemensam makt behöver komma med mandat, ansvar och möjlighet att ifrågasättas. Lika rättigheter, rättsstat, fria val, yttrande- och föreningsfrihet, skydd för minoriteter och möjlighet att fredligt byta makthavare utgör en grund som varken effektivitet, enighet eller tillfälliga majoriteter får sätta åt sidan. Barn och unga ska kunna påverka frågor som berör dem på sätt som passar deras förutsättningar och skyddar deras rättigheter.
 
----
+**Epistemisk öppenhet.** Vetenskap, levd erfarenhet, praktisk kunskap, filosofi, intuition, konst och kontemplation kan öppna olika fönster mot verkligheten. De har inte samma uppgift eller beviskraft. Sakpåståenden behöver kunna ifrågasättas och bedömas med ändamålsenliga metoder. Etiska vägval behöver synliggöras, inte döljas som vetenskapliga slutsatser.
 
-### Organisationsstruktur
+**Systemiskt och långsiktigt ansvar.** Vår frihet är sammanvävd med andras och med framtida generationers möjligheter. Det kräver uppmärksamhet på makt, resurser, återkoppling, osäkerhet och ekologiska gränser. Där skador kan bli oåterkalleliga räcker inte löftet att lära av misstag.
 
-1. **Beslutsfattande**
-   - Flerintressentmodeller för intern styrning.
-   - Modulbaserade arbetsgrupper: Varje policyområde (t.ex. energi, bostad, integration) hanteras av en dedikerad grupp med ansvar för att utforma, versionera och följa upp policymoduler enligt ASM (se STR-110).
-   - Regelbundna medlemsförsamlingar och digitala deltagarplattformar.
-   - Rådgivande expertgrupper och ett ungdomsråd för framtidsfokuserad planering.
+## 2. Ett existentiellt öppet samhälle
 
-2. **Etik och tillsyn**
-   - Oberoende etikkommitté.
-   - Transparenskrav för alla ledarskapspositioner.
-   - Regelbundna offentliga revisioner.
-   - Tydliga riktlinjer för intressekonflikter.
-   - Visselblåsarskydd.
+Människor söker mening och förstår verkligheten på olika sätt. En materialist, en troende, en agnostiker och en människa med icke-dual erfarenhet ska kunna mötas här utan att någon behöver avsäga sig sin världsbild. Metafysiska frågor får utforskas på djupet men ingen metafysik görs till politisk lära. Offentlig makt ska vara sekulär, rättvis och kunna motiveras inför människor som inte delar beslutsfattarnas tro.
 
-3. **Arbetsgrupper (exempel på inriktningar)**
-   - Policyskapande och modulförvaltning
-   - Teknologibedömning
-   - Miljöstrategier
-   - Social rättvisa
-   - Planering av ekonomisk övergång
-   - Internationellt samarbete
+Detta är inte likgiltighet inför lidande eller förtryck. Det är en vilja att samarbeta kring det gemensamma utan att göra det inre livet till en statlig uppgift.
 
----
+## 3. Fyra sammanvävda politiska riktningar
 
-### Policyramverk — övergripande inriktningar
+### Ett gott liv
 
-Fjärilspartiets politik utvecklas i öppna policymoduler (se STR-110 och STR-200). Nedan anges de huvudsakliga inriktningarna. Konkreta förslag och piloter specificeras i separata moduler.
+Trygghet från våld, fattigdom och godtycklig makt; vård efter behov; tillgång till kunskap, kultur, natur och gemenskap. Utbildning ska ge både en kunskapsgrund och utrymme för lek, skapande och självständigt tänkande. Relationer, omsorg, mening och vila har värde i sig. Det är människan, inte institutionen, som avgör vad ett gott liv betyder för henne.
 
-1. **Miljömässig hållbarhet**
-   - Kraftfull klimatanpassning och utsläppsminskning.
-   - Skydd och återställande av biologisk mångfald.
-   - Cirkulär ekonomi som standard, med början i kommunal upphandling.
-   - Lokal matsäkerhet och robusta livsmedelssystem.
-   - Hyper-decentraliserad energiproduktion där kommuner kan bli nettoproducenter av förnybar energi, kombinerat med en nationell strategi för kärnkraft och grön väte.
-   - *Fördjupning: Se STR-200 (Energi, Miljö) och STR-400.*
+### Ett fungerande samhälle
 
-2. **Social utveckling**
-   - Utbildningssystem som främjar hela människors potential, inte bara mätbara resultat.
-   - Innovativ och jämlik hälso- och sjukvård, med stark betoning på psykisk hälsa.
-   - Stöd till samhällsbyggande och kulturell utveckling.
-   - Integration utformad som ett systemdesignproblem: snabba vägar till arbete och språk, lokalt anpassade lösningar, utan moralisk teater. Fokus på praktisk inkludering och ömsesidiga förväntningar.
-   - *Fördjupning: Se STR-200 (Social utveckling, Integration).*
+Institutioner behöver kunna upptäcka problem, förstå dem, fatta legitima beslut, genomföra dem och lära av konsekvenserna. Men alla problem är inte informationsproblem. Ibland saknas resurser, mandat eller tillit; ibland är problemet själva maktfördelningen eller en konflikt mellan legitima intressen. Fungerande offentlig verksamhet, professionell kunskap, rättssäkerhet och institutionellt minne är tillgångar att vårda. Demokrati handlar både om att fatta beslut och att människor faktiskt kan påverka dem. Teknik ska stärka handlingsutrymme och integritet, inte göra människan beroende av ogenomskinliga system. Öppna standarder, möjlighet till granskning, likvärdig tillgång och alternativ till digitalt deltagande bör eftersträvas. Motverka korruption, monopol och osunda beroenden; värna visselblåsare och insyn i maktutövningen samtidigt som personlig integritet skyddas.
 
-3. **Ekonomisk övergång**
-   - Parallella ekonomiska modeller: stöd till kooperativ, lokal valuta- och tidsbankssystem (se Kommunal Tidbank i STR-110), samt delningsekonomi.
-   - Landsbygden som motor för en modern bioekonomi: avancerad skogsindustri, grönt stål och bioteknik.
-   - Levande lokala ekonomier genom förenklade regler för småskaligt företagande och resursdelning.
-   - Universella grundläggande tjänster som successivt införs.
-   - *Fördjupning: Se STR-200 (Ekonomisk övergång) och STR-110.*
+### En möjliggörande ekonomi
 
-4. **Demokratisk innovation**
-   - Digitala plattformar för medborgardeltagande, budgetinsyn och policyåterkoppling.
-   - Algoritmisk transparens: interaktiva modeller som visar hur beslut och budgetar påverkar olika grupper.
-   - Medborgarinitiativ med bindande verkan på kommunal nivå.
-   - Dynamisk konsensus (Lagom 2.0): verktyg för att identifiera den punkt där flest medborgares behov tillgodoses med minsta möjliga friktion.
-   - *Fördjupning: Se STR-200 (Demokrati) och STR-110.*
+Ekonomin ska stödja liv och gemensamma behov. Marknader, offentlig verksamhet, kooperativ, allmänningar och frivilliga gemenskaper kan alla fylla viktiga funktioner. En tillräcklig ekonomisk grundtrygghet och tillgång till grundläggande tjänster är centrala riktningar; AUBI är en möjlig väg, inte en fastslagen modell. Extra stöd efter behov och ersättning för samhällsinsatser behöver kunna utformas utan att göra den grundläggande tryggheten beroende av prestation. Arbete, vård av närstående och skapande kan vara meningsfulla, men ingen ska reduceras till sin ekonomiska funktion.
 
----
+När förebyggande insatser löser problem vid roten kan pengar, tid och kompetens frigöras. Bättre livsvillkor kan då skapa bättre förutsättningar för ytterligare förbättringar. Det är en möjlighet, inte en garanterad finansiering: omställning kräver resurser och effekter kan dröja, utebli eller flytta kostnader. Frigjord kapacitet får också användas till närvaro, vila och minskad ekologisk belastning.
 
-### Implementeringsstrategi: Den Kommunala Vägen
+### En levande värld
 
-Fjärilspartiet har en municipal-first-strategi. Vi prioriterar kommunal och regional nivå före nationell politik, eftersom kommunen är den plats där styrning möter människors vardag — och där vi kan visa vad våra principer betyder i praktiken.
+Ekonomin är inbäddad i samhället, som är inbäddat i biosfären. Klimatansvar, skydd för biologisk mångfald, minskat djurlidande och återställande av skadade miljöer behöver förenas med robust tillgång till mat, vatten, energi och bostäder. Resurser bör användas varsamt och cirkulärt där det är ändamålsenligt. Naturen har betydelse också när dess värde inte kan uttryckas i pengar. Samverkan för fred, mänskliga rättigheter och gemensamma planetära utmaningar behöver sträcka sig över gränser, samtidigt som lokalt självbestämmande och urfolks rättigheter respekteras. Fredsbyggande behöver också trovärdig förmåga att skydda människor och demokratiska institutioner. Beredskap och försvar, inklusive nordisk och europeisk samverkan, är frågor för konkret politisk utveckling.
 
-1. **Varför kommunen först?**
-   - Lägre tröskel: Kommunval kräver cirka 2–3 % av rösterna, jämfört med 4 % till riksdagen.
-   - Snabb återkoppling: Lokala piloter kan ge svar på om en hypotes fungerar inom en mandatperiod.
-   - Beviskraft: Lyckade kommunala lösningar skapar trovärdighet för nationell uppskalning.
-   - Systemiskt lärande: Kommuner fungerar som levande laboratorier för Adaptiv Styrningsmodell (ASM).
+## 4. Hur förändring kan ske
 
-2. **Kommunal testbäddsstrategi**
-   - Varje pilot utformas som en policymodul med en tydlig hypotes, mätbara indikatorer och en solnedgångsklausul (avslutas om den inte ger önskad effekt).
-   - Pilotområden prioriteras utifrån där behoven är stora och där kommunens rådighet är tillräcklig:
-     - *Energi*: Lokal energiomställning och självförsörjning.
-     - *Bostad*: Nya modeller för hyresreglering, bygglov och gemensamhetsboenden.
-     - *Integration*: Samordnade insatser mellan skola, socialtjänst, arbetsmarknad och civilsamhälle.
-     - *Demokrati*: Liquid Democracy-pilot, medborgarpaneler och barns deltagande.
-     - *Ekonomi*: Kommunal Tidbank, stöd till småskaliga initiativ och kooperativ.
-   - Resultat dokumenteras öppet och versioneras i respektive policymodul.
-   - Lyckade piloter skalas till fler kommuner eller regionalt, och bildar underlag för nationell politik.
+Systemisk pragmatism innebär att förena tydliga värderingar med öppenhet om hur de bäst kan förverkligas. Målen behöver legitimitet; påståenden om vilka åtgärder som fungerar behöver kunskap; beslut behöver genomförandekapacitet och ansvar. Inget av detta kan ersätta de andra.
 
-3. **Målbild för lokal närvaro**
-   - På sikt: egen majoritet i ett antal kommuner, samt deltagande i bredare lokala koalitioner.
-   - Regionala allianser för gemensamma piloter och kunskapsdelning.
-   - Samarbete med andra partier i enskilda sakfrågor där våra mål sammanfaller, utan att ge avkall på våra grundprinciper.
+Börja med att förstå problemet och vad som redan fungerar. Pröva alternativa förklaringar. Undersök vilka som bär kostnader och risker, vem som får bestämma och vilken förändring som faktiskt behövs. Välj den minst ingripande tillräckliga lösningen, inte automatiskt den mest lokala eller den mest centraliserade.
 
-4. **Kapacitetsuppbyggnad**
-   - Utbildning för medlemmar och förtroendevalda i systemtänkande, ASM och etisk tech.
-   - Stöd till samhällsorganisering och lokala initiativ.
-   - Plattformar för kunskapsdelning mellan kommuner, inklusive öppen dokumentation av både framgångar och misslyckanden.
+Ansvar bör ligga så nära berörda människor som är ändamålsenligt, med resurser och mandat att agera. Samordning behövs när konsekvenser eller förutsättningar går över lokala gränser. Även regionala, nationella och internationella beslut behöver demokratiskt mandat och rättighetsskydd. Lokal kapacitet kan byggas upp i stället för att centralisering alltid tas för given.
 
-5. **Uppföljning och utvärdering**
-   - Indikatorer för välbefinnande, social sammanhållning, ekologisk hälsa och demokratiskt deltagande — utöver traditionella ekonomiska mått.
-   - Regelbunden offentlig rapportering om partiets egna piloter och lärande.
+Försök i liten skala, tydliga hypoteser och öppen uppföljning kan bidra till lärande där det är lämpligt. Framtidskommuner och den adaptiva styrningsmodellen (ASM) är idéer för detta. Men vissa frågor kan inte besvaras genom kommunala piloter; vid brådska eller allvarliga risker behövs andra former av ansvarstagande. Mätning ska tjäna förståelsen, inte ersätta omdöme. Rättigheter och grundläggande trygghet får inte göras till försök som utan övergångsskydd kan dras undan från människor.
 
----
+Öppenhet är inte ett sätt att slippa beslut. Oenighet kan bestå; beslut måste ändå kunna fattas med tydliga skäl, ansvar och möjlighet till omprövning. Samhället behöver både förändring och kontinuitet. Erfarenheter och misstag bör dokumenteras och delas öppet, med hänsyn till integritet och säkerhet. I Sverige finns demokratiska traditioner, välfärdsinstitutioner, föreningsliv och lokal självstyrelse att bygga vidare på. Kommunen är en naturlig möjlig arena för många reformer, men inte den enda.
 
-### Etiska riktlinjer
+## 5. Ett frö, inte ett färdigt system
 
-1. **Teknikutveckling och implementering**
-   - Skydd av integritet och personlig autonomi.
-   - Likvärdig tillgång.
-   - Öppna standarder och öppen källkod som förstahandsval.
-   - Alternativ för samhällsägd teknik.
-   - Miljökonsekvensbedömning vid all teknikimplementering.
+Fjärilspartiets ambition är att hjälpa Sverige att blomstra, inte att göra alla till fjärilspartister. Idéer får gärna finna liv hos andra. Vi behöver också kunna ta emot sådant vi själva har missat. Forskning, civilsamhälle, digitala verktyg och andra politiska initiativ har egna syften och bör kunna utvecklas självständigt. GGF och andra systemvisioner är möjliga inspirationskällor, inte en överordnad politisk arkitektur.
 
-2. **Beslutsfattande**
-   - Full transparens kring beslutsunderlag, data, modeller och antaganden.
-   - Alla beslutsunderlag ska vara öppet tillgängliga i maskinläsbart format (öppen data).
-   - Offentligt deltagande i de frågor som berör medborgarna.
-   - Evidensbaserad bedömning och beaktande av långsiktiga konsekvenser.
-   - Aktiv förvaltning av en felkultur: offentligt erkännande av misstag och systematisk dokumentation av lärdomar är en etisk skyldighet, inte en svaghet.
+Om fler vill vara med kan ett gemensamt grundande växa fram. Då behöver deltagarna själva forma stadgar, politiska ställningstaganden, ansvar och mandat. En framtida organisation bör ge utrymme för frivilligt engagemang utan prestationskrav, skydda människor vid konflikter, hålla makten möjlig att granska och kunna leva vidare oberoende av grundaren. Avgiftsfritt medlemskap är ett förslag, inte ett etablerat medlemsförhållande. AI kan stödja förståelse och arbete men inte ersätta människors ansvar eller demokratiska ägarskap.
 
-3. **Ekonomiska aktiviteter**
-   - Rättvis konkurrens.
-   - Miljöansvar i alla led.
-   - Sociala förmånskrav vid offentlig upphandling.
-   - Åtgärder mot monopol och osund maktkoncentration.
-   - Avtal om samhällsnytta.
+Varken en viss partiform, en viss teknisk plattform, en viss ekonomisk mekanism eller ett visst valresultat är ett mått på visionens värde. Det som ännu inte är beslutat ska få vara öppet.
 
----
+Det djupare syftet är att vårda det som redan bär livet, förändra det som i onödan hindrar det och skapa utrymme för det som ännu inte har kunnat växa fram.
 
-### Internationellt samarbete
-
-1. **Kunskapsutbyte**
-   - Öppna lösningar och delning av bästa praxis över gränser.
-   - Gränsöverskridande forsknings- och innovationssamarbeten.
-   - Kulturellt utbyte och ömsesidigt lärande.
-
-2. **Global samordning**
-   - Gemensamma klimatåtgärder.
-   - Utveckling av internationella teknologistandarder med etisk grund.
-   - Ekonomiskt samarbete som minskar ojämlikhet mellan länder.
-   - Fredsbyggande, konfliktförebyggande diplomati och humanitärt stöd.
-   - Förstärkt nordiskt-baltiskt totalförsvarssamarbete med fokus på energi, cyberförsvar och civil krisberedskap.
-   - *Fördjupning: Se STR-300.*
-
----
-
-### Specifik svensk kontext
-
-1. **Integration med befintliga system**
-   - Vår politik bygger vidare på svenska demokratitraditioner och den nordiska välfärdsmodellen, samtidigt som vi förnyar dem.
-   - Vi ser Sveriges historia av miljöledarskap, teknisk innovation och internationell solidaritet som en grund att stå på — och att utveckla.
-
-2. **Lokal implementering**
-   - Vår primära arena är kommunen. Där kommer våra idéer att prövas först.
-   - Pilotprojekt utformas i nära samarbete med lokala aktörer och anpassas efter lokala förhållanden.
-   - Vi söker samarbete med kommuner, regioner, lärosäten och det civila samhället för att bygga en bred rörelse för systemisk förnyelse.
-
----
-
-### Nästa steg
-
-1. **Partiregistrering**
-   - Uppfylla juridiska krav.
-   - Medlemsrekrytering och organisationsuppbyggnad.
-   - Inledande finansiering.
-   - Kommunikationsstrategi.
-
-2. **Plattformsutveckling**
-   - Fördjupning av policymoduler och handlingsplaner.
-   - Digital infrastruktur för internt arbete och medborgardialog.
-   - Samhällsengagemang och partnerskapsbyggande.
+*Hjälper Sverige att blomstra.*

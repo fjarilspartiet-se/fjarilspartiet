@@ -2,10 +2,12 @@
 ---
 dokumentid: STR-302
 titel: Individuell autonomi och utvecklingsmöjligheter som universell rättighet
-version: 1.0
-senast-uppdaterad: 2024-10-29
+version: 1.1
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och teknisk samordnare
+status: Äldre idéunderlag – läs med redaktionell notis H8-C
+omfattning: Redaktionell läsanvisning H8-C; ursprunglig brödtext bevarad
 relaterade-dokument:
   - STR-301 # Internationell strategi
   - STR-206 # Meningsfull tillvaro som social rättighet
@@ -13,6 +15,8 @@ relaterade-dokument:
   - STR-102 # Bas i p(∞)=1
   - OPS-203 # Extern kommunikation om individuell autonomi och utvecklingsmöjligheter
 ---
+
+> **Redaktionell läsanvisning (2026-12-01):** Internationell vision och normativa förslag från 2024, inte en beskrivning av redan erkända internationella rättigheter i varje del. Utvecklingsmöjligheter ska vara frivilliga, och lokal eller kulturell autonomi får inte åsidosätta individens grundläggande rättigheter. Indikatorer får inte användas för att rangordna människor eller villkora stöd. Se STR-101, STR-206 och STR-011.
 
 # Individuell autonomi och utvecklingsmöjligheter som universell rättighet
 

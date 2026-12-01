@@ -148,7 +148,10 @@
     }
   },
   "featured": [
+    "STR-101",
     "STR-001",
+    "STR-103",
+    "STR-104",
     "STR-206",
     "STR-207",
     "STR-110",
@@ -186,40 +189,90 @@
       "function": "Reformförslag"
     },
     "STR-001": {
-      "function": "Filosofi och vision"
+      "function": "Filosofi och vision",
+      "note": "Visionär horisont från 2024. Målen om en värld utan kriminalitet, resursbrist, krig och förtryck uttrycker en riktning, inte förutsägelser om att alla konflikter eller all knapphet kan elimineras. Självförverkligande är frivilligt; minsta nödvändiga styrning förutsätter verklig kapacitet och rättighetsskydd. Läs tillsammans med STR-101 v3.0 och STR-206 v2.0.",
+      "relatedReading": [
+        "STR-101",
+        "STR-206"
+      ],
+      "knowledgeStatus": "Vision och normativa förslag; inte prognos eller genomförandebeslut"
     },
     "STR-009": {
-      "function": "Filosofi och vision"
+      "function": "Filosofi och vision",
+      "note": "Läs som en utforskande vision. Ingen behöver uppnå självförverkligande eller någon viss utvecklingsnivå för att ha lika värde och rättigheter. Möjliga moraliska rättigheter för framtida AI och andra former av intelligens är öppna frågor, inte etablerade fakta. AUBI är ett möjligt medel, inte en antagen reform. Se STR-101, STR-103 och STR-206.",
+      "relatedReading": [
+        "STR-101",
+        "STR-206"
+      ],
+      "knowledgeStatus": "Vision och normativa förslag; inte prognos eller genomförandebeslut"
     },
     "STR-011": {
       "function": "Filosofi och vision"
     },
     "STR-102": {
-      "function": "Filosofi och vision"
+      "function": "Utforskande filosofi",
+      "note": "Filosofisk inspirationskälla från 2024. Uttrycket p(∞)=1 och de metafysiska resonemangen är inte etablerade matematiska eller naturvetenskapliga resultat. De kan inspirera till frågor om enhet, mångfald och anpassning men är inte nödvändiga premisser för politiken. Ingen deltagare behöver dela dessa antaganden. Se STR-101 och STR-207 för förslaget till gemensam grund.",
+      "relatedReading": [
+        "STR-101",
+        "STR-207"
+      ],
+      "knowledgeStatus": "Metafysisk spekulation och idéunderlag; inte evidensgranskat i sin helhet"
     },
     "STR-103": {
-      "function": "Filosofi och vision"
+      "function": "Etisk orientering",
+      "knowledgeStatus": "Normativt diskussionsunderlag; inte antaget",
+      "note": "Omarbetat i H8-C som förslag inför möjligt gemensamt grundande. Tidigare version finns i Git-historiken."
     },
     "STR-104": {
-      "function": "Filosofi och vision"
+      "function": "Identitet och förändringsfilosofi",
+      "knowledgeStatus": "Normativt diskussionsunderlag; inte antaget",
+      "note": "Omarbetat i H8-C som förslag inför möjligt gemensamt grundande. Tidigare version finns i Git-historiken."
     },
     "STR-105": {
-      "function": "Filosofi och vision"
+      "function": "Historiskt symbolutforskande",
+      "note": "Historiskt idéutkast från 2024, inklusive platshållare för framtida kommunikation och valsedlar. Texten beskriver en möjlig symbolstrategi, inte registrerad valrepresentation eller en etablerad organisation. Bevaras för idéhistoriken. Den nyare orienteringen i STR-104 lämnar utrymme för en igenkännbar men föränderlig fjäril.",
+      "relatedReading": [
+        "STR-104"
+      ],
+      "editorialStatus": "historiskt",
+      "successor": "STR-104"
     },
     "STR-106": {
-      "function": "Filosofi och vision"
+      "function": "Historiskt symbolutforskande",
+      "note": "Historiskt frågeutkast från 2024. Formuleringar om registrerade valsedlar, arbetsgrupper, lokala avdelningar och mottagande hos väljare är inte belägg för att sådan verksamhet eller registrering finns. Fjärilspartiet är ett initiativ i fröstadiet. Se STR-104 för senare symbolförståelse.",
+      "relatedReading": [
+        "STR-104"
+      ],
+      "editorialStatus": "historiskt",
+      "successor": "STR-104"
     },
     "STR-206": {
-      "function": "Filosofi och vision"
+      "function": "Normativ politisk riktning",
+      "knowledgeStatus": "Normativt diskussionsunderlag; inte antaget",
+      "note": "Omarbetat i H8-C som förslag inför möjligt gemensamt grundande. Tidigare version finns i Git-historiken."
     },
     "STR-207": {
-      "function": "Filosofi och vision"
+      "function": "Existentiell och demokratisk grund",
+      "knowledgeStatus": "Normativt diskussionsunderlag; inte antaget",
+      "note": "Omarbetat i H8-C som förslag inför möjligt gemensamt grundande. Tidigare version finns i Git-historiken."
     },
     "STR-307": {
-      "function": "Filosofi och vision"
+      "function": "Utforskande filosofi och forskningsidéer",
+      "note": "Utforskande filosofiskt och forskningspolitiskt material från 2024. Antaganden om p(∞)=1, oändlig intelligens och medvetandets natur är spekulativa, inte etablerade vetenskapliga resultat eller gemensam politisk grund. Hänvisningar till matematiska resultat, inklusive Gödel, bevisar inte metafysiska slutsatser. Textens forsknings-, utbildnings-, vård- och teknikförslag är inte evidensgranskade i sin helhet och ska inte läsas som vårdrekommendationer. Frivillighet, samtycke, integritet, professionell bedömning och relevant säkerhets- och evidensprövning krävs. STR-101 och STR-207 uttrycker den nyare, metafysiskt pluralistiska orienteringen.",
+      "relatedReading": [
+        "STR-101",
+        "STR-207"
+      ],
+      "knowledgeStatus": "Metafysisk spekulation och idéunderlag; inte evidensgranskat i sin helhet"
     },
     "STR-302": {
-      "function": "Filosofi och vision"
+      "function": "Filosofi och vision",
+      "note": "Internationell vision och normativa förslag från 2024, inte en beskrivning av redan erkända internationella rättigheter i varje del. Utvecklingsmöjligheter ska vara frivilliga, och lokal eller kulturell autonomi får inte åsidosätta individens grundläggande rättigheter. Indikatorer får inte användas för att rangordna människor eller villkora stöd. Se STR-101, STR-206 och STR-011.",
+      "relatedReading": [
+        "STR-101",
+        "STR-206"
+      ],
+      "knowledgeStatus": "Vision och normativa förslag; inte prognos eller genomförandebeslut"
     },
     "STR-110": {
       "function": "Styrningsramverk och metod"
@@ -284,6 +337,18 @@
     },
     "DOKUMENTHIERARKI": {
       "function": "Dokumentförteckning"
+    },
+    "STR-101": {
+      "function": "Förslag till gemensam grund",
+      "knowledgeStatus": "Normativt diskussionsunderlag; inte antaget",
+      "note": "Omarbetat i H8-C som förslag inför möjligt gemensamt grundande. Tidigare version finns i Git-historiken."
+    },
+    "STR-208": {
+      "note": "Tidigare policyförslag, inte färdigutredda stödformer eller rättsliga möjligheter. Anpassningar för minoriteter och olika livssätt bör utformas med berörda människor, utan att tillskriva alla inom en grupp samma behov eller företrädare. Individuella rättigheter, barns rättigheter, informerat samtycke och faktisk möjlighet att lämna en gemenskap ska skyddas. Konkreta AUBI-, identitets- och serviceförslag behöver stämmas av mot nyare policyunderlag, integritet och gällande rätt. Se STR-101, STR-206 och STR-207.",
+      "relatedReading": [
+        "STR-101",
+        "STR-206"
+      ]
     }
   }
 }

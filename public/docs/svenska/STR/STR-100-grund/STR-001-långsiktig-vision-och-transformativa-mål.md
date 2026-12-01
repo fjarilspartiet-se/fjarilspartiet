@@ -2,10 +2,12 @@
 ---
 dokumentid: STR-001
 titel: Långsiktig vision och transformativa mål
-version: 1.0
-senast-uppdaterad: 2024-10-30
+version: 1.1
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och Visionär
+status: Äldre idéunderlag – läs med redaktionell notis H8-C
+omfattning: Redaktionell läsanvisning H8-C; ursprunglig brödtext bevarad
 relaterade-dokument:
 - STR-200 - Politisk strategi
 - STR-300 - Internationell strategi
@@ -14,6 +16,8 @@ relaterade-dokument:
 - OPS-100 - Digital infrastruktur
 
 ---
+
+> **Redaktionell läsanvisning (2026-12-01):** Visionär horisont från 2024. Målen om en värld utan kriminalitet, resursbrist, krig och förtryck uttrycker en riktning, inte förutsägelser om att alla konflikter eller all knapphet kan elimineras. Självförverkligande är frivilligt; minsta nödvändiga styrning förutsätter verklig kapacitet och rättighetsskydd. Läs tillsammans med STR-101 v3.0 och STR-206 v2.0.
 
 ### Inledning
 

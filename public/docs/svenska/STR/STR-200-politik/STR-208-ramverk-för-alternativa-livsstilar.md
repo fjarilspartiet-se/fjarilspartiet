@@ -2,16 +2,20 @@
 ---
 dokumentid: STR-208
 titel: Ramverk för alternativa livsstilar
-version: 1.0
-senast-uppdaterad: 2024-10-29
+version: 1.1
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och teknisk samordnare
+status: Äldre idéunderlag – läs med redaktionell notis H8-C
+omfattning: Redaktionell läsanvisning H8-C; ursprunglig brödtext bevarad
 relaterade-dokument:
   - STR-207 # Ramverk för religiös och andlig mångfald
   - STR-209 # Invandrings- och integrationspolitiskt ramverk
   - STR-401 # En blomstrande framtid - lokal motståndskraft
   - TAK-102 # Svenskt politiskt integrationsramverk
 ---
+
+> **Redaktionell läsanvisning (2026-12-01):** Tidigare policyförslag, inte färdigutredda stödformer eller rättsliga möjligheter. Anpassningar för minoriteter och olika livssätt bör utformas med berörda människor, utan att tillskriva alla inom en grupp samma behov eller företrädare. Individuella rättigheter, barns rättigheter, informerat samtycke och faktisk möjlighet att lämna en gemenskap ska skyddas. Konkreta AUBI-, identitets- och serviceförslag behöver stämmas av mot nyare policyunderlag, integritet och gällande rätt. Se STR-101, STR-206 och STR-207.
 
 # Ramverk för alternativa livsstilar och kulturell självständighet
 ## Stöd för mångfald i livsstilar
