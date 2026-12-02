@@ -13,6 +13,9 @@ relaterade-dokument:
   - TAK-305 # Självbestämmande och personlig utveckling som hälsokomponent
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Äldre kommunikationsidéer. Meningsfullhet och utveckling är möjligheter, inte krav; STR-206 och STR-207 är nyare orientering.
+
+
 # Extern kommunikation om individuell autonomi och utvecklingsmöjligheter
 
 ## Syfte

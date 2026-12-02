@@ -1,3 +1,6 @@
+
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Frivillig reflektionsmall, inte medlemsvillkor eller uppgifter som ska lämnas till initiativet.
+
 **Manifestmall för Fjärilspartiet**  
 *— Ett personligt manifest för en meningsfull tillvaro —*  
 

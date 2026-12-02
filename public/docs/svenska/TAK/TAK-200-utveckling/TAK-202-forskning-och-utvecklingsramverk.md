@@ -13,6 +13,9 @@ relaterade-dokument:
   - STR-401 # En blomstrande framtid - lokal motståndskraft och hållbara matsystem
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Bevarade forskningsidéer. Inga forskningsenheter eller formella samarbeten förutsätts. Forskningens självständighet, källkontroll och mänskligt ansvar enligt TAK-104 gäller som nyare förslag.
+
+
 # Forsknings- och utvecklingsramverk  
 ## Fjärilspartiet
 

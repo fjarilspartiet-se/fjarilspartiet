@@ -1,210 +1,29 @@
 # TAK-106
 ---
 dokumentid: TAK-106
-titel: Konflikthantering och medling
-version: 1.0
-senast-uppdaterad: 2024-10-31
+titel: Oenighet, omsorg och rättvis konflikthantering
+version: 2.0
+status: Utkast för diskussion – H8-F
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och teknisk samordnare
+roll: Grundare
 relaterade-dokument:
-  - TAK-105 # Intern demokrati och hybridstyrning
-  - TAK-101 # Juridiskt ramverk
-  - STR-103 # Etik- och värderingsramverk
-  - OPS-103 # Digital partioperationsplattform - flexibelt styre
+  - TAK-105
+  - TAK-101
+  - MED-102
+  - STR-103
 ---
 
-# Konflikthantering och medling
-## Riktlinjer och processer för konstruktiv konfliktlösning
+# Oenighet, omsorg och rättvis konflikthantering
 
-### 1. Grundprinciper
+Oenighet är en naturlig del av gemensamt politiskt arbete. Det är tillåtet att kritisera grundaren, avvisa en idé, föredra en annan politisk tradition eller lämna ett samarbete. Konflikt behöver inte avslutas i harmoni. Omsorg är också att sätta gränser.
 
-#### 1.1 Värdegrund för konflikthantering
-- Respekt för alla parters perspektiv
-- Fokus på lösningar och lärande
-- Transparens i processen
-- Rättvis och opartisk behandling
-- Konfidentialitet när lämpligt
-- Framtidsinriktad dialog
+Skilj mellan saklig oenighet, organisatorisk intressekonflikt, mellanmänskliga svårigheter och hot, trakasserier eller andra skador. De har inte samma lösning. Saklig oenighet hör hemma i den demokratiska beslutsprocessen. Intressekonflikter kräver synligt ansvar och jävshantering. Medling kan erbjudas när den är frivillig och säker. Vid hot eller akut fara kommer skydd först; extern hjälp kan behövas.
 
-#### 1.2 Förebyggande arbete
-- Tydliga förväntningar och roller
-- Proaktiv kommunikation
-- Regelbunden feedback
-- Tidig intervention vid spänningar
-- Utbildning i kommunikation
-- Byggande av samarbetskultur
+## En enkel väg att hantera svårigheter
 
-### 2. Konflikthanteringsprocessen
+Den som vill kan ta upp frågan direkt, skriftligt eller med en annan betrodd person. Ingen måste först konfrontera den som utsätter dem. Kom överens om vem som kan lyssna och vad som får dokumenteras. Separera vad som är känt från tolkningar och låt berörda bemöta påståenden där det kan ske säkert. Undvik att samla eller sprida uppgifter som inte behövs.
 
-#### 2.1 Nivåer av konflikthantering
+Om en liten grupp saknar en opartisk person, sök en extern och överenskommen granskare eller begränsa åtagandet. Grundaren ska inte ensam avgöra ett klagomål mot sig själv och kalla det oberoende prövning. Om gemensam prövning inte är möjlig får samarbetet pausas; ingen är skyldig att stanna. Vid ett framtida föreningsgrundande behöver stadgarna ange behörighet, skälig information, möjlighet att yttra sig, proportionerliga åtgärder och överprövning. Tillfälligt skydd får inte bli obestämd sanktion utan ny prövning.
 
-**Nivå 1: Direkt dialog**
-- Uppmuntran till öppen kommunikation
-- Stöd för självlösning
-- Grundläggande vägledning
-- Dokumentation av överenskommelser
-
-**Nivå 2: Faciliterad dialog**
-- Neutral facilitator
-- Strukturerade samtal
-- Gemensam problemlösning
-- Skriftliga överenskommelser
-
-**Nivå 3: Formell medling**
-- Utbildad medlare
-- Detaljerad process
-- Bindande överenskommelser
-- Uppföljningsplan
-
-**Nivå 4: Formell konfliktlösning**
-- Konflikthanterings-kommitté
-- Strukturerad process
-- Formella beslut
-- Implementeringsplan
-
-#### 2.2 Eskaleringsprocess
-1. Inledande bedömning av konfliktnivå
-2. Val av lämplig hanteringsnivå
-3. Implementering av vald process
-4. Uppföljning och utvärdering
-5. Dokumentation av lärdomar
-
-### 3. Roller och ansvar
-
-#### 3.1 Konflikthanterare
-**Kvalifikationer:**
-- Utbildning i medling
-- Erfarenhet av facilitering
-- Emotionell intelligens
-- Opartiskhet
-- Dokumentationsförmåga
-
-**Ansvar:**
-- Facilitera dialoger
-- Säkerställa rättvis process
-- Dokumentera överenskommelser
-- Följa upp resultat
-- Identifiera systemiska problem
-
-#### 3.2 Stödstrukturer
-- Konflikthanterings-kommitté
-- Etisk rådgivning
-- Expertresurser
-- Mentorer
-- Digital support
-
-### 4. Specifika processer
-
-#### 4.1 Interpersonella konflikter
-**Process:**
-1. Initial kontakt och bedömning
-2. Separata möten med parterna
-3. Gemensamt dialogmöte
-4. Utveckling av lösningar
-5. Överenskommelse och uppföljning
-
-**Dokumentation:**
-- Mötesanteckningar
-- Överenskommelser
-- Uppföljningsplan
-- Lärdomar
-
-#### 4.2 Strukturella konflikter
-**Process:**
-1. Systemisk analys
-2. Involvering av nyckelaktörer
-3. Utveckling av lösningsförslag
-4. Implementeringsplan
-5. Utvärdering och anpassning
-
-**Dokumentation:**
-- Analysrapport
-- Åtgärdsplan
-- Implementeringsprotokoll
-- Utvärderingsresultat
-
-### 5. Digital konflikthantering
-
-#### 5.1 Online-verktyg
-- Digital mötesplattform
-- Dokumentdelning
-- Anonym feedback
-- Uppföljningssystem
-- Resursbibliotek
-
-#### 5.2 Digital process
-1. Initial kontakt via plattform
-2. Digital bedömning
-3. Online-facilitering
-4. Digital dokumentation
-5. Elektronisk uppföljning
-
-### 6. Särskilda hänsyn
-
-#### 6.1 Kulturell känslighet
-- Kulturell kompetens
-- Anpassade processer
-- Språkligt stöd
-- Kontextuell förståelse
-- Inkluderande metoder
-
-#### 6.2 Maktbalans
-- Identifiering av maktdynamik
-- Utjämnande åtgärder
-- Skydd för utsatta
-- Rättvis representation
-- Säkerställande av röst för alla
-
-### 7. Uppföljning och lärande
-
-#### 7.1 Utvärdering
-- Processutvärdering
-- Resultatbedömning
-- Deltagarfeedback
-- Systematisk analys
-- Identifiering av mönster
-
-#### 7.2 Organisatoriskt lärande
-- Dokumentation av lärdomar
-- Uppdatering av processer
-- Utbildningsanpassning
-- Systemiska förbättringar
-- Kunskapsdelning
-
-### 8. Implementering
-
-#### 8.1 Utbildning
-**Grundläggande:**
-- Konfliktförståelse
-- Kommunikationsfärdigheter
-- Grundläggande medling
-- Dokumentationsrutiner
-
-**Avancerad:**
-- Professionell medling
-- Systemisk konfliktlösning
-- Facilitering av grupper
-- Kulturell kompetens
-
-#### 8.2 Stödresurser
-- Handböcker och guider
-- Mallar och checklistor
-- Utbildningsmaterial
-- Digital resursbank
-- Mentorskap
-
-### 9. Kvalitetssäkring
-
-#### 9.1 Standards
-- Etiska riktlinjer
-- Processkvalitet
-- Dokumentationskrav
-- Konfidentialitet
-- Professionell utveckling
-
-#### 9.2 Övervakning
-- Regelbunden översyn
-- Processgranskning
-- Resultatanalys
-- Feedback-system
-- Förbättringsåtgärder
+Ingen behöver förlåta, delta i medling, avslöja privata erfarenheter eller visa personlig utveckling. Politiska skillnader ska inte omtolkas till psykologisk omognad. Lär av situationen om det går, utan att göra parternas lidande till ett organisationsprojekt.

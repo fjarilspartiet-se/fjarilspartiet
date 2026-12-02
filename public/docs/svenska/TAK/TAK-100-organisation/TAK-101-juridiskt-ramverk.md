@@ -1,305 +1,57 @@
 # TAK-101
 ---
 dokumentid: TAK-101
-titel: Juridiskt ramverk
-version: 1.0
-senast-uppdaterad: 2024-10-29
+titel: Från frö till möjlig förening och politisk organisation
+version: 2.0
+status: Utkast för diskussion – H8-F
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och teknisk samordnare
+roll: Grundare
 relaterade-dokument:
-  - STR-100 # Inledande skiss av grundläggande ramverk
-  - STR-103 # Etik- och värderingsramverk
-  - OPS-104 # Försäkran om icke-korruption för digitala lösningar
-  - OPS-205 # Säkerhetsramverk
-  - TAK-104 # Kvalitetssäkringsramverk
+  - STR-101
+  - STR-200
+  - TAK-105
+  - TAK-103
+  - MED-101
+  - OPS-205
 ---
 
-# Juridiskt Ramverk
-## Fjärilspartiet
+# Från frö till möjlig förening och politisk organisation
 
-### Sammanfattning
+Fjärilspartiet är hittills ett initiativ med en aktiv grundare. Biblioteket är ett förslag och en idéhistoria, inte ett kollektivt antaget program. Fröstadiet beskriver detta faktiska tillstånd, inte en särskild juridisk status. Namnet får gärna finnas redan nu, utan att vi låtsas ha medlemmar, förtroendevalda eller gemensam beslutanderätt.
 
-Fjärilspartiet verkar inom de svenska lagkraven och upprätthåller höga standarder för transparens och etiskt beteende. Detta ramverk beskriver vår juridiska struktur, efterlevnadskrav och operativa procedurer för att säkerställa god styrning och skydd för alla intressenter.
+## Vad behövs i olika situationer?
 
-### Partiregistrering och Struktur
+| Situation | Tillräcklig organisation |
+|---|---|
+| En person utvecklar och publicerar idéer | Tydligt personligt ansvar, säker kontakt och underhåll av materialet. |
+| Några människor vill undersöka något tillsammans | Frivilliga samtal, en gemensamt överenskommen fråga och ansvar för eventuella åtaganden. |
+| Gruppen vill ta gemensamma beslut, äga resurser eller företräda andra | Överenskommelser om mandat, ekonomi, rättigheter och lämplig juridisk form. |
+| Gruppen vill ställa upp i val | Ett uttryckligt gemensamt beslut och kontroll av aktuella valregler, kandidater, kapacitet och ansvar. |
 
-#### Efterlevnad av Valrätten
+Det är inte en trappa med tidsgränser. En studiecirkel kan vara tillräcklig; ett samarbete kan upphöra utan att ha misslyckats. Att bilda en ideell förening är en möjlig väg till gemensamt ägarskap, inte ett villkor för alla politiska initiativ.
 
-**Registreringskrav**
-Vi följer fullständig efterlevnad av svensk valrätt genom:
-- Officiell registrering hos Valmyndigheten
-- Skyddad registrering av partinamn och symbol
-- Korrekt design och registrering av valsedlar
-- Uppfyllande av alla krav för valdeltagande
-- Organiserad insamling av underskrifter vid behov
-- Följsamhet till tidsfrister för registrering
+## Fyra skilda frågor
 
-**Organisatorisk Struktur**
-Vårt parti är strukturerat som:
-- Huvudparti: Ideell förening
-- Lokala avdelningar: Oberoende ideella föreningar
-- Specifika projekt: Projektspecifika juridiska enheter
-- Möjlig forskningsstiftelse: För akademiskt arbete
+Valmyndighetens vägledning skiljer bildandet av ett parti från anmälan om valdeltagande och den frivilliga registreringen av partibeteckning. Ett parti behöver inte ha en viss organisationsform eller ett visst antal medlemmar för att anmäla deltagande. Registrering av beteckning ger särskilt namnskydd och möjliggör anmälan av kandidater för låsta listor. Kontrollera regler, behörighet och tidsfrister för det aktuella valet innan något lämnas in.
 
-#### Ledarskap och Styrning
-- Medlemmarna har den högsta beslutande makten
-- Styrelsen har den verkställande makten
-- Specialiserade kommittéer hanterar specifika funktioner
-- Tydliga ansvarslinjer och ansvarsfördelning
+Skatteverket anger minst tre personer för att starta en ideell förening, med stadgar och vald styrelse. Organisationsnummer är en separat fråga som kan behövas för exempelvis bankkonto. Föreningsbildning och en eventuell valanmälan är alltså inte samma sak. Ingenting i detta dokument bildar någon förening eller anmäler deltagande.
 
-### Konstitutionellt Ramverk
+## Om människor vill grunda tillsammans
 
-#### Partiets Stadgar
+Börja med att gemensamt avgöra om en organisation alls behövs. Ett möjligt grundandemöte förbereds med ett tydligt förslag till ändamål, stadgar och dagordning. Varje deltagare ska kunna föreslå andra formuleringar, även ändringar av STR-101 och STR-200. Ingen behöver acceptera bibliotekets alla ståndpunkter för att delta i samtalet. Om en förening bildas beslutar de faktiska grundarna om namn, ändamål, medlemskap och utträde, rösträtt, möten, styrelse, delegation, ekonomi, granskning, uteslutning, stadgeändring och upplösning. Ta ställning till jäv, tillgänglighet, överprövning och ansvar för personuppgifter. Kontrollera förenings- och valrättsliga krav vid det faktiska beslutet.
 
-Våra stadgar definierar tydligt:
-- Partiets syfte och kärnvärden
-- Medlemskriterier och processer
-- Fullständig styrningsstruktur
-- Beslutsfattande procedurer
-- Medlemmars rättigheter och skyldigheter
-- Processer och krav för ändringar
+Protokollför fattade beslut, ansvariga och eventuella reservationer; skilj beslut från diskussionsanteckningar. Hantera personuppgifter med lämpligt skydd. Ett grundandeprotokoll får inte ersättas med en AI-genererad sammanfattning eller tillskrivas personer som inte har samtyckt till medverkan.
 
-#### Operativa Reglementen
+## Det gemensamma ägarskapet måste bli verkligt
 
-**Styrningsstruktur**
-- Styrelsens sammansättning och valprocedurer
-- Kommittétyper och ansvarsområden
-- Bildande av avdelningar och deras rätt till autonomi
-- Koordineringsmekanismer
+Grundaren har i dag faktisk kontroll över bland annat webbplats, konton och publicering. Detta är inte ett demokratiskt mandat. Innan en gemensam organisation påstår sig ha kontroll behöver de berörda komma överens om namn, domän, innehållslicenser, kod, åtkomst, kostnader och överlämning. Inventera vad som kan överlåtas, vad som bara kan licensieras och vad som behöver ligga kvar hos självständiga projekt. Avtala om återställningsvägar och vad som sker om en ansvarig lämnar. Inga privata konton eller kontaktuppgifter övergår automatiskt. Ingen permanent grundarvetorätt förutsätts. Grundaren får föreslå och kandidera på samma demokratiska villkor som andra enligt framtida stadgar.
 
-**Operativa Procedurer**
-- Krav på mötesfrekvens
-- Tidsfrister för möteskallelser
-- Kvorumkrav
-- Röstningsmetoder och trösklar
-- Krav på dokumentation
-- Procedurer för ekonomisk förvaltning
+## Officiella ingångar (kontrollerade 2026-12-01)
 
-### Integritet och Dataskydd
+- [Valmyndigheten – Att bilda parti och ställa upp i val](https://www.val.se/stalla-upp-i-val/anmala-parti-till-val/att-bilda-parti-och-stalla-upp-i-val)
+- [Skatteverket – Starta en ideell förening](https://www.skatteverket.se/foreningar/driva/ideellforening/startaenideellforening.4.70ac421612e2a997f85800028338.html)
+- [IMY – Föreningars behandling av personuppgifter](https://www.imy.se/verksamhet/dataskydd/dataskydd-pa-olika-omraden/forening)
+- [Kammarkollegiet – Insyn i partiers finansiering](https://www.kammarkollegiet.se/vara-tjanster/insyn-i-partiers-finansiering)
 
-#### GDPR Efterlevnad
-
-**Kärnkrav**
-Vi upprätthåller strikt dataskydd genom:
-- Utsedd Dataskyddsombud
-- Regelbundna konsekvensbedömningar av dataskydd
-- Omfattande personuppgiftsbiträdesavtal
-- Säkra procedurer för hantering av medlemsdata
-- Tydliga regler för datalagring
-- Skyddade rättigheter för registrerade
-
-#### Säkerhet för Digital Plattform (DPOP)
-
-**Datahantering**
-- Säkra datalagringsplatser
-- Stark krypteringsstandard
-- Strikta åtkomstkontroller
-- Tydliga begränsningar för datasyfte
-- Hantering av samtycke
-- Begränsningar för datadelning
-
-**Säkerhetsåtgärder**
-- Tekniska skyddssystem
-- Organisatoriska säkerhetsrutiner
-- Övervakning och respons vid säkerhetsincidenter
-- Regelbundna säkerhetsrevisioner
-- Incidentrapportering
-- Externa säkerhetskontroller
-
-### Immateriella Rättigheter
-
-#### Skydd av Partitillgångar
-
-**Skyddade Element**
-Vi upprätthåller juridiskt skydd för:
-- Partinamn och logotyp
-- Kampanjmaterial och design
-- Policydokument och publikationer
-- Medieinnehåll och produktioner
-- Digitala tillgångar och plattformar
-- Utbildningsmaterial
-
-**DPOP-Programvara**
-Vår digitala plattform drivs under:
-- Anpassad öppen källkodslicens
-- Tydliga användningsriktlinjer
-- Specifika regler för modifiering
-- Krav på tilldelning
-- Ramar för bidrag
-- Protokoll för distribution
-
-### Medlemmarnas Rättigheter och Skyldigheter
-
-#### Medlemsavtal
-
-**Medlemmars Rättigheter**
-Varje medlem har rätt till:
-- Demokratiskt deltagande i beslut
-- Tillgång till partiinformation
-- Integritetsskydd
-- Överklagandeprocedurer
-- Likabehandling
-- Stödtjänster
-
-**Medlemmarnas Skyldigheter**
-Medlemmarna förväntas:
-- Följa uppförandekoden
-- Delta konstruktivt
-- Bibehålla konfidentialitet vid behov
-- Stödja partiets värderingar
-- Följa partiets regler
-- Bidra till gemensamma mål
-
-### Konfliktlösning
-
-#### Intern Konflikthantering
-
-**Medlingsprocess**
-- Första försöket till informell lösning
-- Strukturerad medling vid behov
-- Tydliga dokumentationskrav
-- Specifika tidsramar
-- Rättvis hörandeprocedur
-- Överklagandemöjligheter
-
-**Genomdrivande**
-- Stegvis responsystem
-- Klara konsekvenser
-- Möjligheter till rehabilitering
-- Dokumentationskrav
-- Regelbunden granskning
-- Överklagandemekanismer
-
-#### Extern Konflikthantering
-
-**Juridiskt Ombud**
-- Tillgång till juridisk rådgivning
-- Tydliga representativa protokoll
-- Dokumentationskrav
-- Responsprocedurer
-- Riktlinjer för förlikning
-- Överklagandeprocesser
-
-**Allmän Kommunikation**
-- Kommunikationsprotokoll
-- Medierespons riktlinjer
-- Tredjepartsmedling alternativ
-- Dokumentation av lösningar
-- Protokoll för offentliga uttalanden
-- Uppföljningsprocedurer
-
-### Ekonomisk Efterlevnad
-
-#### Rapporteringskrav
-
-**Regelbundna Rapporter**
-Vi upprätthåller:
-- Detaljerade årliga finansiella rapporter
-- Kampanjfinansieringsrapporter
-- Ansvar för offentlig finansiering
-- Dokumentation för skattekontroll
-- Omfattande donationsregister
-- System för utgiftsspårning
-
-#### Revisionsprocedurer
-
-**Intern Revision**
-- Kvartalsvisa granskningar
-- Omfattande omfattning
-- Rapportering till styrelsen
-- Uppdateringar till medlemmarna
-- Uppföljningsprocedurer
-- Spårning av förbättringar
-
-**Extern Revision**
-- Årliga professionella revisioner
-- Kontroller av lagstadgad efterlevnad
-- Granskning av bidragskrav
-- Offentliga redovisningsrapporter
-- Oberoende verifiering
-- Responsprotokoll
-
-### Försäkring och Ansvar
-
-#### Försäkringsskydd
-
-**Nödvändiga Försäkringar**
-Vi upprätthåller försäkring för:
-- Styrelseansvar
-- Offentliga evenemang
-- Skydd av egendom
-- Cybersäkerhet
-- Professionella aktiviteter
-- Allmän verksamhet
-
-#### Riskhantering
-
-**Bedömningsprocess**
-Regelbunden granskning av:
-- Finansiella risker
-- Operativa risker
-- Juridisk efterlevnad
-- Säkerhetshot
-- Reputationshantering
-- Miljöfaktorer
-
-**Förmildrande Strategier**
-- Policys för riskreduktion
-- Träningsprogram
-- Övervakningssystem
-- Responsprotokoll
-- Granskningsprocedurer
-- Anpassningsprocesser
-
-### Partnerskap och Avtal
-
-#### Avtalsramverk
-
-**Utveckling av Partnerskap**
-- Tydliga kriterier för partnerskap
-- Due diligence krav
-- Användning av avtalsmallar
-- Granskningsprocedurer
-- Godkännandeprocesser
-- Övervakningssystem
-
-**Dokumentationskrav**
-- Granskning av juridiskt ombud
-- Säkra dokumentlagringsplatser
-- System för åtkomstkontroll
-- Retentionsscheman
-- Förfaranden för avfallshantering
-- Säkerhetskopieringskrav
-
-### Upplösningsprocedurer
-
-#### Frivillig Upplösning
-
-**Krav för Processen**
-- Procedurer för medlemsomröstning
-- Planer för tillgångsfördelning
-- Protokoll för datahantering
-- Medlemsinformationskrav
-- Kommunikationsplaner till allmänheten
-- Juridiska inlämningsprocedurer
-
-#### Ofrivillig Upplösning
-
-**Juridisk Efterlevnad**
-- Efterlevnad av lagstadgade krav
-- Procedurer för myndighetsanmälan
-- Hantering av tidslinjer
-- Redovisning av tillgångar
-- Fördelningsprocedurer
-- Slutrapportering
-
-### Efterlevnadsövervakning
-
-#### Översyn och Uppdatering av Ramverket
-
-- Regelbunden granskning och uppdatering
-- Medlemsövervakning
-- Styrelsens övervakning
-- Övervakning av regulatorisk efterlevnad
-- Hantering av feedback
-- Anpassningsprocesser
+Detta är orientering, inte juridiskt besked om initiativets faktiska registrering, avtal, skatter eller databehandling. Inget anspråk på full efterlevnad görs.

@@ -1,3 +1,6 @@
+
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Äldre introduktion och vision. Läs STR-101, STR-200 och MED-101 för nuvarande orientering; inga etablerade medlemmar eller piloter förutsätts.
+
 # Fjärilspartiet
 ## Ett parti för systemisk samhällsförnyelse
 

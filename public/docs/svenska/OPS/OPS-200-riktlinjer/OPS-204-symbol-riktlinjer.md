@@ -13,6 +13,9 @@ relaterade-dokument:
   - OPS-202 # Kommunikationsstrategi
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Symbolhistorik och formgivningsidéer. Hemsidans nuvarande identitet är ett grundarförslag, inte en antagen grafisk manual.
+
+
 # Fjärilspartiets levande symbol
 ## En guide till vår fjärilsidentitet
 

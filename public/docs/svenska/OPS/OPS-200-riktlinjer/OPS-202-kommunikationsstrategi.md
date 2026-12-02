@@ -14,6 +14,9 @@ relaterade-dokument:
   - TAK-104 # Kvalitetssäkringsramverk
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Äldre kommunikationsstrategi. Initiativet har inte etablerade kommunikationsteam eller antaget budskap; offentlig information ska redovisa fröstadiet och öppna frågor.
+
+
 # Kommunikationsstrategi  
 ## Fjärilspartiet
 

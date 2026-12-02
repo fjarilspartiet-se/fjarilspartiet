@@ -1,3 +1,6 @@
+
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Historisk medlemsguide, inte en aktuell registrerings- eller introduktionsprocess.
+
 # Guide för nya medlemmar i Fjärilspartiet
 ## Välkommen till vår gemenskap! 🦋
 

@@ -1,3 +1,6 @@
+
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Historisk medlemsguide; ingen medlemsorganisation finns i det beskrivna fröstadiet.
+
 # Guide för nya medlemmar
 ## Välkommen till Fjärilspartiet! 🦋
 

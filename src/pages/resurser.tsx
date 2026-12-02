@@ -1,5 +1,5 @@
 import MainLayout from '../layouts/MainLayout';
-import { Book, Network, Brain, Heart, Globe, School, Share2, Copy, Check, ArrowRight, Sprout } from 'lucide-react';
+import { Book, Network, Brain, Heart, Globe, School, Share2, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 import SystemsThinkingCourse from '../components/SystemsThinkingCourse';
 import SEO from '../components/SEO';
@@ -15,65 +15,15 @@ export default function ResourcesPage() {
       <MainLayout>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 
-          {/* Social Media Kit Section - Add this after the "Studiegrupper" section */}
           <div className="mt-12 bg-blue-50 p-8 rounded-lg">
             <div className="flex items-center mb-4">
               <Share2 className="w-6 h-6 text-blue-600 mr-2" />
-              <h2 className="text-2xl font-bold">Sociala medier delningskit</h2>
+              <h2 className="text-2xl font-bold">Äldre delningsmaterial</h2>
             </div>
-            <p className="text-gray-600 mb-4">
-              Hjälp till att sprida Fjärilspartiets budskap med vårt kompletta delningskit för sociala medier.
-              Hämta färdiga mallar, infografik och grafik som är lätta att anpassa och dela.
-            </p>
-            <div className="grid sm:grid-cols-2 gap-6 mb-6">
-              <div className="bg-white p-6 rounded-lg shadow-sm">
-                <h3 className="font-semibold mb-2">Innehåller:</h3>
-                <ul className="space-y-2 text-gray-600">
-                  <li className="flex items-center">
-                    <Copy className="w-4 h-4 text-blue-600 mr-2" />
-                    Citatmallar i olika format
-                  </li>
-                  <li className="flex items-center">
-                    <Brain className="w-4 h-4 text-purple-600 mr-2" />
-                    AUBI och systemtänkande infografik
-                  </li>
-                  <li className="flex items-center">
-                    <Sprout className="w-4 h-4 text-teal-600 mr-2" />
-                    Grafik för transformationsprocessen
-                  </li>
-                </ul>
-              </div>
-              <div className="bg-white p-6 rounded-lg shadow-sm">
-                <h3 className="font-semibold mb-2">Fördelar:</h3>
-                <ul className="space-y-2 text-gray-600">
-                  <li className="flex items-center">
-                    <Check className="w-4 h-4 text-green-600 mr-2" />
-                    SVG-filer som är lätta att anpassa
-                  </li>
-                  <li className="flex items-center">
-                    <Check className="w-4 h-4 text-green-600 mr-2" />
-                    Färdiga PNG-filer för direkt delning
-                  </li>
-                  <li className="flex items-center">
-                    <Check className="w-4 h-4 text-green-600 mr-2" />
-                    Professionell design med partiets visuella identitet
-                  </li>
-                  <li className="flex items-center">
-                    <Check className="w-4 h-4 text-green-600 mr-2" />
-                    Texter och riktlinjer för effektiv kommunikation
-                  </li>
-                </ul>
-              </div>
-            </div>
-            <Link 
-              href="/social-media-kit" 
-              className="btn-primary inline-flex items-center"
-            >
-              Utforska sociala medier delningskitet
-              <ArrowRight className="w-4 h-4 ml-2" />
-            </Link>
+            <p className="text-gray-600 mb-4">Det tidigare delningskitet speglar äldre idéer. Katalogen är pausad i väntan på en separat innehållsgranskning. De reviderade texterna i idébiblioteket är en bättre ingång till initiativets nuvarande orientering.</p>
+            <Link href="/social-media-kit" className="btn-primary inline-flex items-center">Om det äldre delningsmaterialet <ArrowRight className="w-4 h-4 ml-2" /></Link>
           </div>
-                    
+
           <h1 className="text-4xl my-16 font-bold text-center mb-12">
             Resurser för utveckling och fördjupning
           </h1>
@@ -126,8 +76,7 @@ export default function ResourcesPage() {
                   <h3 className="font-semibold mb-2">Spiralize.org</h3>
                   <p className="text-gray-600 mb-2">
                     Ett interaktivt verktyg för att utforska och förstå hur värderingar och 
-                    världsbilder utvecklas. Hjälper dig förstå den utvecklingspsykologiska grunden 
-                    för partiets systemiska approach.
+                    världsbilder utvecklas. Ett fristående utforskande av utvecklingsmodeller, inte en grund för människors rättigheter eller inflytande.
                   </p>
                   <a 
                     href="https://spiralize.org" 
@@ -142,7 +91,7 @@ export default function ResourcesPage() {
                 <div>
                   <h3 className="font-semibold mb-2">DidiS & DPOP - Digital demokrati</h3>
                   <p className="text-gray-600 mb-2">
-                    Våra open source-plattformar för demokratiskt deltagande och transparens:
+                    Fristående digitala idéprojekt. De är inte nödvändiga för att delta i Fjärilspartiets fröstadium:
                   </p>
                   <ul className="list-disc list-inside text-gray-600 space-y-2 mb-4">
                     <li className="hover:bg-blue-50 p-2 rounded transition-colors">
@@ -341,10 +290,7 @@ export default function ResourcesPage() {
               <h2 className="text-2xl font-bold">AI-verktyg för systemtänkande</h2>
             </div>
             <p className="text-gray-600 mb-6">
-              På Fjärilspartiet använder vi aktivt AI-assistenter som samarbetspartners för att hantera komplexa 
-              utmaningar och utveckla systemiska lösningar. Dessa verktyg kan förstärka mänsklig kreativitet, 
-              bidra med olika perspektiv och hjälpa till att syntetisera komplex information till 
-              användbara insikter.
+              Grundaren har använt AI-assistenter för idéarbete och granskning. Verktygen kan bidra med perspektiv, men deras svar är inte oberoende bekräftelse eller gemensamma beslut. Deltagande kräver inte AI.
             </p>
             
             <div className="grid md:grid-cols-3 gap-6 mb-8">
@@ -397,9 +343,9 @@ export default function ResourcesPage() {
               </div>
             </div>
             
-            <h3 className="font-semibold mt-4 mb-2">Vår process för systemiskt AI-engagemang</h3>
+            <h3 className="font-semibold mt-4 mb-2">Ett möjligt arbetssätt med AI</h3>
             <p className="text-gray-600 mb-2">
-              Vi har utvecklat en metodik för att använda AI-verktyg som överensstämmer med vårt systemiska tankesätt:
+              Ett möjligt utforskande arbetssätt, inte en verifierad metod för säkerhet eller sanning:
             </p>
             
             <ol className="list-decimal list-inside text-gray-600 space-y-6 mt-4">
@@ -423,7 +369,7 @@ export default function ResourcesPage() {
               <li className="hover:bg-blue-50 p-3 rounded transition-colors">
                 <span className="font-medium">Triangulera och syntetisera</span>
                 <p className="ml-6 mt-1">
-                  Dela svar mellan olika AI-verktyg, be om kritik och förfining av initiala förslag, 
+                  Jämför AI-svar när det är lämpligt; dela inte känsliga eller konfidentiella uppgifter. Kontrollera originalkällor och be om kritik av initiala förslag,
                   identifiera punkter där svar sammanfaller eller skiljer sig åt, och syntetisera flera 
                   perspektiv till integrerade metoder.
                 </p>
@@ -465,9 +411,7 @@ export default function ResourcesPage() {
               <Brain className="w-8 h-8 text-purple-600 mb-4" />
               <h3 className="font-semibold mb-2">Utvecklingspsykologi</h3>
               <p className="text-gray-600">
-                Fördjupa dig i hur människor och samhällen utvecklas genom olika stadier 
-                av mognad och komplexitet. Förståelse för dessa mönster hjälper oss designa 
-                system som främjar både individuell och kollektiv utveckling.
+                Utforska olika modeller för mänsklig utveckling och deras begränsningar. De är inte en etablerad rangordning av människors mognad eller rättigheter.
               </p>
             </div>
 
@@ -486,9 +430,7 @@ export default function ResourcesPage() {
               <Globe className="w-8 h-8 text-blue-600 mb-4" />
               <h3 className="font-semibold mb-2">Global transformation</h3>
               <p className="text-gray-600">
-                Förstå hur lokala förändringar kan skapa positiva kedjereaktioner som transformerar 
-                hela samhället. Genom att arbeta med naturliga utvecklingsmönster kan små, välplanerade 
-                insatser få omfattande effekter.
+                Undersök hur lokala förändringar kan påverka andra delar av samhället, både konstruktivt och destruktivt. Effekterna beror på förutsättningar och behöver bedömas.
               </p>
             </div>
           </div>

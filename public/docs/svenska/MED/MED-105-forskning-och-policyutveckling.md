@@ -13,6 +13,9 @@ relaterade-dokument:
   - STR-102 # Bas i p(∞)=1
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Bevarad idé om gemensamt lärande. Inga arbetsgrupper eller krav på att acceptera metafysiska premisser. Forskning får motsäga förslagen.
+
+
 # Forskning och policyutveckling
 ## Guide för att bidra till partiets kunskapsbas och policy
 

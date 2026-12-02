@@ -153,6 +153,15 @@
     "STR-107",
     "STR-212",
     "STR-303",
+    "MED-101",
+    "TAK-101",
+    "TAK-105",
+    "TAK-106",
+    "TAK-103",
+    "TAK-104",
+    "TAK-107",
+    "MED-108",
+    "OPS-205",
     "STR-001",
     "STR-103",
     "STR-104",
@@ -445,19 +454,39 @@
     },
     "GUIDE-101": {
       "editorialStatus": "historiskt",
-      "note": "Äldre introduktions- eller medlemsmaterial. Initiativet är fortfarande i fröstadiet; se Om initiativet och Var med från början."
+      "note": "Historisk medlemsguide; ingen medlemsorganisation finns i det beskrivna fröstadiet.",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "successor": "MED-101",
+      "relatedReading": [
+        "MED-101"
+      ]
     },
     "GUIDE-TILL-NYA-MEDLEMMAR": {
       "editorialStatus": "historiskt",
-      "note": "Äldre introduktions- eller medlemsmaterial. Initiativet är fortfarande i fröstadiet; se Om initiativet och Var med från början."
+      "note": "Historisk medlemsguide, inte en aktuell registrerings- eller introduktionsprocess.",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "successor": "MED-101",
+      "relatedReading": [
+        "MED-101"
+      ]
     },
     "V-LKOMSTMEDDELANDE": {
       "editorialStatus": "historiskt",
-      "note": "Äldre introduktions- eller medlemsmaterial. Initiativet är fortfarande i fröstadiet; se Om initiativet och Var med från början."
+      "note": "Historiskt välkomstmeddelande, inte ett utskick eller bekräftelse av medlemskap.",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "successor": "MED-101",
+      "relatedReading": [
+        "MED-101"
+      ]
     },
     "FJ-RILSPARTIET-INTRO": {
       "editorialStatus": "historiskt",
-      "note": "Äldre introduktions- eller medlemsmaterial. Initiativet är fortfarande i fröstadiet; se Om initiativet och Var med från början."
+      "note": "Äldre introduktion och vision. Läs STR-101, STR-200 och MED-101 för nuvarande orientering; inga etablerade medlemmar eller piloter förutsätts.",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "successor": "STR-101",
+      "relatedReading": [
+        "STR-101"
+      ]
     },
     "DOKUMENTHIERARKI": {
       "function": "Dokumentförteckning"
@@ -465,7 +494,7 @@
     "STR-101": {
       "function": "Förslag till gemensam grund",
       "knowledgeStatus": "Normativt diskussionsunderlag; inte antaget",
-      "note": "Omarbetat i H8-C som förslag inför möjligt gemensamt grundande. Tidigare version finns i Git-historiken."
+      "note": "Riktad precisering i H8-F: fröstadiet beskriver faktisk organisation och mandat, inte ett juridiskt registreringskrav. Övrig grund bevarad."
     },
     "STR-208": {
       "note": "Tidigare policyförslag, inte färdigutredda stödformer eller rättsliga möjligheter. Anpassningar för minoriteter och olika livssätt bör utformas med berörda människor, utan att tillskriva alla inom en grupp samma behov eller företrädare. Individuella rättigheter, barns rättigheter, informerat samtycke och faktisk möjlighet att lämna en gemenskap ska skyddas. Konkreta AUBI-, identitets- och serviceförslag behöver stämmas av mot nyare policyunderlag, integritet och gällande rätt. Se STR-101, STR-206 och STR-207.",
@@ -1142,6 +1171,266 @@
       "editorialStatus": "historiskt",
       "successor": "STR-200",
       "knowledgeStatus": "Historisk designskiss; inte aktuell plan eller genomförd verksamhet"
+    },
+    "TAK-101": {
+      "editorialStatus": "utkast",
+      "function": "Organisationsunderlag",
+      "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
+      "relatedReading": [
+        "STR-101",
+        "STR-200",
+        "TAK-105",
+        "TAK-103"
+      ]
+    },
+    "TAK-105": {
+      "editorialStatus": "utkast",
+      "function": "Organisationsunderlag",
+      "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
+      "relatedReading": [
+        "TAK-101",
+        "TAK-106",
+        "TAK-103",
+        "STR-213"
+      ]
+    },
+    "TAK-106": {
+      "editorialStatus": "utkast",
+      "function": "Organisationsunderlag",
+      "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
+      "relatedReading": [
+        "TAK-105",
+        "TAK-101",
+        "MED-102",
+        "STR-103"
+      ]
+    },
+    "TAK-103": {
+      "editorialStatus": "utkast",
+      "function": "Organisationsunderlag",
+      "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
+      "relatedReading": [
+        "TAK-101",
+        "TAK-105",
+        "TAK-104",
+        "OPS-205"
+      ]
+    },
+    "TAK-104": {
+      "editorialStatus": "utkast",
+      "function": "Organisationsunderlag",
+      "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
+      "relatedReading": [
+        "STR-110",
+        "STR-251",
+        "STR-200",
+        "TAK-105"
+      ]
+    },
+    "TAK-107": {
+      "editorialStatus": "utkast",
+      "function": "Organisationsunderlag",
+      "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
+      "relatedReading": [
+        "TAK-101",
+        "TAK-105",
+        "MED-101",
+        "MED-104"
+      ]
+    },
+    "MED-101": {
+      "editorialStatus": "utkast",
+      "function": "Vägledning – öppet deltagande",
+      "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
+      "relatedReading": [
+        "STR-101",
+        "STR-200",
+        "TAK-101",
+        "TAK-105"
+      ]
+    },
+    "MED-108": {
+      "editorialStatus": "utkast",
+      "function": "Vägledning – engagemang",
+      "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
+      "relatedReading": [
+        "MED-101",
+        "TAK-107",
+        "TAK-104",
+        "TAK-105"
+      ]
+    },
+    "OPS-205": {
+      "editorialStatus": "utkast",
+      "function": "Organisationsunderlag",
+      "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
+      "relatedReading": [
+        "TAK-101",
+        "TAK-105",
+        "TAK-106",
+        "STR-220"
+      ]
+    },
+    "TAK-108": {
+      "note": "Äldre ekonomi- och bankrutiner, inte etablerad verksamhet. Inga nya betalningsfunktioner införs. Läs TAK-103 och TAK-101 före gemensam ekonomihantering.",
+      "editorialStatus": "historiskt",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "successor": "TAK-103",
+      "relatedReading": [
+        "TAK-103"
+      ]
+    },
+    "TAK-201": {
+      "note": "Äldre utbildnings- och certifieringsmodell. Deltagande, medlemsrättigheter och politiskt inflytande ska inte kräva introduktionsprogram eller utvecklingscertifikat; specifika uppdrag kan kräva relevant kompetens.",
+      "editorialStatus": "historiskt",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "successor": "MED-108",
+      "relatedReading": [
+        "MED-108"
+      ]
+    },
+    "TAK-202": {
+      "note": "Bevarade forskningsidéer. Inga forskningsenheter eller formella samarbeten förutsätts. Forskningens självständighet, källkontroll och mänskligt ansvar enligt TAK-104 gäller som nyare förslag.",
+      "editorialStatus": "ideunderlag",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "relatedReading": [
+        "TAK-104"
+      ]
+    },
+    "MED-102": {
+      "note": "Praktiska mötesidéer, inte ett schema för etablerade medlemsmöten. Inget harmonikrav, inspelning endast efter lämplig prövning och frivillighet; skilj samtal från bindande beslut. Läs TAK-105 och TAK-106.",
+      "editorialStatus": "ideunderlag",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "relatedReading": [
+        "MED-101"
+      ]
+    },
+    "MED-103": {
+      "note": "Äldre utvecklingsguide. Kodexempel och API:er beskriver inte aktuell drift; DPOP är inte förutsättning för deltagande. Inga personuppgifter i testdata.",
+      "editorialStatus": "historiskt",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "successor": "OPS-205",
+      "relatedReading": [
+        "OPS-205"
+      ]
+    },
+    "MED-104": {
+      "note": "Bevarade lokala projektidéer, inte existerande kapitel eller finansierade aktiviteter. Självständigt samarbete och avgränsat ansvar enligt TAK-107.",
+      "editorialStatus": "ideunderlag",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "relatedReading": [
+        "TAK-107"
+      ]
+    },
+    "MED-105": {
+      "note": "Bevarad idé om gemensamt lärande. Inga arbetsgrupper eller krav på att acceptera metafysiska premisser. Forskning får motsäga förslagen.",
+      "editorialStatus": "ideunderlag",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "relatedReading": [
+        "TAK-104"
+      ]
+    },
+    "MED-106": {
+      "note": "Äldre kommunikationsidéer. Deltagande innebär inte rekryteringsuppdrag eller rätt att företräda andra. Ingen politisk profilering.",
+      "editorialStatus": "ideunderlag",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "relatedReading": [
+        "MED-101"
+      ]
+    },
+    "MED-107": {
+      "note": "Exempel på möjliga synergier, inte pågående projekt eller en nödvändig expansionskedja. Ett projekt får förbli litet.",
+      "editorialStatus": "ideunderlag",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "relatedReading": [
+        "TAK-107"
+      ]
+    },
+    "OPS-101": {
+      "note": "Historisk plattformsskiss, inte beslutad eller driftsatt medlemsinfrastruktur.",
+      "editorialStatus": "historiskt",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "successor": "OPS-205",
+      "relatedReading": [
+        "OPS-205"
+      ]
+    },
+    "OPS-102": {
+      "note": "Historisk teknisk specifikation, inte verifierad eller aktuell implementation. Ingen ny medlemsdatabas eller digital omröstning införs.",
+      "editorialStatus": "historiskt",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "successor": "OPS-205",
+      "relatedReading": [
+        "OPS-205"
+      ]
+    },
+    "OPS-103": {
+      "note": "Äldre styrningsmodul. Demokratisk legitimitet är inte ett växlingsbart teknikläge; läs TAK-105.",
+      "editorialStatus": "historiskt",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "successor": "TAK-105",
+      "relatedReading": [
+        "TAK-105"
+      ]
+    },
+    "OPS-104": {
+      "note": "Etiska antikorruptionsprinciper bevaras som idéer, inte en försäkran om verifierad säkerhet eller full efterlevnad.",
+      "editorialStatus": "ideunderlag",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "relatedReading": [
+        "OPS-205"
+      ]
+    },
+    "OPS-202": {
+      "note": "Äldre kommunikationsstrategi. Initiativet har inte etablerade kommunikationsteam eller antaget budskap; offentlig information ska redovisa fröstadiet och öppna frågor.",
+      "editorialStatus": "historiskt",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "successor": "MED-101",
+      "relatedReading": [
+        "MED-101"
+      ]
+    },
+    "OPS-203": {
+      "note": "Äldre kommunikationsidéer. Meningsfullhet och utveckling är möjligheter, inte krav; STR-206 och STR-207 är nyare orientering.",
+      "editorialStatus": "ideunderlag",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "relatedReading": [
+        "STR-206"
+      ]
+    },
+    "OPS-204": {
+      "note": "Symbolhistorik och formgivningsidéer. Hemsidans nuvarande identitet är ett grundarförslag, inte en antagen grafisk manual.",
+      "editorialStatus": "ideunderlag",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "relatedReading": [
+        "STR-104"
+      ]
+    },
+    "OPS-208": {
+      "note": "Historiskt krisramverk för en större organisation. Inga aktiva kristeam eller särskilda ledarbefogenheter förutsätts; se TAK-105 och OPS-205.",
+      "editorialStatus": "historiskt",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "successor": "OPS-205",
+      "relatedReading": [
+        "OPS-205"
+      ]
+    },
+    "INTRODUKTION-AV-CHATGPT": {
+      "note": "Historisk AI-genererad introduktion, inte oberoende verifiering eller demokratiskt antagen beskrivning.",
+      "editorialStatus": "historiskt",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "successor": "STR-101",
+      "relatedReading": [
+        "STR-101"
+      ]
+    },
+    "PERSONLIGA-MANIFEST-MALL": {
+      "note": "Frivillig reflektionsmall, inte medlemsvillkor eller uppgifter som ska lämnas till initiativet.",
+      "editorialStatus": "ideunderlag",
+      "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
+      "relatedReading": [
+        "MED-101"
+      ]
     }
   }
 }

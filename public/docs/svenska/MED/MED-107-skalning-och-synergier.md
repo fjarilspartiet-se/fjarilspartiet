@@ -13,6 +13,9 @@ relaterade-dokument:
   - STR-401 # En blomstrande framtid - lokal motståndskraft
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Exempel på möjliga synergier, inte pågående projekt eller en nödvändig expansionskedja. Ett projekt får förbli litet.
+
+
 # Skalning och synergier
 ## Guide för att växa och kombinera initiativ
 

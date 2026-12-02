@@ -15,6 +15,9 @@ relaterade-dokument:
 
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Historisk plattformsskiss, inte beslutad eller driftsatt medlemsinfrastruktur.
+
+
 ### Digital plattform för partiverksamhet
 
 #### 1. Kärnfunktioner

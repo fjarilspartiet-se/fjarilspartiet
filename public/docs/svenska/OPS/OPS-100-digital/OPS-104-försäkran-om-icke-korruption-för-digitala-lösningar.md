@@ -14,6 +14,9 @@ relaterade-dokument:
   - TAK-101 # Juridiskt ramverk
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Etiska antikorruptionsprinciper bevaras som idéer, inte en försäkran om verifierad säkerhet eller full efterlevnad.
+
+
 ### 0.2 Säkerställande av icke-korruption
 
 Detta är en avgörande etisk punkt. En politisk rörelse som främjar teknologiska lösningar måste ha starka skyddsåtgärder mot intressekonflikter och orättvisa fördelar. Här är hur detta kan hanteras:

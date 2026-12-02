@@ -1,3 +1,6 @@
+
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Historiskt välkomstmeddelande, inte ett utskick eller bekräftelse av medlemskap.
+
 **Hej och välkommen till Fjärilspartiet! 🦋**
 
 Tack för att du har valt att gå med och bidra till vår vision om en systemisk samhällsförnyelse, vi är så glada att du vill vara med i vår gemenskap! Fjärilspartiet är en plats där vi tillsammans utforskar vägar till positiv samhällsförändring, ett öppet, dynamiskt sammanhang där tanken är fri, och där alla medlemmar har möjlighet att påverka och förnya våra idéer och initiativ. Som en fjäril i utveckling omfamnar vi transformation och växande - både som individer och som grupp.

@@ -13,6 +13,9 @@ relaterade-dokument:
   - STR-401 # En blomstrande framtid - lokal motståndskraft
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Bevarade lokala projektidéer, inte existerande kapitel eller finansierade aktiviteter. Självständigt samarbete och avgränsat ansvar enligt TAK-107.
+
+
 # Lokala initiativ
 ## Guide för att starta och driva lokala projekt
 

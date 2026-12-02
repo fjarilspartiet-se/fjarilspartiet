@@ -32,7 +32,7 @@ export default function MainLayout({ children }: { children: ReactNode }) {
     <footer className="fp-footer"><div className="fp-wrap fp-footer-grid">
       <div><h2>Fjärilspartiet</h2><p>Hjälper Sverige att blomstra.<br/>Ett frö till ett politiskt parti.</p><Link href="/om-oss">Om initiativet och dess ursprung</Link></div>
       <div><h2>Fördjupning</h2><Link href="/dokument">Idébiblioteket</Link><Link href="/blogg">Bloggen</Link><Link href="/manifest">Ditt manifest</Link><Link href="/helhet">Samhällets samband</Link></div>
-      <div><h2>Kontakt och resurser</h2><Link href="/kontakt">Kontakt och integritetsinformation</Link><Link href="/resurser">Resurser och verktyg</Link><Link href="/social-media-kit">Delningsmaterial</Link><a href="https://github.com/BjornKennethHolmstrom/fjarilspartiet">Källkod</a></div>
+      <div><h2>Kontakt och resurser</h2><Link href="/kontakt">Kontakt och integritetsinformation</Link><Link href="/resurser">Resurser och verktyg</Link><Link href="/social-media-kit">Äldre delningsmaterial</Link><a href="https://github.com/BjornKennethHolmstrom/fjarilspartiet">Källkod</a></div>
       <p className="fp-footer-note">© {new Date().getFullYear()} Fjärilspartiet · Innehållet delas öppet under Creative Commons (CC BY-SA 4.0).</p>
     </div></footer>
   </div>;

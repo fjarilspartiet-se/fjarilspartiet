@@ -13,6 +13,9 @@ relaterade-dokument:
   - OPS-104 # Försäkran om icke-korruption för digitala lösningar
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Äldre ekonomi- och bankrutiner, inte etablerad verksamhet. Inga nya betalningsfunktioner införs. Läs TAK-103 och TAK-101 före gemensam ekonomihantering.
+
+
 # Riktlinjer för ekonomisk struktur och hantering
 ## Praktisk guide för partiets ekonomihantering
 

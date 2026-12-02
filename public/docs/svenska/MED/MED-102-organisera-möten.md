@@ -13,6 +13,9 @@ relaterade-dokument:
   - TAK-107 # Lokala kapitel och organisation
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Praktiska mötesidéer, inte ett schema för etablerade medlemsmöten. Inget harmonikrav, inspelning endast efter lämplig prövning och frivillighet; skilj samtal från bindande beslut. Läs TAK-105 och TAK-106.
+
+
 # Organisera möten
 ## En praktisk guide för medlemmar
 

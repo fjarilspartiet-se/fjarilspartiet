@@ -13,6 +13,9 @@ relaterade-dokument:
   - OPS-203 # Extern kommunikation om meningsfull tillvaro
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Äldre kommunikationsidéer. Deltagande innebär inte rekryteringsuppdrag eller rätt att företräda andra. Ingen politisk profilering.
+
+
 # Kommunikation och samhällsdialog
 ## Guide för effektiv och meningsfull kommunikation
 

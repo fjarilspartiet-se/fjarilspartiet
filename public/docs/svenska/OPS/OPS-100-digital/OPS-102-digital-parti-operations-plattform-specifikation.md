@@ -14,6 +14,9 @@ relaterade-dokument:
   - OPS-205 # Säkerhetsramverk
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Historisk teknisk specifikation, inte verifierad eller aktuell implementation. Ingen ny medlemsdatabas eller digital omröstning införs.
+
+
 # Digital Plattform för Partiverksamhet (DPOP)
 ## Teknisk Specifikation v0.1
 

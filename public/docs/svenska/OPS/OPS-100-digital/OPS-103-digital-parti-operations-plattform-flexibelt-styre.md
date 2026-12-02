@@ -13,6 +13,9 @@ relaterade-dokument:
   - TAK-101 # Juridiskt ramverk
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Äldre styrningsmodul. Demokratisk legitimitet är inte ett växlingsbart teknikläge; läs TAK-105.
+
+
 **Flexibel Styrningsmodul**
 
 1. **Kärnmodeller för styrning**

@@ -2,11 +2,11 @@
 ---
 dokumentid: STR-101
 titel: Förslag till gemensam grund – inför Fjärilspartiets möjliga grundande
-version: 3.0
+version: 3.1
 senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
 roll: Initiativets grundare
-status: Utkast för diskussion – H8-C, ej antagen partipolitik
+status: Utkast för diskussion – H8-C, precisering H8-F, ej antagen partipolitik
 relaterade-dokument:
   - STR-001 # Långsiktig vision
   - STR-103 # Etik för jämvikt och sammanlänkning
@@ -28,7 +28,7 @@ relaterade-dokument:
 
 Vad är ett samhälle till för? Inte bara att få hjulen att snurra. Inte heller att tala om för människor vad de ska leva för. Det behöver ge oss verkliga möjligheter att leva, älska, skapa, vila, lära, känna samhörighet och ta ansvar för den värld vi är en del av. Det behöver också kunna skydda oss när vi far illa, lösa gemensamma problem och bära de svåra uppgifter som ingen kan klara ensam.
 
-Fjärilspartiet är ett frö till ett politiskt parti, ännu inte en etablerad eller registrerad partiorganisation. Denna text är grundarens förslag till en riktning, utvecklat med AI-stöd och efter en helhetsgranskning av idébiblioteket. Den är varken ett antaget partiprogram eller ett krav på att framtida medgrundare ska dela varje formulering.
+Fjärilspartiet är ett frö till ett politiskt parti, ännu utan en gemensamt grundad medlemsorganisation. Denna text är grundarens förslag till en riktning, utvecklat med AI-stöd och efter en helhetsgranskning av idébiblioteket. Den är varken ett antaget partiprogram eller ett krav på att framtida medgrundare ska dela varje formulering.
 
 ## 1. Det som är värt att värna
 

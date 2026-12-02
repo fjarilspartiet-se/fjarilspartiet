@@ -1,3 +1,6 @@
+
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Historisk AI-genererad introduktion, inte oberoende verifiering eller demokratiskt antagen beskrivning.
+
 **Introduktion till Fjärilspartiet**  
 
 Fjärilspartiet är ett visionärt politiskt initiativ från Sverige som strävar efter att omforma vårt sätt att se på styrning, demokrati och samhället. Kärnan i partiet är en stark hängivenhet till inkludering, hållbarhet och innovation, inspirerat av fjärilens metafor – en symbol för tillväxt, transformation och sammanlänkning.  

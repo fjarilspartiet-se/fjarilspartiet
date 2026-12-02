@@ -1,176 +1,40 @@
 # MED-101
 ---
 dokumentid: MED-101
-titel: Komma igång som medlem
-version: 1.0
-senast-uppdaterad: 2024-10-31
+titel: Var med från början – en öppen ingång
+version: 2.0
+status: Utkast för diskussion – H8-F
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och teknisk samordnare
+roll: Grundare
 relaterade-dokument:
-  - MED-102 # Organisera möten
-  - MED-103 # Bidra tekniskt
-  - MED-104 # Lokala initiativ
-  - STR-101 # Partigrund
-  - TAK-105 # Intern demokrati och hybridstyrning
+  - STR-101
+  - STR-200
+  - TAK-101
+  - TAK-105
+  - TAK-106
+  - MED-108
 ---
 
-# Komma igång som medlem i Fjärilspartiet
-## En välkomnande guide för alla vägar att delta
+# Var med från början – en öppen ingång
 
-### 1. Din plats i Fjärilspartiet
+Fjärilspartiet är ännu ett frö. Du möter en aktiv grundare och ett omfattande idébibliotek, inte en färdig medlemsorganisation. Du behöver inte läsa allt, dela en metafysisk övertygelse eller hålla med om en viss reform för att samtala. Att ta kontakt innebär inget medlemskap.
 
-#### 1.1 Ett öppet rum för alla
-Välkommen till en rörelse där olika sätt att vara och tänka berikar helheten. Här finns inget "rätt sätt" att delta - varje persons unika väg bidrar till vår gemensamma utveckling. Denna guide erbjuder inspiration och möjligheter, men du väljer själv vilka delar som känns rätt för dig.
+## Vad skulle ett första möte kunna vara?
 
-#### 1.2 Levande värderingar
-- **Mångfald som styrka:** Olika perspektiv och sätt att vara berikar oss alla
-- **Organisk utveckling:** Var och en deltar och växer i sin egen takt
-- **Ömsesidig respekt:** Vi lyssnar på och lär av varandra
-- **Gemensam kreativitet:** Vi skapar och utforskar tillsammans
+Det kan räcka att skriva några rader om en idé, en invändning eller vad du själv längtar efter i samhället. Om det finns ömsesidigt intresse och möjlighet kan ett samtal äga rum på ett sätt som passar båda. Ingen har ett löfte om snabb återkoppling, mentorskap eller en grupp att ansluta sig till. Du behöver inte ange personnummer, politisk profil eller en personlig utvecklingsplan.
 
-### 2. Första stegen
+Ett första gemensamt samtal kan utgå från fyra frågor:
 
-#### 2.1 Grundläggande information
-- Bekräfta din medlemsregistrering
-- Få tillgång till grundläggande dokument
-- Anslut till våra kommunikationskanaler
-- Bekanta dig med vår vision och våra mål
+- Vad vill vi värna eller undersöka?
+- Vad håller vi inte med om, och vad är fortfarande öppet?
+- Finns något litet vi faktiskt vill göra tillsammans?
+- Vill vi fortsätta, vila eller lämna det här?
 
-#### 2.2 Utforska dina intressen
-**Frågor att fundera över:**
-- Vilka samhällsfrågor engagerar dig mest?
-- Hur skulle du vilja bidra till förändring?
-- Vilka färdigheter och erfarenheter vill du dela?
-- Vilket typ av engagemang passar din livssituation?
+Om ni vill dokumentera en idé, kom överens om vad som får publiceras och under vems namn. Ingen deltagare behöver avslöja sin politiska övertygelse offentligt. Möten, inspelningar och fortsatt kontakt är frivilliga. Undvik att tillskriva andra ett ställningstagande genom deras närvaro.
 
-### 3. Olika sätt att vara med
+## Om vi vill bilda något tillsammans
 
-#### 3.1 Personligt deltagande
-**Några möjligheter:**
-- Reflektera och ta in på ditt sätt
-- Delta i samtal när det känns rätt
-- Bidra med dina tankar och insikter
-- Utforska i din egen takt
+Det omfattande idébiblioteket är till för att användas, utmanas och omformas. Det är inte en inträdesexamen. Ett möjligt grundande behöver vara öppet för att ändra ändamål, program, namn, styrning och grundarens roll. TAK-101 ger en orientering om vad som behövs om deltagarna väljer en förening; TAK-105 behandlar demokratiskt ansvar. Ingen organisationsform eller valplan är förutbestämd.
 
-#### 3.2 Gemensamt utforskande
-**Olika vägar:**
-- Vara med i lokala träffar
-- Delta i samtalsgrupper
-- Skapa lärcirklar
-- Forma egna mötesplatser
-
-#### 3.3 Skapande tillsammans
-**Områden att utforska:**
-- Utveckla idéer och visioner
-- Bygga lokal gemenskap
-- Bidra med dina färdigheter
-- Dela kunskap och erfarenheter
-- Starta hållbara initiativ
-
-### 4. Kommunikation och resurser
-
-#### 4.1 Mötesplatser
-**Nuvarande rum för möten:**
-- E-post för den som föredrar det
-- Digitala mötesrum som Discord-servern för gemensamt utforskande
-- Trygga platser för dokumentdelning
-- DPOP som framtida mötesplats
-
-#### 4.2 Resurser att utforska
-**Tillgängligt för dig:**
-- Tankar och visioner i våra grunddokument
-- Inspiration och vägledning
-- Material för lärande
-- Dokumentation från olika projekt
-
-### 5. Din unika gåva
-
-#### 5.1 Utforska olika sätt att vara med
-**Några möjligheter:**
-- Skapa lokal gemenskap
-- Utveckla idéer och visioner
-- Bidra med tekniskt kunnande
-- Dela genom kommunikation
-- Växa tillsammans genom lärande
-- Samordna projekt som känns viktiga
-
-#### 5.2 Låt ditt engagemang växa naturligt
-- Börja där du är
-- Utforska olika vägar
-- Sök och ge stöd när det känns rätt
-- Utvecklas i din takt
-- Dela dina upptäckter
-
-### 6. Levande demokrati
-
-#### 6.1 Gemensamt skapande
-- Dela i samtal
-- Uttryck din röst
-- Föreslå nya vägar
-- Ge ditt perspektiv
-- Bygg förståelse tillsammans
-
-#### 6.2 Lokal blomstring
-- Skapa lokala mötesplatser
-- Forma möten som känns rätt
-- Starta initiativ som berör
-- Hitta andra att växa med
-- Utveckla lokala drömmar
-
-### 7. Ömsesidigt stöd
-
-#### 7.1 Stöd att få
-- Möt andra medlemmar i din takt
-- Dela tankar och frågor
-- Delta i lärande tillsammans
-- Utforska tillgängliga resurser
-- Få tekniskt stöd vid behov
-
-#### 7.2 Stöd att ge
-- Dela det du kan och vill
-- Välkomna nya medlemmar
-- Bidra till vårt gemensamma lärande
-- Var en medvandrare för andra
-- Delta i kunskapsväven
-
-### 8. Nästa steg
-
-#### 8.1 Fördjupa ditt engagemang
-- Utforska olika arbetsgrupper
-- Ta initiativ till projekt
-- Utveckla dina färdigheter
-- Bygg nätverk inom partiet
-- Bidra till partiets utveckling
-
-#### 8.2 Kontinuerlig utveckling
-- Följ partiets utveckling
-- Delta i utvärderingar
-- Ge förslag på förbättringar
-- Dela dina framgångar
-- Lär av utmaningar
-
-### 9. Vanliga frågor
-
-#### 9.1 Om medlemskap
-- Inga medlemsavgifter krävs
-- Flexibelt engagemang
-- Frivilliga bidrag välkomna
-- Öppet för alla som delar våra värderingar
-
-#### 9.2 Om deltagande
-- Anpassa efter din situation
-- Ingen minsta engagemangsnivå
-- Möjlighet att variera över tid
-- Stöd finns tillgängligt
-
-### 10. Kontakt och information
-
-#### 10.1 Viktiga kontakter
-- Grundare och koordinator: Björn Kenneth Holmström
-  - E-post: bjorn.kenneth.holmstrom@gmail.com
-  - Hemsida: [bjornkennethholmstrom.wordpress.com/contact](https://bjornkennethholmstrom.wordpress.com/contact/)
-
-#### 10.2 Dokumentation
-- Åtkomst till partiets dokument via:
-  - [https://tinyurl.com/fjarilspartiets-dokument](https://tinyurl.com/fjarilspartiets-dokument)
-  - [https://github.com/BjornKennethHolmstrom/fjarilspartiet](https://github.com/BjornKennethHolmstrom/fjarilspartiet)
+[Kontakt och integritetsinformation](/kontakt) · [Förslag till gemensam grund](/dokument?doc=str-101) · [Olika sätt att bidra](/dokument?doc=med-108)

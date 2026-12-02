@@ -13,6 +13,9 @@ relaterade-dokument:
   - TAK-104 # Kvalitetssäkringsramverk
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Historiskt krisramverk för en större organisation. Inga aktiva kristeam eller särskilda ledarbefogenheter förutsätts; se TAK-105 och OPS-205.
+
+
 # Krishantering och resiliensstrategier  
 ## Fjärilspartiet  
 

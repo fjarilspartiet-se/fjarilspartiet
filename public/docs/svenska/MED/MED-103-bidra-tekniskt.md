@@ -13,6 +13,9 @@ relaterade-dokument:
   - OPS-104 # Försäkran om icke-korruption för digitala lösningar
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Äldre utvecklingsguide. Kodexempel och API:er beskriver inte aktuell drift; DPOP är inte förutsättning för deltagande. Inga personuppgifter i testdata.
+
+
 # Bidra tekniskt
 ## Guide för tekniska bidrag till Fjärilspartiet
 

@@ -107,18 +107,18 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 
 ### TAK-100 – Organisation
 
-- TAK-101 – Juridiskt ramverk
+- TAK-101 – Från frö till möjlig förening och politisk organisation (utkast)
 - TAK-102 – Svenskt politiskt integrationsramverk (historiskt)
-- TAK-103 – Finansiellt ramverk
-- TAK-104 – Kvalitetssäkringsramverk
-- TAK-105 – Intern demokrati och hybridstyrning
-- TAK-106 – Konflikthantering och medling
-- TAK-107 – Lokala kapitel och organisation
-- TAK-108 – Riktlinjer för ekonomisk struktur och hantering
+- TAK-103 – Resurser, ekonomi och oberoende (utkast)
+- TAK-104 – Kvalitet, kunskap och mänskligt ansvar (utkast)
+- TAK-105 – Gemensamt ägarskap och intern demokrati (utkast)
+- TAK-106 – Oenighet, omsorg och rättvis konflikthantering (utkast)
+- TAK-107 – Lokala initiativ och självständig samverkan (utkast)
+- TAK-108 – Riktlinjer för ekonomisk struktur och hantering (historiskt)
 
 ### TAK-200 – Utveckling
 
-- TAK-201 – Utbildnings- och träningsramverk
+- TAK-201 – Utbildnings- och träningsramverk (historiskt)
 - TAK-202 – Forsknings- och utvecklingsramverk
 - TAK-203 – Utbildningspolitiskt ramverk (historiskt)
 - TAK-204 – Svensk utbildningsintegration
@@ -149,9 +149,9 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 
 ### OPS-100 – Digital
 
-- OPS-101 – Skiss av partiets operationsplattform
-- OPS-102 – Digital partioperationsplattform - specifikation
-- OPS-103 – Digital partioperationsplattform - flexibelt styre
+- OPS-101 – Skiss av partiets operationsplattform (historiskt)
+- OPS-102 – Digital partioperationsplattform - specifikation (historiskt)
+- OPS-103 – Digital partioperationsplattform - flexibelt styre (historiskt)
 - OPS-104 – Försäkran om icke-korruption för digitala lösningar
 - OPS-105 – DidiS - ramverk för digitalt deltagande (utkast)
 - OPS-106 – Vårt förhållningssätt till A.I. (artificiell intelligens)
@@ -159,13 +159,13 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 ### OPS-200 – Riktlinjer
 
 - OPS-201 – Konkreta åtgärdsplaner (historiskt)
-- OPS-202 – Kommunikationsstrategi
+- OPS-202 – Kommunikationsstrategi (historiskt)
 - OPS-203 – Extern kommunikation om individuell autonomi och utvecklingsmöjligheter
 - OPS-204 – Symbolriktlinjer
-- OPS-205 – Säkerhetsramverk
+- OPS-205 – Enkel säkerhet, integritet och kontinuitet (utkast)
 - OPS-206 – Utbildning implementeringsriktlinjer (historiskt)
 - OPS-207 – Exempel på utbildningsprojekt
-- OPS-208 – Krishantering och resiliensstrategier
+- OPS-208 – Krishantering och resiliensstrategier (historiskt)
 - OPS-209 – Adaptiv policyutveckling och feedbackmekanismer
 
 ### OPS-300 – Teknik
@@ -180,14 +180,14 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 
 - GUIDE-101 – Guide för nya medlemmar (historiskt)
 - GUIDE-TILL-NYA-MEDLEMMAR – Guide för nya medlemmar i Fjärilspartiet (historiskt)
-- MED-101 – Komma igång som medlem
+- MED-101 – Var med från början – en öppen ingång (utkast)
 - MED-102 – Organisera möten
-- MED-103 – Bidra tekniskt
+- MED-103 – Bidra tekniskt (historiskt)
 - MED-104 – Lokala initiativ
 - MED-105 – Forskning och policyutveckling
 - MED-106 – Kommunikation och samhällsdialog
 - MED-107 – Skalning och synergier
-- MED-108 – Engagemangsväg & Medlemsutveckling
+- MED-108 – Ett landskap av engagemang (utkast)
 
 ## Fallstudier och scenarier (FALLSTUDIE)
 
@@ -199,7 +199,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 
 - DOKUMENTHIERARKI – Dokumenthierarki för Fjärilspartiet
 - FJ-RILSPARTIET-INTRO – Introduktion till Fjärilspartiet (historiskt)
-- INTRODUKTION-AV-CHATGPT – Introduktion till Fjärilspartiet (ChatGPT)
+- INTRODUKTION-AV-CHATGPT – Introduktion till Fjärilspartiet (ChatGPT) (historiskt)
 - MOTIVERING-TILL-AUBI – Motivering till AUBI
 - PERSONLIGA-MANIFEST-MALL – Mall för personligt manifest
 - V-LKOMSTMEDDELANDE – Välkomstmeddelande (äldre medlemsmaterial) (historiskt)

@@ -204,9 +204,13 @@ export const documents: Document[] = [
     "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Övrigt material",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [],
-    "note": "Äldre introduktions- eller medlemsmaterial. Initiativet är fortfarande i fröstadiet; se Om initiativet och Var med från början.",
+    "note": "Äldre introduktion och vision. Läs STR-101, STR-200 och MED-101 för nuvarande orientering; inga etablerade medlemmar eller piloter förutsätts.",
+    "successor": "STR-101",
+    "relatedReading": [
+      "STR-101"
+    ],
     "relatedDocs": [],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -221,9 +225,13 @@ export const documents: Document[] = [
     "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Guide för möjligt engagemang",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [],
-    "note": "Äldre introduktions- eller medlemsmaterial. Initiativet är fortfarande i fröstadiet; se Om initiativet och Var med från början.",
+    "note": "Historisk medlemsguide; ingen medlemsorganisation finns i det beskrivna fröstadiet.",
+    "successor": "MED-101",
+    "relatedReading": [
+      "MED-101"
+    ],
     "relatedDocs": [],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -238,9 +246,13 @@ export const documents: Document[] = [
     "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Guide för möjligt engagemang",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [],
-    "note": "Äldre introduktions- eller medlemsmaterial. Initiativet är fortfarande i fröstadiet; se Om initiativet och Var med från början.",
+    "note": "Historisk medlemsguide, inte en aktuell registrerings- eller introduktionsprocess.",
+    "successor": "MED-101",
+    "relatedReading": [
+      "MED-101"
+    ],
     "relatedDocs": [],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -252,11 +264,16 @@ export const documents: Document[] = [
     "category": "other",
     "path": "introduktion-av-ChatGPT.md",
     "description": "Fjärilspartiet är ett visionärt politiskt initiativ från Sverige som strävar efter att omforma vårt sätt att se på styrning, demokrati och samhället. Kärnan i partiet är en stark hängivenhet till inkludering, hållbarhet och innovation, i…",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Övrigt material",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [],
+    "note": "Historisk AI-genererad introduktion, inte oberoende verifiering eller demokratiskt antagen beskrivning.",
+    "successor": "STR-101",
+    "relatedReading": [
+      "STR-101"
+    ],
     "relatedDocs": [],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -264,31 +281,40 @@ export const documents: Document[] = [
   },
   {
     "id": "MED-101",
-    "title": "Komma igång som medlem",
+    "title": "Var med från början – en öppen ingång",
     "category": "MED",
     "path": "MED/MED-101-komma-igång.md",
-    "description": "",
-    "version": "1.0",
-    "lastUpdated": "2024-10-31",
+    "description": "Fjärilspartiet är ännu ett frö. Du möter en aktiv grundare och ett omfattande idébibliotek, inte en färdig medlemsorganisation. Du behöver inte läsa allt, dela en metafysisk övertygelse eller hålla med om en viss reform för att samtala. …",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-F",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Guide för möjligt engagemang",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Vägledning – öppet deltagande",
+    "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
     "referenceTexts": [
-      "MED-102 # Organisera möten",
-      "MED-103 # Bidra tekniskt",
-      "MED-104 # Lokala initiativ",
-      "STR-101 # Partigrund",
-      "TAK-105 # Intern demokrati och hybridstyrning"
+      "STR-101",
+      "STR-200",
+      "TAK-101",
+      "TAK-105",
+      "TAK-106",
+      "MED-108"
+    ],
+    "relatedReading": [
+      "STR-101",
+      "STR-200",
+      "TAK-101",
+      "TAK-105"
     ],
     "relatedDocs": [
-      "MED-102",
-      "MED-103",
-      "MED-104",
       "STR-101",
-      "TAK-105"
+      "STR-200",
+      "TAK-101",
+      "TAK-105",
+      "TAK-106",
+      "MED-108"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -307,12 +333,16 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Guide för möjligt engagemang",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "MED-101 # Komma igång",
       "MED-104 # Lokala initiativ",
       "TAK-105 # Intern demokrati och hybridstyrning",
       "TAK-107 # Lokala kapitel och organisation"
+    ],
+    "note": "Praktiska mötesidéer, inte ett schema för etablerade medlemsmöten. Inget harmonikrav, inspelning endast efter lämplig prövning och frivillighet; skilj samtal från bindande beslut. Läs TAK-105 och TAK-106.",
+    "relatedReading": [
+      "MED-101"
     ],
     "relatedDocs": [
       "MED-101",
@@ -334,15 +364,20 @@ export const documents: Document[] = [
     "lastUpdated": "2024-10-31",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Guide för möjligt engagemang",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "MED-101 # Komma igång",
       "OPS-102 # Digital partioperationsplattform - specifikation",
       "OPS-103 # Digital partioperationsplattform - flexibelt styre",
       "OPS-104 # Försäkran om icke-korruption för digitala lösningar"
+    ],
+    "note": "Äldre utvecklingsguide. Kodexempel och API:er beskriver inte aktuell drift; DPOP är inte förutsättning för deltagande. Inga personuppgifter i testdata.",
+    "successor": "OPS-205",
+    "relatedReading": [
+      "OPS-205"
     ],
     "relatedDocs": [
       "MED-101",
@@ -367,12 +402,16 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Guide för möjligt engagemang",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "MED-101 # Komma igång",
       "MED-102 # Organisera möten",
       "TAK-107 # Lokala kapitel och organisation",
       "STR-401 # En blomstrande framtid - lokal motståndskraft"
+    ],
+    "note": "Bevarade lokala projektidéer, inte existerande kapitel eller finansierade aktiviteter. Självständigt samarbete och avgränsat ansvar enligt TAK-107.",
+    "relatedReading": [
+      "TAK-107"
     ],
     "relatedDocs": [
       "MED-101",
@@ -397,12 +436,16 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Guide för möjligt engagemang",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "MED-101 # Komma igång",
       "TAK-202 # Forsknings- och utvecklingsramverk",
       "STR-103 # Etik- och värderingsramverk",
       "STR-102 # Bas i p(∞)=1"
+    ],
+    "note": "Bevarad idé om gemensamt lärande. Inga arbetsgrupper eller krav på att acceptera metafysiska premisser. Forskning får motsäga förslagen.",
+    "relatedReading": [
+      "TAK-104"
     ],
     "relatedDocs": [
       "MED-101",
@@ -427,12 +470,16 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Guide för möjligt engagemang",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "MED-101 # Komma igång",
       "MED-104 # Lokala initiativ",
       "OPS-202 # Kommunikationsstrategi",
       "OPS-203 # Extern kommunikation om meningsfull tillvaro"
+    ],
+    "note": "Äldre kommunikationsidéer. Deltagande innebär inte rekryteringsuppdrag eller rätt att företräda andra. Ingen politisk profilering.",
+    "relatedReading": [
+      "MED-101"
     ],
     "relatedDocs": [
       "MED-101",
@@ -457,12 +504,16 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Guide för möjligt engagemang",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "MED-104 # Lokala initiativ",
       "MED-102 # Organisera möten",
       "TAK-107 # Lokala kapitel och organisation",
       "STR-401 # En blomstrande framtid - lokal motståndskraft"
+    ],
+    "note": "Exempel på möjliga synergier, inte pågående projekt eller en nödvändig expansionskedja. Ett projekt får förbli litet.",
+    "relatedReading": [
+      "TAK-107"
     ],
     "relatedDocs": [
       "MED-104",
@@ -476,31 +527,38 @@ export const documents: Document[] = [
   },
   {
     "id": "MED-108",
-    "title": "Engagemangsväg & Medlemsutveckling",
+    "title": "Ett landskap av engagemang",
     "category": "MED",
     "path": "MED/MED-108-engagemangsväg-och-medlemsutveckling.md",
-    "description": "2. Samhällsträdgårdsmästare - Lokala initiativ (MED-104) - Nätverksbyggande",
-    "version": "2.0",
-    "lastUpdated": "2024-11-01",
+    "description": "Fjärilens metamorfos är en bild för förändring, inte en modell för hur människor måste utvecklas. Det finns ingen obligatorisk engagemangstrappa, ingen introduktionsperiod och ingen högre status för den som har varit med längre eller bid…",
+    "version": "3.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Medlemskoordinator",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-F",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Guide för möjligt engagemang",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Vägledning – engagemang",
+    "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
     "referenceTexts": [
-      "MED-101 # Komma igång",
-      "MED-102 # Organisera möten",
-      "MED-104 # Lokala initiativ",
-      "TAK-105 # Intern demokrati",
-      "OPS-202 # Kommunikationsstrategi"
+      "MED-101",
+      "TAK-107",
+      "TAK-104",
+      "TAK-105",
+      "STR-104"
+    ],
+    "relatedReading": [
+      "MED-101",
+      "TAK-107",
+      "TAK-104",
+      "TAK-105"
     ],
     "relatedDocs": [
       "MED-101",
-      "MED-102",
-      "MED-104",
+      "TAK-107",
+      "TAK-104",
       "TAK-105",
-      "OPS-202"
+      "STR-104"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -538,16 +596,21 @@ export const documents: Document[] = [
     "lastUpdated": "2024-10-29",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Operativt underlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "OPS-102: Specifikation för digital operationsplattform",
       "OPS-103: Flexibelt styre inom digital operationsplattform",
       "OPS-104: Försäkran om icke-korruption för digitala lösningar",
       "TAK-101: Juridiskt ramverk",
       "STR-100: Grundläggande ramverk - inledande skiss"
+    ],
+    "note": "Historisk plattformsskiss, inte beslutad eller driftsatt medlemsinfrastruktur.",
+    "successor": "OPS-205",
+    "relatedReading": [
+      "OPS-205"
     ],
     "relatedDocs": [
       "OPS-102",
@@ -571,16 +634,21 @@ export const documents: Document[] = [
     "lastUpdated": "2024-10-29",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Operativt underlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "OPS-101 # Ursprunglig skiss",
       "OPS-103 # Styrningsaspekter",
       "OPS-104 # Säkerhet och antikorruption",
       "TAK-104 # Kvalitetssäkringsramverk",
       "OPS-205 # Säkerhetsramverk"
+    ],
+    "note": "Historisk teknisk specifikation, inte verifierad eller aktuell implementation. Ingen ny medlemsdatabas eller digital omröstning införs.",
+    "successor": "OPS-205",
+    "relatedReading": [
+      "OPS-205"
     ],
     "relatedDocs": [
       "OPS-101",
@@ -604,15 +672,20 @@ export const documents: Document[] = [
     "lastUpdated": "2024-10-29",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Operativt underlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "OPS-101 # Ursprunglig skiss",
       "OPS-102 # Teknisk specifikation",
       "STR-103 # Etik för jämvikt och sammanlänkning",
       "TAK-101 # Juridiskt ramverk"
+    ],
+    "note": "Äldre styrningsmodul. Demokratisk legitimitet är inte ett växlingsbart teknikläge; läs TAK-105.",
+    "successor": "TAK-105",
+    "relatedReading": [
+      "TAK-105"
     ],
     "relatedDocs": [
       "OPS-101",
@@ -638,13 +711,17 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Operativt underlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "OPS-101 # Ursprunglig skiss",
       "OPS-102 # Teknisk specifikation",
       "OPS-205 # Säkerhetsramverk",
       "STR-103 # Etik- och värderingsramverk",
       "TAK-101 # Juridiskt ramverk"
+    ],
+    "note": "Etiska antikorruptionsprinciper bevaras som idéer, inte en försäkran om verifierad säkerhet eller full efterlevnad.",
+    "relatedReading": [
+      "OPS-205"
     ],
     "relatedDocs": [
       "OPS-101",
@@ -780,16 +857,21 @@ export const documents: Document[] = [
     "lastUpdated": "2024-10-29",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Operativt underlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "OPS-203 # Extern kommunikation om meningsfull tillvaro",
       "OPS-204 # Symbolriktlinjer",
       "STR-104 # Fjärilsramverket",
       "STR-206 # Meningsfull tillvaro som social rättighet",
       "TAK-104 # Kvalitetssäkringsramverk"
+    ],
+    "note": "Äldre kommunikationsstrategi. Initiativet har inte etablerade kommunikationsteam eller antaget budskap; offentlig information ska redovisa fröstadiet och öppna frågor.",
+    "successor": "MED-101",
+    "relatedReading": [
+      "MED-101"
     ],
     "relatedDocs": [
       "OPS-203",
@@ -816,12 +898,16 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Operativt underlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "OPS-202 # Kommunikationsstrategi",
       "STR-206 # Individuell autonomi och personlig utveckling som social rättighet",
       "STR-302 # Individuell autonomi och utvecklingsmöjligheter som universell rättighet",
       "TAK-305 # Självbestämmande och personlig utveckling som hälsokomponent"
+    ],
+    "note": "Äldre kommunikationsidéer. Meningsfullhet och utveckling är möjligheter, inte krav; STR-206 och STR-207 är nyare orientering.",
+    "relatedReading": [
+      "STR-206"
     ],
     "relatedDocs": [
       "OPS-202",
@@ -847,12 +933,16 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Operativt underlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "STR-104 # Fjärilsramverket",
       "STR-105 # Bortom symboler",
       "STR-106 # Vanliga frågor om bortom symboler",
       "OPS-202 # Kommunikationsstrategi"
+    ],
+    "note": "Symbolhistorik och formgivningsidéer. Hemsidans nuvarande identitet är ett grundarförslag, inte en antagen grafisk manual.",
+    "relatedReading": [
+      "STR-104"
     ],
     "relatedDocs": [
       "STR-104",
@@ -866,29 +956,40 @@ export const documents: Document[] = [
   },
   {
     "id": "OPS-205",
-    "title": "Säkerhetsramverk",
+    "title": "Enkel säkerhet, integritet och kontinuitet",
     "category": "OPS",
     "subcategory": "OPS-200",
     "path": "OPS/OPS-200-riktlinjer/OPS-205-säkerhetsramverk.md",
-    "description": "Fjärilspartiets säkerhetsramverk erbjuder ett omfattande skydd inom digitala, fysiska och personella domäner. Vår strategi prioriterar säkerhet samtidigt som den upprätthåller tillgänglighet och användbarhet för våra system och anläggnin…",
-    "version": "1.0",
-    "lastUpdated": "2024-10-29",
+    "description": "Detta är ett förslag till praktiskt skydd, inte ett intyg om befintlig säkerhet. Fröstadiet behöver inte ett operationscenter, medlemsplattform eller övervakningssystem. Utgångspunkten är att minimera mängden känslig information och anta…",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-F",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Operativt underlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Organisationsunderlag",
+    "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
     "referenceTexts": [
-      "OPS-102 # Digital partioperationsplattform - specifikation",
-      "OPS-104 # Försäkran om icke-korruption för digitala lösningar",
-      "TAK-101 # Juridiskt ramverk",
-      "TAK-104 # Kvalitetssäkringsramverk"
+      "TAK-101",
+      "TAK-105",
+      "TAK-106",
+      "STR-220",
+      "STR-506",
+      "TAK-104"
+    ],
+    "relatedReading": [
+      "TAK-101",
+      "TAK-105",
+      "TAK-106",
+      "STR-220"
     ],
     "relatedDocs": [
-      "OPS-102",
-      "OPS-104",
       "TAK-101",
+      "TAK-105",
+      "TAK-106",
+      "STR-220",
+      "STR-506",
       "TAK-104"
     ],
     "groupReferences": [],
@@ -981,15 +1082,20 @@ export const documents: Document[] = [
     "lastUpdated": "2025-05-21",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Operativt underlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "OPS-202 # Kommunikationsstrategi",
       "OPS-205 # Säkerhetsramverk",
       "STR-107 # Regenerativa system och metoder",
       "TAK-104 # Kvalitetssäkringsramverk"
+    ],
+    "note": "Historiskt krisramverk för en större organisation. Inga aktiva kristeam eller särskilda ledarbefogenheter förutsätts; se TAK-105 och OPS-205.",
+    "successor": "OPS-205",
+    "relatedReading": [
+      "OPS-205"
     ],
     "relatedDocs": [
       "OPS-202",
@@ -1122,8 +1228,12 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Övrigt material",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [],
+    "note": "Frivillig reflektionsmall, inte medlemsvillkor eller uppgifter som ska lämnas till initiativet.",
+    "relatedReading": [
+      "MED-101"
+    ],
     "relatedDocs": [],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -1330,11 +1440,11 @@ export const documents: Document[] = [
     "subcategory": "STR-100",
     "path": "STR/STR-100-grund/STR-101-parti-grund.md",
     "description": "Förslag till gemensam grund inför ett möjligt grundande.",
-    "version": "3.0",
+    "version": "3.1",
     "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
     "role": "Initiativets grundare",
-    "sourceStatus": "Utkast för diskussion – H8-C, ej antagen partipolitik",
+    "sourceStatus": "Utkast för diskussion – H8-C, precisering H8-F, ej antagen partipolitik",
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Förslag till gemensam grund",
@@ -1353,7 +1463,7 @@ export const documents: Document[] = [
       "STR-250 # Demokrati – öppet policyunderlag",
       "STR-011 # Internationell vision"
     ],
-    "note": "Omarbetat i H8-C som förslag inför möjligt gemensamt grundande. Tidigare version finns i Git-historiken.",
+    "note": "Riktad precisering i H8-F: fröstadiet beskriver faktisk organisation och mandat, inte ett juridiskt registreringskrav. Övrig grund bevarad.",
     "relatedDocs": [
       "STR-001",
       "STR-103",
@@ -4594,32 +4704,41 @@ export const documents: Document[] = [
   },
   {
     "id": "TAK-101",
-    "title": "Juridiskt ramverk",
+    "title": "Från frö till möjlig förening och politisk organisation",
     "category": "TAK",
     "subcategory": "TAK-100",
     "path": "TAK/TAK-100-organisation/TAK-101-juridiskt-ramverk.md",
-    "description": "Fjärilspartiet verkar inom de svenska lagkraven och upprätthåller höga standarder för transparens och etiskt beteende. Detta ramverk beskriver vår juridiska struktur, efterlevnadskrav och operativa procedurer för att säkerställa god styr…",
-    "version": "1.0",
-    "lastUpdated": "2024-10-29",
+    "description": "Fjärilspartiet är hittills ett initiativ med en aktiv grundare. Biblioteket är ett förslag och en idéhistoria, inte ett kollektivt antaget program. Fröstadiet beskriver detta faktiska tillstånd, inte en särskild juridisk status. Namnet f…",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-F",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Organisationsunderlag",
+    "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
     "referenceTexts": [
-      "STR-100 # Inledande skiss av grundläggande ramverk",
-      "STR-103 # Etik- och värderingsramverk",
-      "OPS-104 # Försäkran om icke-korruption för digitala lösningar",
-      "OPS-205 # Säkerhetsramverk",
-      "TAK-104 # Kvalitetssäkringsramverk"
+      "STR-101",
+      "STR-200",
+      "TAK-105",
+      "TAK-103",
+      "MED-101",
+      "OPS-205"
+    ],
+    "relatedReading": [
+      "STR-101",
+      "STR-200",
+      "TAK-105",
+      "TAK-103"
     ],
     "relatedDocs": [
-      "STR-100",
-      "STR-103",
-      "OPS-104",
-      "OPS-205",
-      "TAK-104"
+      "STR-101",
+      "STR-200",
+      "TAK-105",
+      "TAK-103",
+      "MED-101",
+      "OPS-205"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -4660,32 +4779,39 @@ export const documents: Document[] = [
   },
   {
     "id": "TAK-103",
-    "title": "Finansiellt ramverk",
+    "title": "Resurser, ekonomi och oberoende",
     "category": "TAK",
     "subcategory": "TAK-100",
     "path": "TAK/TAK-100-organisation/TAK-103-finansiellt-ramverk.md",
-    "description": "Fjärilspartiet drivs på en donationsbaserad modell utan medlemsavgifter, möjliggjort av vår smala digitala infrastruktur och flexibla styrningsmodell. Detta ramverk beskriver hur vi hanterar resurser hållbart samtidigt som vi bibehåller …",
-    "version": "1.0",
-    "lastUpdated": "2024-10-29",
+    "description": "Organisationens viktigaste resurser är inte bara pengar utan också människors tid, ork, kunskap och förtroende. Ett initiativ behöver inte växa för att vara värdefullt. Utgå från faktiskt tillgänglig kapacitet; avstå från verksamhet som …",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-F",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Organisationsunderlag",
+    "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
     "referenceTexts": [
-      "STR-201 # Adaptivt skatteramverk",
-      "STR-202 # Svenskt adaptivt skatteramverk",
-      "STR-203 # Adaptiv universell basinkomst (AUBI)",
-      "OPS-201 # Konkreta åtgärdsplaner",
-      "TAK-101 # Juridiskt ramverk"
+      "TAK-101",
+      "TAK-105",
+      "TAK-104",
+      "OPS-205",
+      "STR-246"
+    ],
+    "relatedReading": [
+      "TAK-101",
+      "TAK-105",
+      "TAK-104",
+      "OPS-205"
     ],
     "relatedDocs": [
-      "STR-201",
-      "STR-202",
-      "STR-203",
-      "OPS-201",
-      "TAK-101"
+      "TAK-101",
+      "TAK-105",
+      "TAK-104",
+      "OPS-205",
+      "STR-246"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -4693,30 +4819,41 @@ export const documents: Document[] = [
   },
   {
     "id": "TAK-104",
-    "title": "Kvalitetssäkringsramverk",
+    "title": "Kvalitet, kunskap och mänskligt ansvar",
     "category": "TAK",
     "subcategory": "TAK-100",
     "path": "TAK/TAK-100-organisation/TAK-104-kvalitetssäkringsramverk.md",
-    "description": "Vårt kvalitetssäkringsramverk säkerställer excellens genom systematiska förbättringar och processer som fokuserar på intressenter. Denna omfattande metod integreras med vår hybridstyrningsmodell och upprätthåller höga standarder i alla v…",
-    "version": "1.0",
-    "lastUpdated": "2024-10-29",
+    "description": "Kvalitet är att arbetet fyller sin funktion och att vi kan upptäcka när det inte gör det. Den är inte mängden producerade dokument eller graden av organisatorisk aktivitet. En liten verksamhet behöver inte ett omfattande kvalitetssystem.",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-F",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Organisationsunderlag",
+    "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
     "referenceTexts": [
-      "TAK-101 # Juridiskt ramverk",
-      "OPS-102 # Digital partioperationsplattform - specifikation",
-      "OPS-205 # Säkerhetsramverk",
-      "STR-103 # Etik- och värderingsramverk"
+      "STR-110",
+      "STR-251",
+      "STR-200",
+      "TAK-105",
+      "TAK-202",
+      "OPS-106"
+    ],
+    "relatedReading": [
+      "STR-110",
+      "STR-251",
+      "STR-200",
+      "TAK-105"
     ],
     "relatedDocs": [
-      "TAK-101",
-      "OPS-102",
-      "OPS-205",
-      "STR-103"
+      "STR-110",
+      "STR-251",
+      "STR-200",
+      "TAK-105",
+      "TAK-202",
+      "OPS-106"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -4724,32 +4861,41 @@ export const documents: Document[] = [
   },
   {
     "id": "TAK-105",
-    "title": "Intern demokrati och hybridstyrning",
+    "title": "Gemensamt ägarskap och intern demokrati",
     "category": "TAK",
     "subcategory": "TAK-100",
     "path": "TAK/TAK-100-organisation/TAK-105-intern-demokrati-och-hybridstyrning.md",
-    "description": "A. Demokratiskt läge (standardläge) - Används för majoriteten av beslut - Öppet deltagande för alla medlemmar - Transparent process med dokumentation - Möjlighet till diskussion innan beslut",
-    "version": "1.0",
-    "lastUpdated": "2024-10-31",
+    "description": "Demokrati är inte ett tekniskt styrningsläge som kan slås på och av. Den är den gemensamma legitimitetsgrunden för en framtida demokratisk organisation. Samtal, konsensus, omröstningar, valda företrädare och självorganiserade projekt kan…",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-F",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Organisationsunderlag",
+    "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
     "referenceTexts": [
-      "OPS-103 # Digital partioperationsplattform - flexibelt styre",
-      "TAK-101 # Juridiskt ramverk",
-      "TAK-102 # Svenskt politiskt integrationsramverk",
-      "STR-213 # Styrningens evolution",
-      "STR-210 # Demokratiskt deltagande för barn och ungdomar"
+      "TAK-101",
+      "TAK-106",
+      "TAK-103",
+      "STR-213",
+      "STR-250",
+      "MED-101"
+    ],
+    "relatedReading": [
+      "TAK-101",
+      "TAK-106",
+      "TAK-103",
+      "STR-213"
     ],
     "relatedDocs": [
-      "OPS-103",
       "TAK-101",
-      "TAK-102",
+      "TAK-106",
+      "TAK-103",
       "STR-213",
-      "STR-210"
+      "STR-250",
+      "MED-101"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -4757,30 +4903,37 @@ export const documents: Document[] = [
   },
   {
     "id": "TAK-106",
-    "title": "Konflikthantering och medling",
+    "title": "Oenighet, omsorg och rättvis konflikthantering",
     "category": "TAK",
     "subcategory": "TAK-100",
     "path": "TAK/TAK-100-organisation/TAK-106-konflikthantering-och-medling.md",
-    "description": "Nivå 1: Direkt dialog - Uppmuntran till öppen kommunikation - Stöd för självlösning - Grundläggande vägledning - Dokumentation av överenskommelser",
-    "version": "1.0",
-    "lastUpdated": "2024-10-31",
+    "description": "Oenighet är en naturlig del av gemensamt politiskt arbete. Det är tillåtet att kritisera grundaren, avvisa en idé, föredra en annan politisk tradition eller lämna ett samarbete. Konflikt behöver inte avslutas i harmoni. Omsorg är också a…",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-F",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Organisationsunderlag",
+    "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
     "referenceTexts": [
-      "TAK-105 # Intern demokrati och hybridstyrning",
-      "TAK-101 # Juridiskt ramverk",
-      "STR-103 # Etik- och värderingsramverk",
-      "OPS-103 # Digital partioperationsplattform - flexibelt styre"
+      "TAK-105",
+      "TAK-101",
+      "MED-102",
+      "STR-103"
+    ],
+    "relatedReading": [
+      "TAK-105",
+      "TAK-101",
+      "MED-102",
+      "STR-103"
     ],
     "relatedDocs": [
       "TAK-105",
       "TAK-101",
-      "STR-103",
-      "OPS-103"
+      "MED-102",
+      "STR-103"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -4788,29 +4941,40 @@ export const documents: Document[] = [
   },
   {
     "id": "TAK-107",
-    "title": "Lokala kapitel och organisation",
+    "title": "Lokala initiativ och självständig samverkan",
     "category": "TAK",
     "subcategory": "TAK-100",
     "path": "TAK/TAK-100-organisation/TAK-107-lokala-kapitel-och-organisation.md",
-    "description": "Rekommenderade steg: 1. Informellt möte med intresserade 2. Kontakt med nationell koordinator 3. Tillgång till grundläggande resurser 4. Första officiella möte 5. Dokumentation av uppstart",
-    "version": "1.0",
-    "lastUpdated": "2024-10-31",
+    "description": "En gemensam odling, ett filosofiskt samtal, en granskning av ett lokalt problem eller ett digitalt verktyg kan ha värde utan att bli en lokalavdelning. Det finns ingen etablerad nationell partiorganisation som kan tilldela lokala mandat,…",
+    "version": "2.0",
+    "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
-    "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – H8-F",
+    "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
-    "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "function": "Organisationsunderlag",
+    "knowledgeStatus": "Normativt och praktiskt förslag inför ett möjligt gemensamt grundande; inte antagen ordning",
     "referenceTexts": [
-      "TAK-105 # Intern demokrati och hybridstyrning",
-      "TAK-106 # Konflikthantering och medling",
-      "STR-401 # En blomstrande framtid - lokal motståndskraft",
-      "TAK-501 # Landsbygdsutveckling och decentralisering"
+      "TAK-101",
+      "TAK-105",
+      "MED-101",
+      "MED-104",
+      "STR-237",
+      "TAK-501"
+    ],
+    "relatedReading": [
+      "TAK-101",
+      "TAK-105",
+      "MED-101",
+      "MED-104"
     ],
     "relatedDocs": [
+      "TAK-101",
       "TAK-105",
-      "TAK-106",
-      "STR-401",
+      "MED-101",
+      "MED-104",
+      "STR-237",
       "TAK-501"
     ],
     "groupReferences": [],
@@ -4828,15 +4992,20 @@ export const documents: Document[] = [
     "lastUpdated": "2024-10-31",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "TAK-101 # Juridiskt ramverk",
       "TAK-103 # Finansiellt ramverk",
       "TAK-104 # Kvalitetssäkringsramverk",
       "OPS-104 # Försäkran om icke-korruption för digitala lösningar"
+    ],
+    "note": "Äldre ekonomi- och bankrutiner, inte etablerad verksamhet. Inga nya betalningsfunktioner införs. Läs TAK-103 och TAK-101 före gemensam ekonomihantering.",
+    "successor": "TAK-103",
+    "relatedReading": [
+      "TAK-103"
     ],
     "relatedDocs": [
       "TAK-101",
@@ -4859,16 +5028,21 @@ export const documents: Document[] = [
     "lastUpdated": "2024-10-29",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "TAK-203 # Utbildningspolitiskt ramverk",
       "OPS-206 # Utbildning implementeringsriktlinjer",
       "OPS-207 # Exempel på utbildningsprojekt",
       "TAK-204 # Svensk utbildningsintegration",
       "TAK-205 # Självbestämmande och personlig utveckling inom utbildning"
+    ],
+    "note": "Äldre utbildnings- och certifieringsmodell. Deltagande, medlemsrättigheter och politiskt inflytande ska inte kräva introduktionsprogram eller utvecklingscertifikat; specifika uppdrag kan kräva relevant kompetens.",
+    "successor": "MED-108",
+    "relatedReading": [
+      "MED-108"
     ],
     "relatedDocs": [
       "TAK-203",
@@ -4895,12 +5069,16 @@ export const documents: Document[] = [
     "editorialStatus": "ideunderlag",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Taktiskt ramverk / förslag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [
       "STR-100 # Inledande skiss av grundläggande ramverk",
       "TAK-201 # Utbildnings- och träningsramverk",
       "TAK-203 # Utbildningspolitiskt ramverk",
       "STR-401 # En blomstrande framtid - lokal motståndskraft och hållbara matsystem"
+    ],
+    "note": "Bevarade forskningsidéer. Inga forskningsenheter eller formella samarbeten förutsätts. Forskningens självständighet, källkontroll och mänskligt ansvar enligt TAK-104 gäller som nyare förslag.",
+    "relatedReading": [
+      "TAK-104"
     ],
     "relatedDocs": [
       "STR-100",
@@ -5516,9 +5694,13 @@ export const documents: Document[] = [
     "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Övrigt material",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre idéer och illustrationer; ingen beslutad eller etablerad verksamhet",
     "referenceTexts": [],
-    "note": "Äldre introduktions- eller medlemsmaterial. Initiativet är fortfarande i fröstadiet; se Om initiativet och Var med från början.",
+    "note": "Historiskt välkomstmeddelande, inte ett utskick eller bekräftelse av medlemskap.",
+    "successor": "MED-101",
+    "relatedReading": [
+      "MED-101"
+    ],
     "relatedDocs": [],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -5532,6 +5714,15 @@ export const featuredDocumentIds: string[] = [
   "STR-107",
   "STR-212",
   "STR-303",
+  "MED-101",
+  "TAK-101",
+  "TAK-105",
+  "TAK-106",
+  "TAK-103",
+  "TAK-104",
+  "TAK-107",
+  "MED-108",
+  "OPS-205",
   "STR-001",
   "STR-103",
   "STR-104",

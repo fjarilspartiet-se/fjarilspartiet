@@ -1,178 +1,34 @@
 # TAK-103
 ---
 dokumentid: TAK-103
-titel: Finansiellt ramverk
-version: 1.0
-senast-uppdaterad: 2024-10-29
+titel: Resurser, ekonomi och oberoende
+version: 2.0
+status: Utkast för diskussion – H8-F
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och teknisk samordnare
+roll: Grundare
 relaterade-dokument:
-  - STR-201 # Adaptivt skatteramverk
-  - STR-202 # Svenskt adaptivt skatteramverk
-  - STR-203 # Adaptiv universell basinkomst (AUBI)
-  - OPS-201 # Konkreta åtgärdsplaner
-  - TAK-101 # Juridiskt ramverk
+  - TAK-101
+  - TAK-105
+  - TAK-104
+  - OPS-205
+  - STR-246
 ---
 
-# Finansiellt Ramverk
-## Fjärilspartiet
+# Resurser, ekonomi och oberoende
 
-### Sammanfattning
+Organisationens viktigaste resurser är inte bara pengar utan också människors tid, ork, kunskap och förtroende. Ett initiativ behöver inte växa för att vara värdefullt. Utgå från faktiskt tillgänglig kapacitet; avstå från verksamhet som ingen kan bära.
 
-Fjärilspartiet drivs på en donationsbaserad modell utan medlemsavgifter, möjliggjort av vår smala digitala infrastruktur och flexibla styrningsmodell. Detta ramverk beskriver hur vi hanterar resurser hållbart samtidigt som vi bibehåller full transparens och etiska standarder.
+## Nu
 
-### Intäktskällor
+Grundaren står för sina egna beslut och privata utgifter. För inte in nya pengar, avgifter eller donationsfunktioner i en tänkt gemensam ekonomi innan mottagare, ansvar, dokumentation och rättsliga villkor är klarlagda. Ingen donationsinsamling införs genom detta förslag. Att någon lånar en lokal eller bidrar med tid innebär inte medlemskap eller rätt att bestämma över andra. Avtala i förväg om eventuell ersättning; utlova inte ersättning utan täckning.
 
-#### Frivilliga Bidrag
+## Om en gemensam ekonomi behövs
 
-**Donationsprinciper**
-- Inga obligatoriska avgifter eller bidrag
-- Transparent donationshantering via DPOP
-- Flera bidragsnivåer välkomnas
-- Ingen utesluts från deltagande
-- Fokus på hållbart, långsiktigt stöd
+Föreslå avgiftsfritt medlemskap som en möjlig tillgänglighetsprincip, men låt en framtida förening fatta beslut. Medlemsrättigheter bör inte kunna köpas. Upprätta en enkel budget utifrån verkliga behov, inte förutbestämda procenttal. Den gamla 40/40/20-fördelningen plus en oklart beräknad reserv utgår. Budgeten ska rymma reserv, löpande kostnader och eventuella avvecklingskostnader utan dubbelräkning.
 
-**Bidragstyper**
-- Ekonomiska donationer
-- Professionella färdigheter och tid
-- Delning av utrustning och resurser
-- Tillhandahållande av lokaler
-- Teknisk expertis
-- Andra gåvobidrag
+Innan pengar tas emot: bestäm juridisk mottagare, separat konto eller annan lämplig lösning, behörighet att ingå avtal, dokumentation, kontroll av bidrag och återbetalning. Bokför och spara underlag enligt tillämpliga krav. En annan behörig person bör kunna kontrollera större utgifter; undvik att den som gynnas ensam beslutar. Om gruppen inte kan upprätthålla kontrollen ska den inte ta på sig större ekonomiska åtaganden.
 
-#### Offentlig Finansiering
+Skydda oberoendet från stora bidragsgivare och redovisa intressekonflikter. Det tidigare förbudet mot företagsbidrag är ett möjligt framtida ställningstagande, inte en påstådd befintlig regel. Kontrollera aktuella regler om intäktsredovisning och anonyma bidrag hos [Kammarkollegiet](https://www.kammarkollegiet.se/vara-tjanster/insyn-i-partiers-finansiering). Öppen ekonomisk redovisning innebär inte att privata kontaktuppgifter får publiceras. Partistöd får inte budgeteras som en säker intäkt innan villkoren är uppfyllda.
 
-**Partistöd**
-När vi är berättigade får vi stöd på:
-- Nationell nivå
-- Kommunal nivå
-- Regional nivå
-
-All offentlig finansiering är:
-- Transparent dokumenterad
-- Strategiskt fördelad
-- Offentligt rapporterad
-- Etiskt hanterad
-
-#### Alternativa Resurser
-
-**Resursdelning**
-Vi maximerar effekten genom:
-- Samhällsbaserad resursdelning
-- Delad digital infrastruktur
-- Samarbetsprojekt
-- Färdighetsutbyten
-- Tidsbanker
-- Öppen källkodslösningar
-
-**Digital Effektivitet**
-Vår DPOP-plattform möjliggör:
-- Minimala driftkostnader
-- Automatiserade processer
-- Distribuerat samarbete
-- Effektiv resursanvändning
-- Transparent spårning
-
-### Utgiftshantering
-
-#### Kärnverksamhet
-
-Vår strama budget prioriterar:
-
-**Digital Infrastruktur (40%)**
-- Underhåll och utveckling av DPOP
-- Kommunikationssystem
-- Säkerhetsåtgärder
-- Teknisk support
-- Digitala samarbetsverktyg
-
-**Program (40%)**
-- Implementering av initiativ
-- Gemenskapsprojekt
-- Utåtriktade aktiviteter
-- Utbildningsprogram
-- Forskning och utveckling
-
-**Administration (20%)**
-- Nödvändig samordning
-- Rättslig efterlevnad
-- Ekonomisk förvaltning
-- Strategisk planering
-
-#### Nödfond
-- 10% av donationerna reserverade
-- Klara aktiveringsprotokoll
-- Transparent spårning av användning
-- Regelbunden översyn av reserver
-
-### Tillsyn och Transparens
-
-#### Digital Transparens
-- Finansiella instrumentpaneler i realtid
-- Automatiserad rapportering
-- Offentliga transaktionsloggar
-- Effektspårning
-- Synlighet för resursfördelning
-
-#### Gemenskapstillsyn
-- Öppna budgetdiskussioner
-- Deltagande beslutsfattande
-- Regelbundna granskningar i gemenskapen
-- Feedbackmekanismer
-- Effektbedömningar
-
-### Etiska Riktlinjer
-
-#### Donationspolicyer
-- Inga företagsdonationer
-- Källkontroll krävs
-- Syftesöverensstämmelse verifieras
-- Transparent behandling
-- Klar spårning av användning
-
-#### Resursanvändning
-- Maximal effektivitet
-- Hållbara metoder
-- Delade resurser prioriteras
-- Öppen källkod prioriteras
-- Fokus på samhällsnytta
-
-### Implementering
-
-#### Digitala Verktyg
-- DPOP-finansmodul
-- Automatisk spårning
-- Plattform för resursdelning
-- Projektledningsverktyg
-- Effektmätning
-
-#### Stödsystem
-- Teknisk dokumentation
-- Användarguider
-- Gemenskapsstöd
-- Utbildningsresurser
-- Felsökningshjälp
-
-### Framtida Utveckling
-
-#### Strategisk Tillväxt
-- Skalbara system
-- Resurseffektivitet
-- Integrering av innovation
-- Engagemang från gemenskapen
-- Maximering av påverkan
-
-#### Hållbarhet
-- Långsiktig planering
-- Optimering av resurser
-- Samhällsmotståndskraft
-- Teknologisk anpassning
-- Kontinuerlig förbättring
-
-Detta ramverk betonar vårt engagemang för:
-1. Noll ekonomiska hinder för deltagande
-2. Maximal transparens och effektivitet
-3. Gemenskapsdriven resurshantering
-4. Hållbara digitala operationer
-5. Etiska ekonomiska metoder
-
+Håll ekonomi och mandat åtskilda från GGF, Svensk Subsidiaritet, forskning och digitala projekt. Vid nedläggning måste åtaganden, eventuella medel och data kunna hanteras ansvarsfullt. En liten verksamhet får vara liten.

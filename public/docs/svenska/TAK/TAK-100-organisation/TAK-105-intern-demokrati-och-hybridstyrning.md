@@ -1,180 +1,46 @@
 # TAK-105
 ---
 dokumentid: TAK-105
-titel: Intern demokrati och hybridstyrning
-version: 1.0
-senast-uppdaterad: 2024-10-31
+titel: Gemensamt ägarskap och intern demokrati
+version: 2.0
+status: Utkast för diskussion – H8-F
+senast-uppdaterad: 2026-12-01
 ansvarig: Björn Kenneth Holmström
-roll: Grundare och teknisk samordnare
+roll: Grundare
 relaterade-dokument:
-  - OPS-103 # Digital partioperationsplattform - flexibelt styre
-  - TAK-101 # Juridiskt ramverk
-  - TAK-102 # Svenskt politiskt integrationsramverk
-  - STR-213 # Styrningens evolution
-  - STR-210 # Demokratiskt deltagande för barn och ungdomar
+  - TAK-101
+  - TAK-106
+  - TAK-103
+  - STR-213
+  - STR-250
+  - MED-101
 ---
 
-# Intern demokrati och hybridstyrning
-## Praktiska procedurer och riktlinjer
+# Gemensamt ägarskap och intern demokrati
 
-### 1. Grundprinciper för hybridstyrning
+Demokrati är inte ett tekniskt styrningsläge som kan slås på och av. Den är den gemensamma legitimitetsgrunden för en framtida demokratisk organisation. Samtal, konsensus, omröstningar, valda företrädare och självorganiserade projekt kan komplettera varandra inom den ramen.
 
-#### 1.1 Styrningslägen
-Partiet använder fyra olika styrningslägen beroende på situation:
+## Innan en förening finns
 
-**A. Demokratiskt läge (standardläge)**
-- Används för majoriteten av beslut
-- Öppet deltagande för alla medlemmar
-- Transparent process med dokumentation
-- Möjlighet till diskussion innan beslut
+Samtal är inte medlemsmöten. Grundaren beslutar om sin egen publicering och sina egna resurser. En liten grupp får komma överens om sitt gemensamma arbete, men kan inte tala för alla som är intresserade. Beslut om en gemensam text eller ett åtagande kräver uttryckligt godkännande av dem som binds av det. Om enighet saknas kan flera texter leva vidare, eller arbetet vila. Ingen tillskrivs tyst samtycke.
 
-**B. Ledarlett läge**
-- Används i krissituationer
-- Tidsbegränsat mandat
-- Tydlig ansvarsskyldighet
-- Krav på transparent dokumentation
+## Efter ett eventuellt grundande
 
-**C. Konsensusläge**
-- För principiellt viktiga beslut
-- Fokus på dialogprocess
-- Strävan efter enhällighet
-- Tydliga processer för konfliktlösning
+Stadgarna avgör beslutsorgan, röstberättigade, kallelse, beslutsförhet, majoritet och ändringsregler. Medlemmar bör ha jämlik rösträtt utan koppling till tid, donation, teknisk förmåga eller utvecklingsnivå. Förslag och underlag ska kunna nås också av dem som inte deltar ofta. Ett delegerat uppdrag anger vem som får göra vad, inom vilken ram och hur det återkallas. Beslut som rör en persons egen ställning eller intresse kräver jävs- och rättssäkerhetsregler.
 
-**D. Självorganiserande läge**
-- För lokala initiativ och projekt
-- Autonomi inom givna ramar
-- Tydlig koppling till partiets värderingar
-- Krav på dokumentation och delning av lärdomar
+| Form | Lämplig funktion | Begränsning |
+|---|---|---|
+| Dialog och konsensussökande | Upptäcka bättre alternativ och gemensam grund | Inget krav på harmoni; inget oavsiktligt veto. |
+| Omröstning | Avgöra verkliga politiska vägval | Följ stadgarna, dokumentera även reservationer; skydda minoriteter. |
+| Delegation | Praktiskt arbete och beslut nära uppgiften | Avgränsat och återkalleligt mandat; ansvar inför behörigt organ. |
+| Självorganisering | Frivilliga projekt | Får inte binda övriga, använda gemensamma medel eller företräda dem utan mandat. |
 
-#### 1.2 Val av styrningsläge
-- Standardläget är demokratiskt
-- Byte av läge kräver dokumenterad motivering
-- Tidsbegränsning måste specificeras vid byte
-- Återgång till demokratiskt läge är standard
+Om enighet inte kan nås inom överenskommen tid används den i förväg behörigt beslutade ordningen för omröstning, uppskov eller avstående. Det är inte en uppgift för samtalsledaren att ensidigt välja utfall. Stadgeändringar och andra konstitutionella beslut bör ha särskilda skydd och förutsebara procedurer, inte ändras för att säkra utgången i en pågående konflikt.
 
-### 2. Beslutsprocesser
+## Kris och kontinuitet
 
-#### 2.1 Demokratiska beslut
-**Standardprocess:**
-1. Förslag läggs fram (minst 2 veckor före beslut)
-2. Diskussionsperiod (minst 1 vecka)
-3. Eventuell revidering av förslag
-4. Omröstning (minst 3 dagar)
-5. Implementering eller vidareutveckling
+Akuta skyddsåtgärder får vidtas inom faktiskt mandat. Ett särskilt krismandat måste ha utlösande villkor, behörig beslutsfattare, avgränsat syfte, budget och sluttid. Det ska inte kunna förlängas ensidigt av den som får makten. Oberoende granskning och återgång till normal ordning behövs. Ett tekniskt fel eller en konflikt är inte i sig skäl att upphäva medlemsrättigheter.
 
-**Röstningsmetoder:**
-- Enkel majoritet för vardagsbeslut
-- Kvalificerad majoritet (2/3) för större beslut
-- Rankad röstning vid flera alternativ
-- Möjlighet till både digital och fysisk röstning
+## Beslutets minsta minne
 
-#### 2.2 Konsensusprocess
-**Steg för konsensusbyggande:**
-1. Presentation av fråga/förslag
-2. Insamling av perspektiv
-3. Identifiering av gemensamma intressen
-4. Utveckling av alternativa lösningar
-5. Syntes av förslag
-6. Test av konsensus
-7. Implementering eller förfining
-
-#### 2.3 Krisbeslut
-**Process för ledarlett läge:**
-1. Deklaration av krisläge med motivering
-2. Tidsbegränsat mandat (max 30 dagar)
-3. Kontinuerlig information till medlemmar
-4. Dokumentation av alla beslut
-5. Utvärdering efter krisperioden
-
-### 3. Roller och ansvar
-
-#### 3.1 Medlemsroller
-- Grundmedlem: Rösträtt i demokratiska beslut
-- Koordinator: Faciliteringsansvar
-- Arbetsgruppsledare: Projektansvar
-- Mentor: Stöd för nya medlemmar
-- Kapitelledare: Lokalt samordningsansvar
-
-#### 3.2 Beslutsnivåer
-**Lokal nivå:**
-- Autonomi i lokala frågor
-- Samordning med nationell nivå
-- Egen budget inom ramar
-- Lokala arbetsgrupper
-
-**Nationell nivå:**
-- Övergripande strategi
-- Resursfördelning
-- Policyutveckling
-- Samordning mellan kapitel
-
-### 4. Digital demokrati
-
-#### 4.1 DPOP-integration
-- Digital röstningsplattform
-- Diskussionsforum
-- Dokumenthantering
-- Transparens och spårbarhet
-- Säker autentisering
-
-#### 4.2 Hybridmöten
-- Kombinera fysisk och digital närvaro
-- Likvärdigt deltagande oavsett form
-- Tekniska facilitatorer
-- Dokumentation och uppföljning
-
-### 5. Konfliktlösning
-
-#### 5.1 Förebyggande åtgärder
-- Tydliga processer och regler
-- Öppen kommunikation
-- Regelbunden feedback
-- Utbildning i konflikthantering
-
-#### 5.2 Konfliktlösningsprocess
-1. Tidig dialog mellan parter
-2. Medling av neutral part
-3. Strukturerad konfliktlösning
-4. Dokumentation och uppföljning
-5. Lärdomar för framtiden
-
-### 6. Uppföljning och utveckling
-
-#### 6.1 Utvärdering
-- Regelbunden översyn av processer
-- Medlemsundersökningar
-- Effektivitetsmätning
-- Identifiering av förbättringsområden
-
-#### 6.2 Kontinuerlig förbättring
-- Insamling av feedback
-- Dokumentation av lärdomar
-- Uppdatering av processer
-- Utbildning och kapacitetsbyggande
-
-### 7. Implementering
-
-#### 7.1 Övergångsprocess
-**Fas 1: Grundläggande strukturer**
-- Etablering av basprocesser
-- Initial utbildning
-- Digital infrastruktur
-- Dokumentationsrutiner
-
-**Fas 2: Kapacitetsbyggande**
-- Utbildning av facilitatorer
-- Utveckling av stödmaterial
-- Pilotprojekt
-- Utvärdering och anpassning
-
-**Fas 3: Full implementation**
-- Utrullning i hela organisationen
-- Kontinuerlig utvärdering
-- Systematisk förbättring
-- Kunskapsdelning
-
-#### 7.2 Stöd och resurser
-- Utbildningsmaterial
-- Mentorskap
-- Teknisk support
-- Processdokumentation
+Anteckna fråga, behörig beslutsfattare, beslut och datum, ansvar, eventuell resursram, reservationer och när omprövning behövs. Skydda känsliga uppgifter; publicera inte röstval eller deltagarregister som standard. Digitala verktyg måste understödja beslutsordningen, inte definiera den. AI kan hjälpa med alternativ och text men får inte räknas som medlem, röst eller oberoende bekräftelse.

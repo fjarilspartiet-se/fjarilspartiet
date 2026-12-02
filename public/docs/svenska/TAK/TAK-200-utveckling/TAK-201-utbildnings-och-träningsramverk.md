@@ -14,6 +14,9 @@ relaterade-dokument:
   - TAK-205 # Självbestämmande och personlig utveckling inom utbildning
 ---
 
+> **Redaktionell läsanvisning (2026-12-01, H8-F):** Äldre utbildnings- och certifieringsmodell. Deltagande, medlemsrättigheter och politiskt inflytande ska inte kräva introduktionsprogram eller utvecklingscertifikat; specifika uppdrag kan kräva relevant kompetens.
+
+
 # Utbildnings- och Träningsramverk
 ## Fjärilspartiet
 
