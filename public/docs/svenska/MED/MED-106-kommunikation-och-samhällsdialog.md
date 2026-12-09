@@ -2,8 +2,8 @@
 ---
 dokumentid: MED-106
 titel: Kommunikation och samhällsdialog
-version: 1.0
-senast-uppdaterad: 2024-10-31
+version: 1.1
+senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Grundare och teknisk samordnare
 relaterade-dokument:
@@ -160,12 +160,7 @@ Avslutning: Uppmaning till handling
 **Fråga:** "Hur ska ni finansiera AUBI? Det låter som en utopi."
 
 **Konstruktivt svar:**
-"Tack för en viktig fråga! AUBI finansieras genom flera samverkande mekanismer:
-1. Omfördelning av nuvarande välfärdssystem
-2. Effektivisering genom digitalisering
-3. Nya skattemodeller för automation och resursutnyttjande
-
-Vi har detaljerade beräkningar i vår policy [länk]. Vad tänker du om dessa förslag?"
+"Tack för en viktig fråga! Målet är att människor ska ha en trygg grund oberoende av prestation. AUBI är en möjlig väg, men nivå, personkrets och finansiering är inte fastställda. Vi vill jämföra en basinkomst med inkomstgaranti och förbättrade befintliga stöd. Omprioritering, skatter och finansieringsformer måste undersökas, liksom de faktiska resurser som behövs. De äldre kalkylerna är inte verifierad finansiering. Se STR-245, STR-246 och STR-252 i idébiblioteket. Vad skulle du vilja att en sådan reform uppnår och vilka risker tycker du är viktigast att pröva?"
 
 **Exempel 2: Facilitera gruppdialog**
 

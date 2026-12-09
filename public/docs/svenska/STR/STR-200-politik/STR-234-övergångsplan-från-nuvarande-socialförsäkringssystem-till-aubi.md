@@ -2,9 +2,9 @@
 ---
 dokumentid: STR-234
 titel: Trygg övergång – förändra systemen utan att överge människor
-version: 2.0
-status: Utkast för diskussion – ekonomisk konsolidering H8-E1
-senast-uppdaterad: 2026-12-01
+version: 2.1
+status: Utkast för diskussion – MR-7C, ej antagen politik
+senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Grundare
 relaterade-dokument:
@@ -15,6 +15,7 @@ relaterade-dokument:
   - STR-233
   - STR-110
   - STR-237
+  - STR-252
 ---
 
 # Trygg övergång – förändra systemen utan att överge människor
@@ -44,6 +45,8 @@ Inga kommuner, deltagarantal, nivåer eller tidsperioder är beslutade. Lokala f
 - Där försämringar ändå föreslås krävs öppna skäl, legitim prövning, rimlig framförhållning och vid behov finansierad kompensation. Ingen försämring av ett tillräckligt grundskydd får döljas i ett genomsnitt.
 - Innan en gammal utbetalningsväg stängs ska den nya kunna betala rätt belopp i tid, inklusive alternativa kontaktvägar, manuell rättelse, nödväg och möjlighet till överprövning. Testa även felaktig behörighetsmarkering, förlorad digital åtkomst och driftstopp.
 - Separera nödvändiga uppgifter för utbetalning från frivilligt stöd, arbete och deltagande. Integritetsrisker, åtkomst, gallring och rättelse behöver hanteras innan system kopplas ihop.
+
+En rätt till betalning är inte liktydig med att pengarna faktiskt nått mottagaren. Registrera obetalda förpliktelser även när en finansierings- eller krisram löper ut. Pröva lagliga förnyade betalningsmandat, separata skydd för redan uppkomna förfall och rättelse vid fel; verklig brist kan fortfarande orsaka dröjsmål. Ingen rättighet får betraktas som uppfylld enbart för att den registrerats. Se STR-252.
 
 ## Finansiering och personal
 

@@ -2,9 +2,9 @@
 ---
 dokumentid: STR-306
 titel: Global ekonomisk rättvisa och gemensamma resurser
-version: 3.0
-status: Utkast för diskussion – H8-E5, inte antagen politik
-senast-uppdaterad: 2026-12-01
+version: 3.1
+status: Utkast för diskussion – MR-7C, ej antagen politik
+senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Grundare
 ersätter: 2.0
@@ -17,6 +17,7 @@ relaterade-dokument:
   - STR-305
   - STR-239
   - STR-400
+  - STR-252
 ---
 
 # Global ekonomisk rättvisa och gemensamma resurser
@@ -48,6 +49,8 @@ Tillgång till teknik, mat, energi, vård och utbildning beror på verkliga resu
 ## 4. Legitimitet och efterlevnad
 
 Koalitionsbildning och trovärdig verkställighet förblir öppna frågor. En sammanslutning av regeringar eller organisationer representerar inte automatiskt varje berörd människa. Utgå från befintliga behörigheter och jämför frivilliga avtal, gemensamma standarder, gemensam finansiering och avgränsade befogenheter. Åtaganden kan stödjas av ömsesidiga nyttor, verifiering, tvistlösning och i vissa fall lagenliga konsekvenser vid bristande efterlevnad. Beakta samtidigt vad åtgärderna gör med människor som inte bär ansvar för ett avtalsbrott.
+
+En egen valuta innebär inte att externa skulder, faktisk importkapacitet eller andra samhällens behov kan förbises. Internationellt stöd och monetära arrangemang behöver granskas på sin egen rättsliga nivå och med synlig riskfördelning. STR-252 behandlar svenska och europeiska alternativ, inte en generell global emissionsrätt.
 
 ## 5. Rådighet och kunskapsläge
 

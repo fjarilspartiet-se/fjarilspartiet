@@ -2,9 +2,9 @@
 ---
 dokumentid: STR-200
 titel: Politisk helhet – från värderingar till möjliga reformer
-version: 2.0
-status: Utkast för diskussion – samlad konsolidering H8-E6
-senast-uppdaterad: 2026-12-01
+version: 2.1
+status: Utkast för diskussion – MR-7C, ej antagen politik
+senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Grundare
 ersätter: 1.0
@@ -27,6 +27,7 @@ relaterade-dokument:
   - STR-505
   - STR-506
   - STR-305
+  - STR-252
 ---
 
 # Politisk helhet – från värderingar till möjliga reformer
@@ -97,6 +98,8 @@ Ibland finns en kombination som förbättrar flera mål. Ibland måste något pr
 Vård, utbildning, bostadsbyggande, klimatåtgärder och beredskap kan samtidigt behöva samma yrkeskompetenser, energi, investeringar eller administrativa tid. En budget som balanserar i varje sektors egen kalkyl behöver inte vara genomförbar i helheten.
 
 För beslut om en kombination av reformer behövs en gemensam jämförelsebas, tidshorisont och fördelningsanalys (STR-246). Kartlägg befintliga åtaganden, minsta tjänstefunktioner och de resurser som är svåra att ersätta. Redovisa kostnader under övergång och stabil drift, inklusive utbildning, underhåll och reservförmåga. Räkna inte en besparing i flera budgetar, en frigjord timme till flera uppgifter eller en undviken framtida utgift som dagens likvida medel. Skilj nominella pengar, faktiskt frigjord personal, fysisk kapacitet och ekologiskt utrymme (STR-212).
+
+Använd gemensamma enheter och perioder för lager, flöden och kapacitet. Skilj nya anspråk från redan bindande åtaganden och faktiskt levererade tjänster. Även befintlig drift och reformer i andra budgetar kan behöva samma resurs. En avgränsad resursbudgetdemonstrator är ett möjligt första undersökningsspår, inte en färdig nationell modell (STR-246, STR-252).
 
 Ett hypotetiskt exempel: tio extra kompetenstimmar finns under en period. Tre reformer kräver var för sig fyra, tre respektive fem timmar. Var och en ryms, men samtidigt kräver de tolv. En möjlig åtgärd är att ändra ordningen, bygga upp ny kapacitet eller minska omfattningen; ett beslut måste också skydda den verksamhet som behöver timmarna först. Om två timmar senare frigörs behöver det faktiskt röra sig om rätt kompetens, plats och tid. Anta inte besparingen i förväg.
 

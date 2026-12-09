@@ -2,9 +2,9 @@
 ---
 dokumentid: STR-245
 titel: Grundtrygghet och frihet genom livets skiften
-version: 0.2
-status: Utkast för diskussion – ekonomisk konsolidering H8-E1
-senast-uppdaterad: 2026-12-01
+version: 0.3
+status: Utkast för diskussion – MR-7C, ej antagen politik
+senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Grundare
 relaterade-dokument:
@@ -18,6 +18,7 @@ relaterade-dokument:
   - STR-234
   - STR-110
   - STR-237
+  - STR-252
 ---
 
 # Grundtrygghet och frihet genom livets skiften
@@ -52,6 +53,8 @@ A och B är trygghetsfunktioner. C är en separat ekonomisk funktion och inte et
 En universell utbetalning och en inkomstprövad garanti kan ge liknande nettoinkomster vid vissa antaganden, men skiljer sig i betalningstidpunkt, risk för uteblivet stöd, individuell autonomi och administration. Jämför hela nettofördelningen, inte bara bruttobeloppet.
 
 En grund är inte tillräcklig bara för att ett belopp står i lagen. Pröva faktiska boende- och levnadskostnader, tillgång till mat, energi, vård och andra nödvändigheter. Kontanter skapar inte automatiskt bostäder eller vårdplatser. Hushållets samlade ekonomi är relevant för fördelningsanalys men en individuell grund kan vara viktig för möjligheten att lämna ekonomiskt beroende. Barn, personer med varaktiga behov och människor med osäker dokumentationsstatus behöver en egen analys. Värdighet gäller oberoende av status; det avgör inte i sig hur varje förmån ska avgränsas.
+
+Pröva grundtrygghetens efterfrågan tillsammans med andra reformers och befintliga tjänsters resursanspråk. En utbetalningsrätt, en genomförd betalning och faktisk tillgång är skilda saker. Följ avbrott och kvarstående förfall, och undersök skydd som gör det möjligt att fullgöra andra betalningar utan att äldre rättigheter försvinner. Varken kontantbelopp eller reserv innebär en garanti för faktisk tillgång (STR-234, STR-252).
 
 ## Vad kan förbättras även utan basinkomst?
 

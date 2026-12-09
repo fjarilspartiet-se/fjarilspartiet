@@ -14,6 +14,9 @@ relaterade-dokument:
 
 ---
 
+> **Redaktionell läsanvisning (MR-7C, 2026-12-09):** Historiskt idéarbete. Exempel på värdeskapande och KMSI beskriver tänkta mekanismer, inte resultat. Trygghet är inte ett villkorat erkännande av prestation. Läs STR-231, STR-238, STR-245 och STR-246.
+
+
 > **Redaktionell läsanvisning (2026-12-01, H8-E1):** Äldre illustrativ text om värdeskapande. De beskrivna KMSI-effekterna och ekonomiska följderna är möjligheter, inte uppmätta effekter. Värdeskapande behöver inte vara en förutsättning för trygghet. Se STR-231, STR-238, STR-206 och STR-245.
 
 

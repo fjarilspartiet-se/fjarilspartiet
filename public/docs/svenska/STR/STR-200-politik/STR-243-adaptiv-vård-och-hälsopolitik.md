@@ -2,9 +2,9 @@
 ---
 dokumentid: STR-243
 titel: Hälsa, vård och omsorg – trygghet, kontinuitet och handlingsförmåga
-version: 0.2
-status: Utkast för diskussion – konsolidering av livsvillkor H8-E2
-senast-uppdaterad: 2026-12-01
+version: 0.3
+status: Utkast för diskussion – MR-7C, ej antagen politik
+senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Grundare
 relaterade-dokument:
@@ -18,6 +18,7 @@ relaterade-dokument:
   - STR-245
   - STR-231
   - TAK-302
+  - STR-252
 ---
 
 # Hälsa, vård och omsorg – trygghet, kontinuitet och handlingsförmåga
@@ -40,6 +41,8 @@ Helhetssyn är en etisk och praktisk riktning, inte ett krav att varje vårdkont
 | Ojämlik tillgång och svag röst | Behovsbaserad resursfördelning, tolkning, tillgänglighet och oberoende granskning |
 
 Fler larm skapar inte fler vårdplatser. Mer lokal frihet löser inte automatiskt en konflikt om resurser. Även professionella bedömningar kan behöva granskas. Patienter, anhöriga som patienten önskar involvera, undersköterskor och andra med nära erfarenhet behöver kunna bli hörda utan att deras berättelser görs till obestridliga medicinska slutsatser.
+
+Prevention, befintlig vård och nya reformer kan behöva samma personal, lokaler eller utrustning. En resursbudget bör räkna dessa anspråk under samma period, följa faktisk leverans och synliggöra vem som får vänta när kapaciteten inte räcker. Det är inte en nationell vårdprognos; en lokal demonstrator skulle behöva berördas mandat, faktiska enheter och baslinje (STR-200, STR-252).
 
 ## Fyra reformspår att jämföra
 

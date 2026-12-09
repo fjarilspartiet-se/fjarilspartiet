@@ -1,3 +1,5 @@
+// HISTORISKT MATERIAL (MR-7D): ej aktuella reformförslag eller verifierade resultat.
+// Använd inte i aktiv presentation utan ny innehålls-, import- och bygggranskning.
 // data/solutions.ts
 
 import { Shield, Sprout, Network, Target, Calculator,  

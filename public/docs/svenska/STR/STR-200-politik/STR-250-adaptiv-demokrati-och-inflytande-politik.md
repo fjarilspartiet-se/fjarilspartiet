@@ -2,9 +2,9 @@
 ---
 dokumentid: STR-250
 titel: Adaptiv demokrati- och inflytandepolitik
-version: 0.2
-status: Utkast för diskussion – omarbetning efter helhetsgranskning
-senast-uppdaterad: 2026-12-01
+version: 0.3
+status: Utkast för diskussion – MR-7C, ej antagen politik
+senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Grundare
 relaterade-dokument:
@@ -17,6 +17,7 @@ relaterade-dokument:
   - STR-210
   - OPS-105
   - STR-249
+  - STR-252
 ---
 
 # Adaptiv demokrati- och inflytandepolitik
@@ -37,6 +38,8 @@ Demokrati behöver ge människor jämlik politisk ställning, möjlighet att på
 | Granskning och omprövning | Revision, uppföljning, prövningsvägar | Verkställighet utan mandat och resurser. |
 
 Självvalda dialoger kan fånga erfarenheter som annars missas. De kan också överrepresentera vissa grupper. Lottning kan minska vissa urvalsskevheter, men bortfall, rekrytering, dagordning och facilitering påverkar resultatet. En liten panel är inte hela befolkningen. Valda organ, folkomröstningar, sakkompetens och dialog har olika funktioner; ingen av dessa ersätter de andra generellt.
+
+Även ekonomisk granskning måste skilja råd, beslut, rättsliga hinder och verkställighet åt. En möjlig arbetsreferens är oberoende rådgivning med offentlig svarsskyldighet (G1). En begränsad uppskovsbefogenhet för nya obundna åtaganden (G2R-U) är ett separat, ännu inte färdigprövat alternativ. Ingendera innebär rätt att åsidosätta bindande rättsliga villkor eller skapa ett nytt mandat genom passivitet. Se STR-252.
 
 ## 2. Ge inflytande ett faktiskt fäste
 

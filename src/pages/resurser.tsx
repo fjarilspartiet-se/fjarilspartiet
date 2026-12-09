@@ -131,11 +131,11 @@ export default function ResourcesPage() {
                   <div className="flex items-center mb-4">
                     <h3 className="font-semibold">Basinkomst och ekonomisk innovation</h3>
                   </div>
-                  <p className="text-gray-600 mb-2">Grundläggande texter om ekonomisk grundtrygghet och systemförändring:</p>
+                  <p className="text-gray-600 mb-2">Texter om ekonomisk grundtrygghet och systemförändring. Läs även <Link href="/monetar-reform-forskning">forskningsnoten om den monetära reformundersökningen</Link>.</p>
                   <ul className="list-disc list-inside text-gray-600 space-y-2">
                     <li className="hover:bg-blue-50 p-2 rounded transition-colors">
                       <span className="font-medium">&quot;Adaptiv Universell Basinkomst - Ett nytt socialt kontrakt för 2000-talet&quot;</span> av Björn Holmström 
-                      - Denna bok är en djupgående utforskning av hur AUBI kan implementeras och omforma samhället.
+                      – Tidigare idéarbete om hur AUBI skulle kunna utformas. För nuvarande öppna reformfrågor, se <Link href="/dokument?doc=str-245">STR-245</Link>, <Link href="/dokument?doc=str-246">STR-246</Link> och <Link href="/dokument?doc=str-252">STR-252</Link>. Bokens modeller och effekter är inte verifierade genom MR-undersökningen.
                       <a 
                         href="https://bjornkennethholmstrom.wordpress.com/wp-content/uploads/2025/02/adaptiv-universell-basinkomst-ett-nytt-socialt-kontrakt-for-2000-talet.pdf"
                         target="_blank"

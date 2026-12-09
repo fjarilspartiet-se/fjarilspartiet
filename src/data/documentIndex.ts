@@ -171,10 +171,10 @@ export const documents: Document[] = [
     "lastUpdated": "2025-01-13",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Hypotetiskt scenario",
-    "knowledgeStatus": "Hypotetiskt scenario",
+    "knowledgeStatus": "Fiktivt framtidsscenario; inte genomfört pilotprojekt",
     "referenceTexts": [
       "STR-204 # AUBI fallstudie",
       "Work in Liberation # Transformative Labour & Employment Governance Framework",
@@ -183,6 +183,11 @@ export const documents: Document[] = [
       "Treaty for Our Only Home # Planetär styrning"
     ],
     "note": "Illustrativt framtidsscenario där nationell AUBI redan införts; inte ett genomfört pilotprojekt.",
+    "relatedReading": [
+      "STR-245",
+      "STR-238",
+      "STR-246"
+    ],
     "relatedDocs": [
       "STR-204"
     ],
@@ -463,8 +468,8 @@ export const documents: Document[] = [
     "category": "MED",
     "path": "MED/MED-106-kommunikation-och-samhällsdialog.md",
     "description": "Format: - Artiklar - Debattinlägg - Sociala media-inlägg - Nyhetsbrev - Rapporter - Presentationer",
-    "version": "1.0",
-    "lastUpdated": "2024-10-31",
+    "version": "1.1",
+    "lastUpdated": "2026-12-09",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och teknisk samordnare",
     "editorialStatus": "ideunderlag",
@@ -477,9 +482,11 @@ export const documents: Document[] = [
       "OPS-202 # Kommunikationsstrategi",
       "OPS-203 # Extern kommunikation om meningsfull tillvaro"
     ],
-    "note": "Äldre kommunikationsidéer. Deltagande innebär inte rekryteringsuppdrag eller rätt att företräda andra. Ingen politisk profilering.",
+    "note": "Äldre kommunikationsidéer, med reviderat finansieringssvar i MR-7C. Deltagande innebär inte rekryteringsuppdrag eller rätt att företräda andra. Ingen politisk profilering. Inga AUBI-belopp eller finansieringskällor är fastställda.",
     "relatedReading": [
-      "MED-101"
+      "STR-245",
+      "STR-246",
+      "STR-252"
     ],
     "relatedDocs": [
       "MED-101",
@@ -570,7 +577,7 @@ export const documents: Document[] = [
     "category": "other",
     "path": "motivering-till-aubi.md",
     "description": "AUBI (Adaptiv Universell Basinkomst) är en möjlighet att återkoppla pengarna som sparas genom samhällets effektivisering och automatisering till individer som därigenom förlorar sina arbetstillfällen. Detta ger människor möjlighet att ta…",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Övrigt material",
     "knowledgeStatus": "Vision och möjliga effekter",
@@ -578,7 +585,9 @@ export const documents: Document[] = [
     "note": "Äldre visionär motivering; effekterna är hypoteser, inte verifierade resultat.",
     "relatedReading": [
       "STR-245",
-      "STR-246"
+      "STR-234",
+      "STR-246",
+      "STR-252"
     ],
     "relatedDocs": [],
     "groupReferences": [],
@@ -1440,11 +1449,11 @@ export const documents: Document[] = [
     "subcategory": "STR-100",
     "path": "STR/STR-100-grund/STR-101-parti-grund.md",
     "description": "Förslag till gemensam grund inför ett möjligt grundande.",
-    "version": "3.1",
-    "lastUpdated": "2026-12-01",
+    "version": "3.2",
+    "lastUpdated": "2026-12-09",
     "author": "Björn Kenneth Holmström",
     "role": "Initiativets grundare",
-    "sourceStatus": "Utkast för diskussion – H8-C, precisering H8-F, ej antagen partipolitik",
+    "sourceStatus": "Utkast för diskussion – MR-7C, ej antagen politik",
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Förslag till gemensam grund",
@@ -1461,7 +1470,8 @@ export const documents: Document[] = [
       "STR-218 # Flernivåstyrning",
       "STR-245 # Grundtrygghet – öppet policyunderlag",
       "STR-250 # Demokrati – öppet policyunderlag",
-      "STR-011 # Internationell vision"
+      "STR-011 # Internationell vision",
+      "STR-252"
     ],
     "note": "Riktad precisering i H8-F: fröstadiet beskriver faktisk organisation och mandat, inte ett juridiskt registreringskrav. Övrig grund bevarad.",
     "relatedDocs": [
@@ -1476,7 +1486,8 @@ export const documents: Document[] = [
       "STR-218",
       "STR-245",
       "STR-250",
-      "STR-011"
+      "STR-011",
+      "STR-252"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -1762,11 +1773,11 @@ export const documents: Document[] = [
     "subcategory": "STR-200",
     "path": "STR/STR-200-politik/STR-200-politisk-strategi.md",
     "description": "Ett samhälle kan vara framgångsrikt på många sätt. Det kan vara tryggt utan att bli slutet, fritt utan att överge den som behöver hjälp, rikt utan att slösa med naturen, och föränderligt utan att ständigt göra om det som fungerar. Dessa …",
-    "version": "2.0",
-    "lastUpdated": "2026-12-01",
+    "version": "2.1",
+    "lastUpdated": "2026-12-09",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare",
-    "sourceStatus": "Utkast för diskussion – samlad konsolidering H8-E6",
+    "sourceStatus": "Utkast för diskussion – MR-7C, ej antagen politik",
     "replaces": "1.0",
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
@@ -1790,7 +1801,8 @@ export const documents: Document[] = [
       "STR-250",
       "STR-505",
       "STR-506",
-      "STR-305"
+      "STR-305",
+      "STR-252"
     ],
     "relatedReading": [
       "STR-101",
@@ -1817,7 +1829,8 @@ export const documents: Document[] = [
       "STR-250",
       "STR-505",
       "STR-506",
-      "STR-305"
+      "STR-305",
+      "STR-252"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -1963,7 +1976,7 @@ export const documents: Document[] = [
     "lastUpdated": "2024-10-29",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och teknisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Fallstudie / illustration",
     "knowledgeStatus": "Äldre illustrationer eller designantaganden; ej nyvaliderade",
@@ -1980,7 +1993,8 @@ export const documents: Document[] = [
     "note": "Äldre fallillustrationer. Enskilda exempel kan vara inspirerade av verkliga erfarenheter, men utfallen, stödnivåerna och systemeffekterna är hypotetiska och inte verifierade pilotresultat. Läs STR-203 och STR-245 för den reviderade modellen; personliga beskrivningar bör inte återanvändas utan berördas samtycke.",
     "relatedReading": [
       "STR-245",
-      "STR-203"
+      "STR-203",
+      "STR-246"
     ],
     "relatedDocs": [
       "STR-203",
@@ -3017,7 +3031,7 @@ export const documents: Document[] = [
     "lastUpdated": "2025-01-12",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och Visionär",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Strategiskt idéunderlag",
     "knowledgeStatus": "Äldre illustrationer eller designantaganden; ej nyvaliderade",
@@ -3030,7 +3044,8 @@ export const documents: Document[] = [
     "note": "Äldre illustrativ text om värdeskapande. De beskrivna KMSI-effekterna och ekonomiska följderna är möjligheter, inte uppmätta effekter. Värdeskapande behöver inte vara en förutsättning för trygghet. Se STR-231, STR-238, STR-206 och STR-245.",
     "relatedReading": [
       "STR-245",
-      "STR-203"
+      "STR-203",
+      "STR-246"
     ],
     "relatedDocs": [
       "STR-203",
@@ -3173,11 +3188,11 @@ export const documents: Document[] = [
     "subcategory": "STR-200",
     "path": "STR/STR-200-politik/STR-234-övergångsplan-från-nuvarande-socialförsäkringssystem-till-aubi.md",
     "description": "En ny ordning ska inte bedömas enbart efter hur den skulle fungera när allt redan är på plats. Människor behöver kunna betala hyran och leva tryggt medan regler, organisation och teknik förändras. Den äldre planen byggde på förutbestämd …",
-    "version": "2.0",
-    "lastUpdated": "2026-12-01",
+    "version": "2.1",
+    "lastUpdated": "2026-12-09",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare",
-    "sourceStatus": "Utkast för diskussion – ekonomisk konsolidering H8-E1",
+    "sourceStatus": "Utkast för diskussion – MR-7C, ej antagen politik",
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Övergångsramverk",
@@ -3189,7 +3204,8 @@ export const documents: Document[] = [
       "STR-232",
       "STR-233",
       "STR-110",
-      "STR-237"
+      "STR-237",
+      "STR-252"
     ],
     "relatedReading": [
       "STR-245",
@@ -3202,7 +3218,8 @@ export const documents: Document[] = [
       "STR-232",
       "STR-233",
       "STR-110",
-      "STR-237"
+      "STR-237",
+      "STR-252"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -3282,11 +3299,11 @@ export const documents: Document[] = [
     "subcategory": "STR-200",
     "path": "STR/STR-200-politik/STR-237-vision-för-reformerad-regional-och-kommunal-styrning.md",
     "description": "Framtidskommuner är en idé om hur lokala och regionala samhällen kan utveckla sin förmåga att lära och samarbeta. Det finns inget pågående kommunalt pilotprogram inom Fjärilspartiet. Namnet betecknar inte en ny juridisk kategori. Den tid…",
-    "version": "2.0",
-    "lastUpdated": "2026-12-01",
+    "version": "2.1",
+    "lastUpdated": "2026-12-09",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare",
-    "sourceStatus": "Utkast för diskussion – omarbetning efter helhetsgranskning",
+    "sourceStatus": "Utkast för diskussion – MR-7C, ej antagen politik",
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Lokala och regionala utvecklingsvägar",
@@ -3299,7 +3316,8 @@ export const documents: Document[] = [
       "STR-250",
       "STR-236",
       "STR-239",
-      "TAK-501"
+      "TAK-501",
+      "STR-252"
     ],
     "note": "Omarbetat i H8-D. Diskussionsunderlag, inte antagen politik. Tidigare version bevarad i revisionspaket och Git-historik.",
     "relatedDocs": [
@@ -3310,7 +3328,8 @@ export const documents: Document[] = [
       "STR-250",
       "STR-236",
       "STR-239",
-      "TAK-501"
+      "TAK-501",
+      "STR-252"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -3406,10 +3425,10 @@ export const documents: Document[] = [
     "lastUpdated": "2026-12-01",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare och strategisk samordnare",
-    "editorialStatus": "ideunderlag",
+    "editorialStatus": "historiskt",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Strategiskt idéunderlag",
-    "knowledgeStatus": "Inte bedömd för dokumentet som helhet",
+    "knowledgeStatus": "Äldre integrationsförslag och hypotetiska effekter; ej verifierade",
     "referenceTexts": [
       "STR-200 # Politisk strategi",
       "STR-236 # Bioregionala autonoma zoner",
@@ -3418,6 +3437,13 @@ export const documents: Document[] = [
       "FALLSTUDIE-GGF-001 # Community Work Teams i praktiken"
     ],
     "note": "Texten dokumenterar en tidigare idé om svensk GGF-implementering. Fjärilspartiet är ett självständigt initiativ, inte en nationell gren med uppdrag att genomföra GGF. Ramverken kan inspirera och prövas ömsesidigt, inte överföras automatiskt. Tidslinjer, piloter och resultat i denna text är äldre förslag och scenarier, inte pågående verksamhet. Se STR-011 och STR-213.",
+    "relatedReading": [
+      "STR-011",
+      "STR-213",
+      "STR-245",
+      "STR-246",
+      "STR-252"
+    ],
     "relatedDocs": [
       "STR-200",
       "STR-236",
@@ -3532,11 +3558,11 @@ export const documents: Document[] = [
     "subcategory": "STR-200",
     "path": "STR/STR-200-politik/STR-243-adaptiv-vård-och-hälsopolitik.md",
     "description": "En människa som söker hjälp ska kunna bli mött som människa, inte som en samling ärenden. Vård och omsorg ska lindra lidande, förebygga skada, behandla sjukdom och ge stöd att leva med de villkor som inte går att förändra. Värdighet och …",
-    "version": "0.2",
-    "lastUpdated": "2026-12-01",
+    "version": "0.3",
+    "lastUpdated": "2026-12-09",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare",
-    "sourceStatus": "Utkast för diskussion – konsolidering av livsvillkor H8-E2",
+    "sourceStatus": "Utkast för diskussion – MR-7C, ej antagen politik",
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Policyankare – vård och omsorg",
@@ -3551,7 +3577,8 @@ export const documents: Document[] = [
       "STR-246",
       "STR-245",
       "STR-231",
-      "TAK-302"
+      "TAK-302",
+      "STR-252"
     ],
     "relatedReading": [
       "STR-224",
@@ -3569,7 +3596,8 @@ export const documents: Document[] = [
       "STR-246",
       "STR-245",
       "STR-231",
-      "TAK-302"
+      "TAK-302",
+      "STR-252"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -3630,11 +3658,11 @@ export const documents: Document[] = [
     "subcategory": "STR-200",
     "path": "STR/STR-200-politik/STR-245-adaptiv-grundtrygghet-och-trygghet-i-omställning.md",
     "description": "En människa ska kunna säga nej till ett arbete som skadar henne, lämna en destruktiv relation, ta hand om sitt barn, lära sig något nytt eller vila när orken inte räcker. Ekonomisk trygghet är inte hela denna frihet, men kan vara en föru…",
-    "version": "0.2",
-    "lastUpdated": "2026-12-01",
+    "version": "0.3",
+    "lastUpdated": "2026-12-09",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare",
-    "sourceStatus": "Utkast för diskussion – ekonomisk konsolidering H8-E1",
+    "sourceStatus": "Utkast för diskussion – MR-7C, ej antagen politik",
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Policyankare – grundtrygghet",
@@ -3649,7 +3677,8 @@ export const documents: Document[] = [
       "STR-246",
       "STR-234",
       "STR-110",
-      "STR-237"
+      "STR-237",
+      "STR-252"
     ],
     "relatedReading": [
       "STR-203",
@@ -3667,7 +3696,8 @@ export const documents: Document[] = [
       "STR-246",
       "STR-234",
       "STR-110",
-      "STR-237"
+      "STR-237",
+      "STR-252"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -3680,15 +3710,15 @@ export const documents: Document[] = [
     "subcategory": "STR-200",
     "path": "STR/STR-200-politik/STR-246-adaptiv-skatte-och-utgiftspolitik.md",
     "description": "Ekonomin ska kunna bära människors grundtrygghet, frihet, skapande och omsorg, samtidigt som den respekterar ekologiska gränser och de gemensamma uppgifter som behöver lösas. Tillväxt, produktivitet, skattenivå och budgetsaldo är betydel…",
-    "version": "0.2",
-    "lastUpdated": "2026-12-01",
+    "version": "0.3",
+    "lastUpdated": "2026-12-09",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare",
-    "sourceStatus": "Utkast för diskussion – ekonomisk konsolidering H8-E1",
+    "sourceStatus": "Utkast för diskussion – MR-7C, ej antagen politik",
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Policyankare – ekonomi",
-    "knowledgeStatus": "Analysram och illustrativ aritmetik; ingen verifierad finansieringsmodell",
+    "knowledgeStatus": "Analysram, normativa förslag och illustrativ aritmetik; ingen verifierad finansieringsmodell",
     "referenceTexts": [
       "STR-101",
       "STR-212",
@@ -3702,12 +3732,14 @@ export const documents: Document[] = [
       "STR-214",
       "STR-219",
       "STR-110",
-      "STR-213"
+      "STR-213",
+      "STR-252"
     ],
     "relatedReading": [
       "STR-245",
       "STR-212",
-      "STR-234"
+      "STR-234",
+      "STR-252"
     ],
     "relatedDocs": [
       "STR-101",
@@ -3722,7 +3754,8 @@ export const documents: Document[] = [
       "STR-214",
       "STR-219",
       "STR-110",
-      "STR-213"
+      "STR-213",
+      "STR-252"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -3785,11 +3818,11 @@ export const documents: Document[] = [
     "subcategory": "STR-200",
     "path": "STR/STR-200-politik/STR-248-adaptiv-klimat-och-energipolitik.md",
     "description": "Klimatets fysik är inte en ideologisk kompromiss. IPCC:s syntesrapport 2023 konstaterar att mänsklig verksamhet, främst utsläpp av växthusgaser, otvetydigt har orsakat global uppvärmning. Utsläppsminskningar och klimatanpassning behöver …",
-    "version": "0.2",
-    "lastUpdated": "2026-12-01",
+    "version": "0.3",
+    "lastUpdated": "2026-12-09",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare",
-    "sourceStatus": "Utkast för diskussion – konsolidering av klimat, natur och försörjning H8-E4",
+    "sourceStatus": "Utkast för diskussion – MR-7C, ej antagen politik",
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Policyankare – klimat och energi",
@@ -3803,7 +3836,8 @@ export const documents: Document[] = [
       "STR-110",
       "STR-213",
       "TAK-502",
-      "STR-222"
+      "STR-222",
+      "STR-252"
     ],
     "relatedReading": [
       "STR-400",
@@ -3820,7 +3854,8 @@ export const documents: Document[] = [
       "STR-110",
       "STR-213",
       "TAK-502",
-      "STR-222"
+      "STR-222",
+      "STR-252"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -3883,11 +3918,11 @@ export const documents: Document[] = [
     "subcategory": "STR-200",
     "path": "STR/STR-200-politik/STR-250-adaptiv-demokrati-och-inflytande-politik.md",
     "description": "Demokrati behöver ge människor jämlik politisk ställning, möjlighet att påverka gemensamma beslut och vägar att utkräva ansvar. Den behöver också kunna lära av konsekvenserna. Deltagande kan ha ett värde i sig, men får inte bli ett krav …",
-    "version": "0.2",
-    "lastUpdated": "2026-12-01",
+    "version": "0.3",
+    "lastUpdated": "2026-12-09",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare",
-    "sourceStatus": "Utkast för diskussion – omarbetning efter helhetsgranskning",
+    "sourceStatus": "Utkast för diskussion – MR-7C, ej antagen politik",
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
     "function": "Demokratiskt policyankare",
@@ -3901,7 +3936,8 @@ export const documents: Document[] = [
       "STR-251",
       "STR-210",
       "OPS-105",
-      "STR-249"
+      "STR-249",
+      "STR-252"
     ],
     "note": "Omarbetat i H8-D. Diskussionsunderlag, inte antagen politik. Tidigare version bevarad i revisionspaket och Git-historik.",
     "relatedDocs": [
@@ -3913,7 +3949,8 @@ export const documents: Document[] = [
       "STR-251",
       "STR-210",
       "OPS-105",
-      "STR-249"
+      "STR-249",
+      "STR-252"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -3953,6 +3990,57 @@ export const documents: Document[] = [
       "STR-229",
       "STR-239",
       "STR-505"
+    ],
+    "groupReferences": [],
+    "unresolvedReferences": [],
+    "unlinkedReferenceTexts": []
+  },
+  {
+    "id": "STR-252",
+    "title": "Pengarna ska tjäna livet – monetär rådighet och ekonomiska institutioner",
+    "category": "STR",
+    "subcategory": "STR-200",
+    "path": "STR/STR-200-politik/STR-252-monetar-radighet-och-ekonomiska-institutioner.md",
+    "description": "Tänk att det finns människor som behöver en bostad, människor som vill bygga den och material som kan användas utan att skada livsmiljön. Om det ändå inte går att förena dessa möjligheter behöver vi fråga vad som faktiskt hindrar det. Är…",
+    "version": "0.1",
+    "lastUpdated": "2026-12-09",
+    "author": "Björn Kenneth Holmström",
+    "role": "Grundare",
+    "sourceStatus": "Utkast för diskussion – MR-7C, öppna reformalternativ, ej antagen politik",
+    "editorialStatus": "utkast",
+    "authority": "Grundarens idéunderlag – inte antagen partipolitik",
+    "function": "Fördjupning – monetär rådighet och ekonomiska institutioner",
+    "knowledgeStatus": "Villkorade reformalternativ och analytiska distinktioner; inte empiriskt eller juridiskt slutvaliderade",
+    "referenceTexts": [
+      "STR-101",
+      "STR-200",
+      "STR-246",
+      "STR-245",
+      "STR-234",
+      "STR-237",
+      "STR-250",
+      "STR-303",
+      "STR-248",
+      "STR-238"
+    ],
+    "relatedReading": [
+      "STR-246",
+      "STR-245",
+      "STR-237",
+      "STR-250",
+      "STR-303"
+    ],
+    "relatedDocs": [
+      "STR-101",
+      "STR-200",
+      "STR-246",
+      "STR-245",
+      "STR-234",
+      "STR-237",
+      "STR-250",
+      "STR-303",
+      "STR-248",
+      "STR-238"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -4044,11 +4132,11 @@ export const documents: Document[] = [
     "subcategory": "STR-300",
     "path": "STR/STR-300-internationellt/STR-303-konkreta-vägar-till-global-påverkan.md",
     "description": "Konkretion utan rådighet är inte en plan. Version 2.0 korrigerade den äldre visionens ogrundade budgetposter, tidsplaner och fallstudiesiffror. Den lärdomen ska bevaras. Version 2.1 gör skillnaden mellan eget handlingsutrymme och framtid…",
-    "version": "2.1",
-    "lastUpdated": "2026-12-01",
+    "version": "2.2",
+    "lastUpdated": "2026-12-09",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare",
-    "sourceStatus": "Utkast för diskussion – samlad konsolidering H8-E6",
+    "sourceStatus": "Utkast för diskussion – MR-7C, ej antagen politik",
     "replaces": "2.0",
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
@@ -4063,7 +4151,8 @@ export const documents: Document[] = [
       "STR-011",
       "STR-213",
       "STR-110",
-      "STR-251"
+      "STR-251",
+      "STR-252"
     ],
     "relatedReading": [
       "STR-200",
@@ -4081,7 +4170,8 @@ export const documents: Document[] = [
       "STR-011",
       "STR-213",
       "STR-110",
-      "STR-251"
+      "STR-251",
+      "STR-252"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -4188,11 +4278,11 @@ export const documents: Document[] = [
     "subcategory": "STR-300",
     "path": "STR/STR-300-internationellt/STR-306-global-ekonomisk-rättvisa-och-resursfördelning.md",
     "description": "Människors möjlighet att leva värdigt påverkas av villkor långt utanför den egna kommunen eller staten. Gemensamma problem kan kräva gemensamma resurser och åtaganden. Samtidigt behöver rättvisa innebära mer än att flytta pengar: möjligh…",
-    "version": "3.0",
-    "lastUpdated": "2026-12-01",
+    "version": "3.1",
+    "lastUpdated": "2026-12-09",
     "author": "Björn Kenneth Holmström",
     "role": "Grundare",
-    "sourceStatus": "Utkast för diskussion – H8-E5, inte antagen politik",
+    "sourceStatus": "Utkast för diskussion – MR-7C, ej antagen politik",
     "replaces": "2.0",
     "editorialStatus": "utkast",
     "authority": "Grundarens idéunderlag – inte antagen partipolitik",
@@ -4206,7 +4296,8 @@ export const documents: Document[] = [
       "STR-303",
       "STR-305",
       "STR-239",
-      "STR-400"
+      "STR-400",
+      "STR-252"
     ],
     "relatedReading": [
       "STR-304",
@@ -4222,7 +4313,8 @@ export const documents: Document[] = [
       "STR-303",
       "STR-305",
       "STR-239",
-      "STR-400"
+      "STR-400",
+      "STR-252"
     ],
     "groupReferences": [],
     "unresolvedReferences": [],
@@ -5735,6 +5827,7 @@ export const featuredDocumentIds: string[] = [
   "STR-245",
   "STR-231",
   "STR-246",
+  "STR-252",
   "STR-250",
   "STR-251",
   "STR-243",

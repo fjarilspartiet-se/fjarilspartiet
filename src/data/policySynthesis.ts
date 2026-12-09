@@ -29,10 +29,10 @@ export const policyCases: PolicyCase[] = [
     question: 'Hur kan försörjning och faktisk tillgång till nödvändiga tjänster bli mer förutsägbara?',
     approaches: ['Jämför förbättrade befintliga stöd, inkomstgaranti och AUBI.', 'Skilj grundtrygghet, behovsstöd och frivillig ersättning för värdeskapande.', 'Undersök bostadstillgång, arbetsvillkor och kontinuitet vid övergång.'],
     chain: ['Minskad ekonomisk otrygghet', 'Möjligen stabilare boende och färre avbrott', 'Mer handlingsutrymme för arbete, omsorg, lärande eller vila'],
-    conditions: 'Tillräcklig nettoinkomst, faktisk bostads- och tjänstekapacitet, finansiering och skydd för särskilda behov.',
+    conditions: 'Tillräcklig nettoinkomst, tillgänglig finansiering, faktisk bostads- och tjänstekapacitet, samtidiga anspråk från övriga reformer och skydd för särskilda behov.',
     limits: ['Högre köpkraft kan möta ett begränsat bostadsutbud.', 'Arbetsutbud och priser kan förändras.', 'Framtida preventionsvinster är inte tillgängliga anslag i dag.'],
-    review: 'Jämför disponibel inkomst, tillgång, arbetsvillkor, budget och reala resurser mot en tydlig baslinje. Inga belopp är fastställda.',
-    documents: [{ id: 'STR-245', label: 'Grundtrygghet' }, { id: 'STR-203', label: 'AUBI' }, { id: 'STR-246', label: 'Ekonomi och finansiering' }, { id: 'STR-231', label: 'Arbete och tid' }, { id: 'STR-234', label: 'Trygg övergång' }, { id: 'STR-238', label: 'Hearts och Leaves' }, { id: 'STR-249', label: 'Bostäder' }],
+    review: 'Jämför disponibel inkomst, tillgång, arbetsvillkor, budget och reala resurser mot en tydlig baslinje. Följ faktisk leverans och avbrott, även när pengar betalats ut. Inga belopp är fastställda.',
+    documents: [{ id: 'STR-245', label: 'Grundtrygghet' }, { id: 'STR-203', label: 'AUBI' }, { id: 'STR-246', label: 'Ekonomi och finansiering' }, { id: 'STR-252', label: 'Monetär rådighet' }, { id: 'STR-231', label: 'Arbete och tid' }, { id: 'STR-234', label: 'Trygg övergång' }, { id: 'STR-238', label: 'Hearts och Leaves' }, { id: 'STR-249', label: 'Bostäder' }],
   },
   {
     id: 'hallbarhet', label: 'En levande värld', title: 'Natur och trygg försörjning',
@@ -83,6 +83,16 @@ export const policyCases: PolicyCase[] = [
     limits: ['Flera reservsystem kan dela samma el- och personalberoende.', 'Öppen teknik kan innebära oåterkallelig spridning av farliga förmågor.', 'Krisbefogenheter kan permanentas utan kontroll.'],
     review: 'Pröva faktisk tjänstekontinuitet, rättigheter, förmåga att avbryta och återgå till normal ordning. Freds- och säkerhetsval behöver egna underlag.',
     documents: [{ id: 'STR-506', label: 'Beredskap' }, { id: 'STR-220', label: 'Digital autonomi' }, { id: 'STR-505', label: 'AI-styrning' }, { id: 'STR-226', label: 'Etiskt försvar' }, { id: 'STR-305', label: 'Fred' }, { id: 'STR-306', label: 'Global ekonomisk rättvisa' }],
+  },
+  {
+    id: 'ekonomi', label: 'Ekonomisk rådighet', title: 'Pengarna ska tjäna livet',
+    question: 'Hur kan samhället använda sin verkliga kapacitet för människors behov utan att fastna i onödiga ekonomiska hinder?',
+    approaches: ['Förbättra grundtrygghet, finansieringsberedskap och kommunal rådighet inom dagens regler.', 'Pröva en gemensam real resursbudget som komplement till den finansiella.', 'Undersök nya monetära instrument under demokratiskt beslutade villkor, där erforderlig svensk och europeisk rätt ändras.'],
+    chain: ['Tydligare kunskap om verkliga hinder', 'Möjligen bättre val av finansiering, resurser och institutioner', 'Mer utrymme för trygghet, skapande och ekologisk återhämtning'],
+    conditions: 'Behörigt mandat, faktisk kapacitet, finansiering, fördelningsanalys, oberoende granskning och fungerande rättelse.',
+    limits: ['Betalningsmöjlighet skapar inte nödvändiga varor.', 'Flera reformer kan konkurrera om samma resurser.', 'Valuta-, ränte- och kreditrisker kan förskjutas snarare än försvinna.', 'En ny institution kan själv bli en källa till maktkoncentration.'],
+    review: 'Jämför samma utfall och verklig tillgänglighet, kostnad, prisutveckling, resursanspråk, faktisk leverans och fördelning. Ingen finansieringsform är verifierad som generellt överlägsen. Detta är reformalternativ, inte ett finansierat program.',
+    documents: [{ id: 'STR-246', label: 'En möjliggörande ekonomi' }, { id: 'STR-252', label: 'Monetär rådighet' }, { id: 'STR-245', label: 'Grundtrygghet' }, { id: 'STR-237', label: 'Kommuner' }, { id: 'STR-250', label: 'Demokrati' }, { id: 'STR-200', label: 'Politisk helhet' }],
   },
 ];
 

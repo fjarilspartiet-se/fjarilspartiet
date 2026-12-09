@@ -2,9 +2,9 @@
 ---
 dokumentid: STR-248
 titel: Klimat och energi – utsläppsminskning, systemfunktion och trygg försörjning
-version: 0.2
-status: Utkast för diskussion – konsolidering av klimat, natur och försörjning H8-E4
-senast-uppdaterad: 2026-12-01
+version: 0.3
+status: Utkast för diskussion – MR-7C, ej antagen politik
+senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Grundare
 relaterade-dokument:
@@ -17,6 +17,7 @@ relaterade-dokument:
   - STR-213
   - TAK-502
   - STR-222
+  - STR-252
 ---
 
 # Klimat och energi – utsläppsminskning, systemfunktion och trygg försörjning
@@ -51,6 +52,8 @@ Svenska kraftnät upphandlar redan stödtjänster och avhjälpande åtgärder. U
 ## Energitjänster och övergång
 
 Elektricitet är en del av energisystemet. Värme, transporter, industriella processer, byggnaders energibehov och bränsleförsörjning behöver också ingå. Undersök energieffektivisering och mindre onödig efterfrågan tillsammans med ny produktion. Fördelningseffekter vid höga priser kräver särskild bedömning: skydd för grundläggande energibehov, riktat stöd, tariffdesign och investeringar kan fylla olika funktioner. Bevara incitament till effektiv användning där det är möjligt utan att undergräva tryggheten. STR-245 och STR-246 ger stöd för att skilja tillgång, budget och fysisk kapacitet.
+
+Pröva också betalningsförmåga och fysisk leverans var för sig. Utländska förfall, valutaåtkomst, transporter och tillgång till kritiska importerade insatsvaror kan begränsa energitjänster även när inhemsk finansiering är möjlig. Se STR-252 och TAK-502.
 
 ## Beslut på olika nivåer
 

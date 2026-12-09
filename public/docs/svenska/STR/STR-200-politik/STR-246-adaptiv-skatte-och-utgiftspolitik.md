@@ -2,9 +2,9 @@
 ---
 dokumentid: STR-246
 titel: En möjliggörande ekonomi – resurser, skatter och gemensamma åtaganden
-version: 0.2
-status: Utkast för diskussion – ekonomisk konsolidering H8-E1
-senast-uppdaterad: 2026-12-01
+version: 0.3
+status: Utkast för diskussion – MR-7C, ej antagen politik
+senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Grundare
 relaterade-dokument:
@@ -21,6 +21,7 @@ relaterade-dokument:
   - STR-219
   - STR-110
   - STR-213
+  - STR-252
 ---
 
 # En möjliggörande ekonomi – resurser, skatter och gemensamma åtaganden
@@ -29,15 +30,29 @@ relaterade-dokument:
 
 Ekonomin ska kunna bära människors grundtrygghet, frihet, skapande och omsorg, samtidigt som den respekterar ekologiska gränser och de gemensamma uppgifter som behöver lösas. Tillväxt, produktivitet, skattenivå och budgetsaldo är betydelsefulla men inte tillräckliga mått på ett gott samhälle. Mer tid för livet kan vara en vinst även när produktionen inte ökar.
 
+**Pengarna ska tjäna livet, inte livet tjäna pengarna.** Vi vill minska sådant påtvingat ekonomiskt beroende som inte behövs för att människor och gemensamma verksamheter ska kunna leva och fungera. Ömsesidigt beroende av andra människor och naturen är däremot en förutsättning för livet. En möjliggörande ekonomi värnar den skillnaden.
+
 Marknader kan samordna spridd kunskap och initiativ; offentliga verksamheter kan säkra tillgång och långsiktigt ansvar; kooperativ, gemensamt ägande, hushåll och föreningar kan skapa värde på andra sätt. Inget av detta är automatiskt ändamålsenligt. Bedöm verksamhetens behov, konkurrensförutsättningar, rättigheter, externa effekter, makt och faktiska kapacitet. Försörjning och ekologi får inte behandlas enbart som en fråga om betalningsförmåga.
 
-## Tre prövningar av varje större reform
+## Fyra prövningar av varje större reform
 
 1. **Fördelning:** vilka människor får mer eller mindre faktisk tillgång, inkomst, tid och makt? Redovisa också förluster och vem som bär omställningskostnaderna.
-2. **Offentliga finanser:** vilka återkommande och tillfälliga utgifter, intäkter och risker uppstår i respektive budget? Vilka beslut och regler behöver ändras?
-3. **Reala resurser:** finns arbetskraft, kompetens, byggkapacitet, energi, import, infrastruktur och ekologiskt utrymme för den efterfrågan som reformen ger upphov till? Vad trängs undan eller måste byggas upp?
+2. **Offentliga finanser:** vilka återkommande och tillfälliga utgifter, intäkter och risker uppstår i respektive budget? Hur ser finansieringen, likviditeten och förfallen ut?
+3. **Reala resurser och ekologi:** finns arbetskraft, kompetens, byggkapacitet, energi, import, infrastruktur och ekologiskt utrymme för den efterfrågan som reformen ger upphov till? Vad trängs undan eller måste byggas upp?
+4. **Institutionell genomförbarhet:** vem har mandat att besluta och verkställa? Vilka regler behöver ändras, hur följs betalning och faktisk leverans upp och vem kan begära rättelse när något inte fungerar?
 
 Ett budgetmässigt balanserat förslag kan ändå skapa brist och fördelningsproblem. Ett förslag med stora bruttobetalningar kan ha mindre nettokostnad än bruttobeloppet, utan att för den skull vara finansierat. Statens finansieringsmöjligheter skiljer sig från ett hushålls; nationella, kommunala och regionala budgetvillkor skiljer sig också. En analys av svensk ekonomi behöver beakta institutionella budgetregler, penningpolitik, växelkurs, importpriser, räntor och internationella beroenden. Ingen särskild ekonomiskola eller obegränsad finansieringsförmåga förutsätts. Aktuella regler och data behöver verifieras i nästa konkretiseringssteg.
+
+## Monetär rådighet – medel och mål
+
+MMT (Modern Monetary Theory) hjälper oss att skilja monetära begränsningar från reella. Sverige har en egen valuta, men statens och Riksbankens befogenheter är olika. Tekniskt möjlig penningutgivning är inte ett anslag, ett behörigt finansieringsbeslut, tillgänglig likviditet, en slutligt genomförd betalning eller en faktisk leverans. Hushåll och kommuner har andra finansiella villkor än staten. Dagens regler om skatter, anslag, upplåning och betalningar består tills de ändras på behörigt sätt. Egen valuta ger inte obegränsad tillgång till utländsk valuta, importerade varor eller reala resurser.
+
+Vi vill undersöka hur demokratiskt beslutade och reellt genomförbara insatser kan hindras mindre av onödigt restriktiva ekonomiska spelregler. Två reformpaket kan utvecklas självständigt:
+
+- **Paket I:** trygghet, realekonomiska budgetunderlag, bättre finansieringsberedskap, kreditpluralism och kommunal rådighet inom dagens monetära ordning. B+ (förbättrad befintlig finansieringsordning) är en fullvärdig arbetsreferens. Varje åtgärd måste rättsprövas.
+- **Paket II:** undersök utvidgad rätt till direkt offentlig penningfinansiering som reservinstrument (C-R) eller ordinarie tillgängligt instrument (C-O). Detta förutsätter erforderliga svenska och europeiska rättsändringar. Inget av instrumenten har visats vara nödvändigt eller generellt överlägset B+.
+
+Den föreslagna arbetsriktningen är bred demokratisk rådighet, inte ett redan avgjort val av instrument. Att uttryckligen verka för en framtida rätt till direkt penningfinansiering är också ett öppet politiskt vägval. Vi behöver inte invänta Paket II för att arbeta med Paket I. Fördjupningen STR-252 redovisar alternativen, riskerna och det kvarstående kunskapsbehovet.
 
 ## Resursfrigörelse och regenerativ ekonomi
 
@@ -52,11 +67,15 @@ Förebyggande och rotorienterade insatser kan minska problem som annars kräver 
 
 Bokför varje effekt mot en tydlig jämförelse, med ansvarig aktör, tidshorisont och osäkerhet. Skilj uppskattad samhällsnytta från realiserad budgetbesparing och från faktisk kapacitet. Om kommunens investering ger regionen en besparing behövs eventuellt en finansierings- eller samverkanslösning; samma belopp får inte bokföras som besparing hos båda. Räkna inte en frigjord timme samtidigt som minskad bemanning och ökad service. Omställning, nya uppgifter och kvarvarande fasta kostnader måste räknas med.
 
+När flera reformer konkurrerar om samma resurser behövs en gemensam redovisning av befintlig drift, nya anspråk, bindande åtaganden och faktisk leverans, med jämförbara enheter och perioder (STR-200 och STR-252). Frigjord kapacitet behöver inte återinvesteras: frigjord tid får bli fri tid, och frigjord natur får förbli natur.
+
 Illustration: en åtgärd kostar 10 enheter och uppskattas undvika framtida kostnader på 15. Om endast 4 verkligen kan minska budgetutgifterna under perioden är budgeteffekten minus 6, även om andra nyttor kan vara stora. Det är inte ett argument mot åtgärden, utan för en ärlig kalkyl och ett legitimt beslut om hur nyttorna värderas.
 
 ## Skatter och fördelning av ekonomiskt värde
 
 Skatter kan bidra till finansiering, fördelning, stabilisering och att kostnader som annars övervältras på andra beaktas. En rättvis och fungerande beskattning behöver förutsägbara regler, begriplighet, möjlighet till rättelse och rimliga kontrollkostnader. Undersök vilka som i praktiken bär skatten, inte enbart vem som formellt betalar den.
+
+Skatter fyller en finansieringsfunktion inom dagens ordning och kan påverka efterfrågan och resursanvändning. Men de kan inte förutsättas snabbt lösa alla inflationsproblem. Beslutslagg, prisövervältring och fördelning behöver bedömas; vid en utbuds- eller importchock kan andra verktyg vara mer lämpliga.
 
 | Idéspår | Frågor att pröva |
 |---|---|
@@ -103,10 +122,26 @@ En inkomstgaranti kan illustreras med ett golv G och avtrappning a: utbetalning 
 
 Ingen reform får göra nödvändiga tjänster otillgängliga i förlitan på att en framtida effektivisering ska lösa problemet. Prövningen ska också kunna visa att en reform är rimlig trots lägre uppmätt produktion om dess andra värden och reala kostnader motiverar det.
 
+## Stabilisering och försörjningsförmåga
+
+En ekonomi kan ha både arbetslöshet och brist på vissa resurser. Skilj efterfrågetryck från kostnads- och utbudschocker. Pröva ränta, skatt, riktade stöd, tillfälliga åtgärder och kapacitetsuppbyggnad mot samma realistiska alternativ. Tillfälliga instrument behöver villkor för avveckling. Vid stagflation behöver prisstabilitet, försörjning och sysselsättning vägas öppet. En reform som bevarar köpkraft kan samtidigt öka bristen på nödvändiga varor. Ingen finansieringsform har visats ge säker prisstabilitet.
+
+Kartlägg kritisk import, externa förfall, valutareserver, refinansiering och fysisk leveranskapacitet. En finansieringsmöjlighet i kronor löser inte i sig dessa problem. Beredskap och robusta försörjningskedjor är självständiga delar av ekonomisk rådighet (STR-248, TAK-502, STR-252).
+
+## Kredit, makt och lokal rådighet
+
+Undersök hur privata, kooperativa och offentliga kreditaktörer kan komplettera varandra. Vem får möjlighet att bygga, investera och skapa? Jämför likvärdigt kapital, likviditet, kreditrisk och förlustfördelning. Demokratin kan ange allmänna ändamål för offentliga program men individuella kreditbeslut behöver saklighet, skydd mot politisk diskriminering och rättelse. Mer omfattande separation av betalningssystem och kreditgivning förblir ett separat forskningsspår; kreditrisken försvinner inte.
+
+Kommuner och regioner behöver förutsägbara resurser och faktisk lokal beslutskraft. Ett möjligt spår är kommunal grundfinansiering (KGF), prövad tillsammans med hela utjämningssystemet. Behovsgolv och marginalintäkter vid lokal utveckling kan stå i konflikt. Varken bidragsnivå eller avräkning är fastställd. Se STR-237 och STR-252.
+
 ## Offentliga åtaganden och omprövning
 
 Den tidigare STR-246:s idé om att också egna program ska granskas bevaras. Skilj stabila rättigheter och långsiktiga verksamheter från tillfälliga program, metoder och uppdrag. Tidsbegränsning med beslut om förlängning kan vara lämplig för vissa försök, men får inte automatiskt avsluta grundtrygghet eller vård. Oberoende utvärdering och utfallsbaserad finansiering kan ge insikter, men skapa kortsiktighet, urval av enklare fall och målförskjutning. Skydda svårmätbara värden, långsiktiga investeringar, rättssäkerhet och dem som har mest komplexa behov. Utvärderare ger underlag; behöriga beslutsfattare bär ansvaret. Ett program kan behöva förbättras snarare än avvecklas.
 
+En rådgivande oberoende granskning med offentlig svarsskyldighet (G1) är den föreslagna arbetsreferensen. En mer långtgående uppskovsbefogenhet för nya obundna åtaganden (G2R-U) är fortfarande villkorad av ytterligare prövning. Skilj ekonomiska varningar från bindande rättsliga villkor och fysisk genomförbarhet. Skydda redan uppkomna rättigheter och förfall, följ faktisk betalningsstatus och bevara rättelsevägar också vid kris. Ett skyddat anslag eller en reserv garanterar inte att betalning och leverans lyckas (STR-234, STR-252).
+
 ## Nästa konkreta arbete
 
 Fastställ först vilken reformfråga som ska besvaras. Hämta aktuella data om befolkning, transfereringar, skatter, inkomster, levnadskostnader och tjänstekapacitet. Gör en statisk hushålls- och budgetsimulering för jämförbara alternativ och därefter ett fåtal beteende- och makroscenarier. Redovisa grupper som förlorar, behov av övergångsskydd, osäkra antaganden och vem som har mandat. Pröva alternativa sätt att nå syftet innan en viss finansieringsmodell väljs. Detta dokument är en analysordning, inte en färdig svensk finansieringsutredning.
+
+Möjliga självständiga första undersökningsspår är trygghetskontinuitet, en avgränsad realekonomisk budgetdemonstrator och lokal eller gemensam försörjningsberedskap. Inget försök är här beslutat, finansierat eller påbörjat. MR-undersökningens modeller är syntetiska; full ekonomisk integration, empirisk kalibrering och oberoende juridisk granskning återstår. STR-252 och den tillhörande forskningsnoten ger närmare vägledning.

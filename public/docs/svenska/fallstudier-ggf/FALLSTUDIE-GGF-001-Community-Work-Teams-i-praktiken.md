@@ -15,6 +15,9 @@ relaterade-dokument:
 - Treaty for Our Only Home # Planetär styrning
 ---
 
+> **Redaktionell läsanvisning (MR-7C, 2026-12-09):** Fiktivt framtidsscenario – inte ett genomfört svenskt pilotprojekt. Rubriken och scenariots antaganden bevaras som idéhistoria. Inga utfall, belopp eller organisatoriska mandat är verifierade.
+
+
 ## Introduktion till gemenskapsarbetslag (GGF-koncept)
 
 **Definition:** Gemenskapsarbetslag (Community Work Teams) är självorganiserande grupper som utför meningsfullt arbete inom en bioregional autonom zon (BAZ), belönade med Hearts och Leaves och loggade i Love Ledger enligt Work in Liberation-ramverket.

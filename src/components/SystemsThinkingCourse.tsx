@@ -182,13 +182,14 @@ const SystemsThinkingCourse = () => {
             <h4 className="font-semibold mb-2">Exempel på hävstångspunkter:</h4>
             <div className="grid md:grid-cols-2 gap-4">
               <div className="bg-white p-3 rounded">
-                <p className="font-medium">AUBI (Adaptiv Universell Basinkomst)</p>
+                <p className="font-medium">AUBI – tänkbara hävstångspunkter</p>
                 <ul className="text-sm list-disc list-inside">
-                  <li>Förändrar regler och incitament</li>
-                  <li>Skapar nya informationsflöden</li>
-                  <li>Möjliggör självorganisering</li>
-                  <li>Kan ändra systemets mål från BNP-tillväxt till välbefinnande</li>
+                  <li>Kan ändra regler och incitament</li>
+                  <li>Kan förändra informationsflöden</li>
+                  <li>Kan ge mer utrymme för självorganisering</li>
+                  <li>Kan bidra till att välbefinnande får större vikt än produktion</li>
                 </ul>
+                <p className="text-sm mt-2">Illustration av möjliga mekanismer, inte observerade resultat.</p>
               </div>
               <div className="bg-white p-3 rounded">
                 <p className="font-medium">Lokal matproduktion</p>

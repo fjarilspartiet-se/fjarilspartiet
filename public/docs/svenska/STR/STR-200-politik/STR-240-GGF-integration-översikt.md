@@ -14,6 +14,9 @@ relaterade-dokument:
   - FALLSTUDIE-GGF-001 # Community Work Teams i praktiken
 ---
 
+> **Redaktionell läsanvisning (MR-7C, 2026-12-09):** Historiskt integrationsförslag, inte aktuell policy. Äldre FAQ och kalkylpåståenden om AUBI, Hearts/Leaves och GGF ska inte återanvändas som faktiska resultat. Se STR-245, STR-246 och STR-252.
+
+
 > **Redaktionell läsanvisning (H8-D, 2026-12-01):** Texten dokumenterar en tidigare idé om svensk GGF-implementering. Fjärilspartiet är ett självständigt initiativ, inte en nationell gren med uppdrag att genomföra GGF. Ramverken kan inspirera och prövas ömsesidigt, inte överföras automatiskt. Tidslinjer, piloter och resultat i denna text är äldre förslag och scenarier, inte pågående verksamhet. Se STR-011 och STR-213.
 
 
@@ -451,6 +454,8 @@ Individ: AUBI + CWT
 ### 8. Riskhantering och svar på kritik
 
 #### 8.1 Vanliga invändningar
+
+> **Historisk FAQ – ej aktuell kommunikationsmall.** De följande svaren är äldre antaganden, inte belagda kostnads- eller inflationseffekter. Använd i stället STR-245, STR-246 och STR-252.
 
 **"Det är för radikalt/utopiskt"**
 *Svar:* GGF implementeras redan i olika former globalt. AUBI-experiment pågår i flera länder. BAZ-liknande strukturer finns för urfolk världen över. Vi anpassar beprövade koncept till Sverige.

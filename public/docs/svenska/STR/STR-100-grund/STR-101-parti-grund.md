@@ -2,11 +2,11 @@
 ---
 dokumentid: STR-101
 titel: Förslag till gemensam grund – inför Fjärilspartiets möjliga grundande
-version: 3.1
-senast-uppdaterad: 2026-12-01
+version: 3.2
+senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Initiativets grundare
-status: Utkast för diskussion – H8-C, precisering H8-F, ej antagen partipolitik
+status: Utkast för diskussion – MR-7C, ej antagen politik
 relaterade-dokument:
   - STR-001 # Långsiktig vision
   - STR-103 # Etik för jämvikt och sammanlänkning
@@ -20,6 +20,7 @@ relaterade-dokument:
   - STR-245 # Grundtrygghet – öppet policyunderlag
   - STR-250 # Demokrati – öppet policyunderlag
   - STR-011 # Internationell vision
+  - STR-252
 ---
 
 # Ett samhälle som både fungerar och är värt att leva i
@@ -67,6 +68,8 @@ Institutioner behöver kunna upptäcka problem, förstå dem, fatta legitima bes
 ### En möjliggörande ekonomi
 
 Ekonomin ska stödja liv och gemensamma behov. Marknader, offentlig verksamhet, kooperativ, allmänningar och frivilliga gemenskaper kan alla fylla viktiga funktioner. En tillräcklig ekonomisk grundtrygghet och tillgång till grundläggande tjänster är centrala riktningar; AUBI är en möjlig väg, inte en fastslagen modell. Extra stöd efter behov och ersättning för samhällsinsatser behöver kunna utformas utan att göra den grundläggande tryggheten beroende av prestation. Arbete, vård av närstående och skapande kan vara meningsfulla, men ingen ska reduceras till sin ekonomiska funktion.
+
+Vi vill skilja finansiella hinder som kan omprövas demokratiskt från verklig knapphet och ekologiska gränser. Ekonomiska spelregler behöver tjäna människors och gemensamma verksamheters handlingsförmåga, med ansvar för konsekvenserna. Se STR-246 och STR-252.
 
 När förebyggande insatser löser problem vid roten kan pengar, tid och kompetens frigöras. Bättre livsvillkor kan då skapa bättre förutsättningar för ytterligare förbättringar. Det är en möjlighet, inte en garanterad finansiering: omställning kräver resurser och effekter kan dröja, utebli eller flytta kostnader. Frigjord kapacitet får också användas till närvaro, vila och minskad ekologisk belastning.
 

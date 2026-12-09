@@ -18,6 +18,7 @@ const staticPages = [
   { id: 'bli-medlem', priority: 0.8, changeFreq: 'monthly' },
   { id: 'dokument', priority: 0.8, changeFreq: 'weekly' },
   { id: 'resurser', priority: 0.7, changeFreq: 'monthly' },
+  { id: 'monetar-reform-forskning', priority: 0.6, changeFreq: 'monthly' },
   { id: 'kontakt', priority: 0.7, changeFreq: 'monthly' },
 ];
 

@@ -8,7 +8,7 @@ export default function ExplorePage() {
       <TopicCard title="Samhällets samband" href="/helhet" linkLabel="Utforska systemtänkandet"><p>Problemens rötter, återkoppling, möjliga positiva kedjeeffekter och målkonflikter.</p></TopicCard>
       <TopicCard title="Det öppna idébiblioteket" href="/dokument" linkLabel="Hitta en text"><p>Flera års idéarbete, från filosofiska visioner till politiska förslag, med vägledda läsingångar och dokumentstatus.</p></TopicCard>
       <TopicCard title="Bloggen" href="/blogg" linkLabel="Läs essäer och reflektioner"><p>Fjärilsmetaforen, självkritik, upptäckter och initiativets faktiska utveckling.</p></TopicCard>
-      <TopicCard title="Fördjupade reformförslag" href="/forslag" linkLabel="Jämför möjliga reformer"><p>Sju fördjupningar med möjliga vägar, förutsättningar, risker och öppna frågor.</p></TopicCard>
+      <TopicCard title="Fördjupade reformförslag" href="/forslag" linkLabel="Jämför möjliga reformer"><p>Åtta fördjupningar med möjliga vägar, förutsättningar, risker och öppna frågor.</p></TopicCard>
       <TopicCard title="Resurser och verktyg" href="/resurser" linkLabel="Se resurserna"><p>Digitala projekt och annat material. Fristående verktyg behöver inte vara del av en partiorganisation.</p></TopicCard>
       <TopicCard title="Ett möjligt grundande" href="/bli-medlem" linkLabel="Läs om fröstadiet"><p>En öppen ingång till samtal, frivilligt engagemang och gemensamt ägarskap.</p></TopicCard>
     </div></Section>

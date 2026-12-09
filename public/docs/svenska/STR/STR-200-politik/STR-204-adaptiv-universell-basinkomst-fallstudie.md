@@ -17,6 +17,9 @@ relaterade-dokument:
   - TAK-103 # Finansiellt ramverk
 ---
 
+> **Redaktionell läsanvisning (MR-7C, 2026-12-09):** Historiskt illustrativt material. Dessa fall är inte observationer av genomförd AUBI. Inga belopp, effekter eller finansieringsanspråk får användas som aktuellt reformunderlag. Läs STR-245, STR-246 och STR-252.
+
+
 > **Redaktionell läsanvisning (2026-12-01, H8-E1):** Äldre fallillustrationer. Enskilda exempel kan vara inspirerade av verkliga erfarenheter, men utfallen, stödnivåerna och systemeffekterna är hypotetiska och inte verifierade pilotresultat. Läs STR-203 och STR-245 för den reviderade modellen; personliga beskrivningar bör inte återanvändas utan berördas samtycke.
 
 

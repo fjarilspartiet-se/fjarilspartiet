@@ -28,7 +28,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-201 – Adaptivt skatteramverk (historiskt)
 - STR-202 – Svenskt adaptivt skatteramverk (historiskt)
 - STR-203 – Adaptiv universell basinkomst (AUBI) – en möjlig reformmodell (utkast)
-- STR-204 – AUBI fallstudie
+- STR-204 – AUBI fallstudie (historiskt)
 - STR-205 – Frivilligt stöd för trygghet och egna livsvägar (utkast)
 - STR-206 – Frihet, trygghet och mänsklig blomstring (utkast)
 - STR-207 – Existentiell öppenhet och religiös, andlig och metafysisk mångfald (utkast)
@@ -54,7 +54,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-227 – Ramverk för utvecklingspsykologi och samhällsförbättring
 - STR-228 – Utvecklingsramverk och systemförståelse
 - STR-229 – Fria medier, kunskap och en öppen informationsmiljö (utkast)
-- STR-230 – AUBI - Värdeskapande i praktiken
+- STR-230 – AUBI - Värdeskapande i praktiken (historiskt)
 - STR-231 – Arbete, tid och livsvägsmångfald (utkast)
 - STR-232 – Nödvändiga lagreformer för AUBI och livsstilsfrihet (historiskt)
 - STR-233 – Detaljerad analys av nyckelreformer för AUBI och livsstilsfrihet (historiskt)
@@ -64,7 +64,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-237 – Framtidskommuner – lokalt lärande och regional samverkan (utkast)
 - STR-238 – Hearts och Leaves – möjliga former för erkännande och ersättning (utkast)
 - STR-239 – Samisk medbestämmande och bioregionala autonoma zoner
-- STR-240 – GGF-integration översikt
+- STR-240 – GGF-integration översikt (historiskt)
 - STR-241 – Mänsklig värdighet och tillgång till grundläggande hjälp (utkast)
 - STR-242 – Trygghet och brottsförebyggande arbete – skydd, ansvar och förebyggande (utkast)
 - STR-243 – Hälsa, vård och omsorg – trygghet, kontinuitet och handlingsförmåga (utkast)
@@ -76,6 +76,7 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 - STR-249 – Bostäder och livsmiljö – tillgång, överkomlighet och långsiktighet (utkast)
 - STR-250 – Adaptiv demokrati- och inflytandepolitik (utkast)
 - STR-251 – Observatörsmångfald och samhällets förmåga att se sig självt (utkast)
+- STR-252 – Pengarna ska tjäna livet – monetär rådighet och ekonomiska institutioner (utkast)
 
 ### STR-300 – Internationellt
 
@@ -193,14 +194,14 @@ Dokumentens ursprungliga datum och versioner bevaras. En redaktionell klassifice
 
 ### GGF – Global Governance Frameworks (GGF)
 
-- FALLSTUDIE-GGF-001 – Gemenskapsarbetslag i praktiken - En svensk fallstudie
+- FALLSTUDIE-GGF-001 – Gemenskapsarbetslag i praktiken - En svensk fallstudie (historiskt)
 
 ## Övrigt material (other)
 
 - DOKUMENTHIERARKI – Dokumenthierarki för Fjärilspartiet
 - FJ-RILSPARTIET-INTRO – Introduktion till Fjärilspartiet (historiskt)
 - INTRODUKTION-AV-CHATGPT – Introduktion till Fjärilspartiet (ChatGPT) (historiskt)
-- MOTIVERING-TILL-AUBI – Motivering till AUBI
+- MOTIVERING-TILL-AUBI – Motivering till AUBI (historiskt)
 - PERSONLIGA-MANIFEST-MALL – Mall för personligt manifest
 - V-LKOMSTMEDDELANDE – Välkomstmeddelande (äldre medlemsmaterial) (historiskt)
 

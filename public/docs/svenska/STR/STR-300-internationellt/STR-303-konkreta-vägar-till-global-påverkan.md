@@ -2,9 +2,9 @@
 ---
 dokumentid: STR-303
 titel: Rådighet och möjliga vägar till global samverkan
-version: 2.1
-status: Utkast för diskussion – samlad konsolidering H8-E6
-senast-uppdaterad: 2026-12-01
+version: 2.2
+status: Utkast för diskussion – MR-7C, ej antagen politik
+senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Grundare
 ersätter: 2.0
@@ -18,6 +18,7 @@ relaterade-dokument:
   - STR-213
   - STR-110
   - STR-251
+  - STR-252
 ---
 
 # Rådighet och möjliga vägar till global samverkan
@@ -35,6 +36,8 @@ Konkretion utan rådighet är inte en plan. Version 2.0 korrigerade den äldre v
 | Internationella åtaganden | Avtal, gemensam finansiering och ansvar för gränsöverskridande funktioner | Att andra aktörer accepterar åtaganden eller att verkställighet är löst |
 
 Detta är en karta över beroenden, inte en expansionsstege. Kunskapsutbyte kan ske internationellt utan politiskt mandat; genomförande av ett bindande åtagande är en annan sak. Ett initiativ med en aktiv grundare har rådighet över sitt eget arbete, inte över offentliga beslut. Möjligt grundande eller val är öppna frågor.
+
+Monetär reform illustrerar skillnaden mellan nivåerna. Sverige kan undersöka förändringar av nationell ekonomisk politik inom dagens EU-rätt. Vissa andra förändringar kräver sekundärrättslig samordning inom fördragen; en ny rätt till direkt offentlig penningfinansiering enligt MR:s alternativ kräver ny rättsgrund även på EU-nivå. Fördjupningen STR-252 skiljer dessa reformvägar åt utan att förutsätta att något avtal eller ny behörighet redan finns.
 
 ## 2. Förslag till samtals- och undersökningsområden
 

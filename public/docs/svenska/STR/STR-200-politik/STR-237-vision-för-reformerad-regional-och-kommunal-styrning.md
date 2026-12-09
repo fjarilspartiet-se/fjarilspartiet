@@ -2,9 +2,9 @@
 ---
 dokumentid: STR-237
 titel: Framtidskommuner – lokalt lärande och regional samverkan
-version: 2.0
-status: Utkast för diskussion – omarbetning efter helhetsgranskning
-senast-uppdaterad: 2026-12-01
+version: 2.1
+status: Utkast för diskussion – MR-7C, ej antagen politik
+senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Grundare
 relaterade-dokument:
@@ -16,6 +16,7 @@ relaterade-dokument:
   - STR-236
   - STR-239
   - TAK-501
+  - STR-252
 ---
 
 # Framtidskommuner – lokalt lärande och regional samverkan
@@ -45,6 +46,8 @@ En eventuell begränsad prövning behöver en behörig ägare, finansiering, sam
 När beslut påverkar andra kommuner, regioner eller naturmiljöer ska konsekvenserna bäras och berörda få legitim möjlighet till inflytande. Pröva frivillig samverkan, gemensamma standarder, finansieringslösningar och kapacitetsbyggande innan ansvar flyttas. Om det inte räcker behövs en avgränsad gemensam åtgärd med legitim behörighet och möjlighet till prövning. STR-218 beskriver bedömningen. Lokal frihet gäller inte rätten att övervältra skada på andra eller åsidosätta individers grundläggande rättigheter.
 
 Bioregionalt arbete kan börja med vatten, ekosystem, livsmedelsberedskap eller gemensam resursförvaltning utan att administrativa gränser ritas om. Ekologiska och demokratiska gränser behöver inte sammanfalla. Samiska rättigheter och självbestämmande har en egen grund; de får inte bli beroende av att en föreslagen BAZ-modell införs. STR-236 och STR-239 är tidigare idéunderlag, inte beslut om territorier.
+
+Lokalt självstyre behöver också ekonomisk rådighet. Undersök förutsägbar kommunal grundfinansiering i samspel med hela utjämningssystemet. Exakt utfyllnad till behovsnivå kan minska nyttan av en växande skattebas; partiell avräkning kan lämna krympande kommuner under behovsnivån. Utvärdera likvärdig service, marginalintäkter, rättelse och faktisk likviditet. KGF är en kandidat, inte en garanterad ny bidragsnivå (STR-246, STR-252).
 
 ## 4. Vad en första kontakt skulle behöva innebära
 

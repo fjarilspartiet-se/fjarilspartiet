@@ -4,7 +4,7 @@ import Logo from '../components/Logo';
 const directions = [
   { title: 'Ett gott liv', text: 'Frihet att forma sitt eget liv. Trygghet när vi behöver hjälp. Rum för kärlek, lek, mening och gemenskap.', href: '/vision#livet' },
   { title: 'Ett fungerande samhälle', text: 'Institutioner som lyssnar, tar ansvar, kan handla och lär av konsekvenserna. Demokrati som ger verkligt inflytande.', href: '/vision#samhallet' },
-  { title: 'En möjliggörande ekonomi', text: 'En trygg grund att stå på, verkligt handlingsutrymme och resurser som räcker till det vi behöver. Tid att leva, inte bara producera.', href: '/vision#ekonomin' },
+  { title: 'En möjliggörande ekonomi', text: 'Pengarna ska tjäna livet. En trygg grund, verklig frihet och resurser som räcker till det vi behöver. Tid att leva, inte bara producera.', href: '/vision#ekonomin' },
   { title: 'En levande värld', text: 'Omsorg om människor, djur, natur och kommande generationer. Ett samhälle som vårdar den värld det självt är en del av.', href: '/vision#varlden' },
 ];
 
