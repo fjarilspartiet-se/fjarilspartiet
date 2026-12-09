@@ -2,11 +2,11 @@
 ---
 dokumentid: STR-101
 titel: Förslag till gemensam grund – inför Fjärilspartiets möjliga grundande
-version: 3.2
+version: 3.3
 senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Initiativets grundare
-status: Utkast för diskussion – MR-7C, ej antagen politik
+status: Utkast för diskussion – MR-7R, föreslagen riktning, ej antagen politik
 relaterade-dokument:
   - STR-001 # Långsiktig vision
   - STR-103 # Etik för jämvikt och sammanlänkning
@@ -69,7 +69,7 @@ Institutioner behöver kunna upptäcka problem, förstå dem, fatta legitima bes
 
 Ekonomin ska stödja liv och gemensamma behov. Marknader, offentlig verksamhet, kooperativ, allmänningar och frivilliga gemenskaper kan alla fylla viktiga funktioner. En tillräcklig ekonomisk grundtrygghet och tillgång till grundläggande tjänster är centrala riktningar; AUBI är en möjlig väg, inte en fastslagen modell. Extra stöd efter behov och ersättning för samhällsinsatser behöver kunna utformas utan att göra den grundläggande tryggheten beroende av prestation. Arbete, vård av närstående och skapande kan vara meningsfulla, men ingen ska reduceras till sin ekonomiska funktion.
 
-Vi vill skilja finansiella hinder som kan omprövas demokratiskt från verklig knapphet och ekologiska gränser. Ekonomiska spelregler behöver tjäna människors och gemensamma verksamheters handlingsförmåga, med ansvar för konsekvenserna. Se STR-246 och STR-252.
+Vi vill förändra den monetära ordningen så att pengar tjänar livet, inte tvärtom. Vårt föreslagna långsiktiga mål är en realekonomisk och ekologisk budgetordning i stället för överordnad saldostyrning, och en rättsligt reglerad möjlighet till direkt offentlig penningfinansiering. Finansiella hinder som kan förändras måste skiljas från verklig knapphet, bindande rättigheter och ekologiska gränser. Instrument, risker och vägen dit behöver prövas. Se STR-246 och STR-252.
 
 När förebyggande insatser löser problem vid roten kan pengar, tid och kompetens frigöras. Bättre livsvillkor kan då skapa bättre förutsättningar för ytterligare förbättringar. Det är en möjlighet, inte en garanterad finansiering: omställning kräver resurser och effekter kan dröja, utebli eller flytta kostnader. Frigjord kapacitet får också användas till närvaro, vila och minskad ekologisk belastning.
 
@@ -79,11 +79,11 @@ Ekonomin är inbäddad i samhället, som är inbäddat i biosfären. Klimatansva
 
 ## 4. Hur förändring kan ske
 
-Systemisk pragmatism innebär att förena tydliga värderingar med öppenhet om hur de bäst kan förverkligas. Målen behöver legitimitet; påståenden om vilka åtgärder som fungerar behöver kunskap; beslut behöver genomförandekapacitet och ansvar. Inget av detta kan ersätta de andra.
+Systemisk pragmatism innebär att förena tydliga värderingar med öppenhet om hur de bäst kan förverkligas. Vi vill integrera och gå bortom den traditionella ideologiska dragkampen: ta tillvara olika perspektivs legitima insikter, förändra de strukturer som reproducerar problem och hantera verkliga målkonflikter utan att låtsas att de försvinner. Systemtänkande och Spiral Dynamics har inspirerat ansatsen; det innebär inte en vetenskapligt fastställd hierarki över människor eller ett villkor för inflytande. Målen behöver legitimitet; påståenden om vilka åtgärder som fungerar behöver kunskap; beslut behöver genomförandekapacitet och ansvar. Inget av detta kan ersätta de andra.
 
 Börja med att förstå problemet och vad som redan fungerar. Pröva alternativa förklaringar. Undersök vilka som bär kostnader och risker, vem som får bestämma och vilken förändring som faktiskt behövs. Välj den minst ingripande tillräckliga lösningen, inte automatiskt den mest lokala eller den mest centraliserade.
 
-Ansvar bör ligga så nära berörda människor som är ändamålsenligt, med resurser och mandat att agera. Samordning behövs när konsekvenser eller förutsättningar går över lokala gränser. Även regionala, nationella och internationella beslut behöver demokratiskt mandat och rättighetsskydd. Lokal kapacitet kan byggas upp i stället för att centralisering alltid tas för given.
+Vi vill omfördela verklig makt, inte enbart införa nya former för delaktighet. Fraktal styrning betyder att funktionell subsidiaritet tillämpas på varje nivå: ansvar bör ligga så nära berörda människor som är ändamålsenligt, med resurser och mandat att agera. Gemensamma befogenheter ska vara avgränsade och möjliga att ompröva och återföra. Samordning behövs när konsekvenser eller förutsättningar går över lokala gränser. Även regionala, nationella och internationella beslut behöver demokratiskt mandat och rättighetsskydd. Lokal kapacitet kan byggas upp i stället för att centralisering alltid tas för given.
 
 Försök i liten skala, tydliga hypoteser och öppen uppföljning kan bidra till lärande där det är lämpligt. Framtidskommuner och den adaptiva styrningsmodellen (ASM) är idéer för detta. Men vissa frågor kan inte besvaras genom kommunala piloter; vid brådska eller allvarliga risker behövs andra former av ansvarstagande. Mätning ska tjäna förståelsen, inte ersätta omdöme. Rättigheter och grundläggande trygghet får inte göras till försök som utan övergångsskydd kan dras undan från människor.
 

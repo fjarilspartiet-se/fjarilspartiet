@@ -3,8 +3,8 @@ import Logo from '../components/Logo';
 
 const directions = [
   { title: 'Ett gott liv', text: 'Frihet att forma sitt eget liv. Trygghet när vi behöver hjälp. Rum för kärlek, lek, mening och gemenskap.', href: '/vision#livet' },
-  { title: 'Ett fungerande samhälle', text: 'Institutioner som lyssnar, tar ansvar, kan handla och lär av konsekvenserna. Demokrati som ger verkligt inflytande.', href: '/vision#samhallet' },
-  { title: 'En möjliggörande ekonomi', text: 'Pengarna ska tjäna livet. En trygg grund, verklig frihet och resurser som räcker till det vi behöver. Tid att leva, inte bara producera.', href: '/vision#ekonomin' },
+  { title: 'Ett fungerande samhälle', text: 'Demokrati med verklig makt över beslut och resurser. Ansvar nära människor, gemensam samordning när den behövs.', href: '/vision#samhallet' },
+  { title: 'En möjliggörande ekonomi', text: 'Pengarna ska tjäna livet. Vi vill förändra penningordningen och låta verkliga resurser, mänskliga behov och ekologiska gränser vägleda ekonomin.', href: '/vision#ekonomin' },
   { title: 'En levande värld', text: 'Omsorg om människor, djur, natur och kommande generationer. Ett samhälle som vårdar den värld det självt är en del av.', href: '/vision#varlden' },
 ];
 
@@ -24,8 +24,8 @@ export default function Home() {
         <div>
           <p className="fp-kicker">Fjärilspartiet · Ett frö till ett politiskt parti</p>
           <h1>Ett samhälle som både fungerar <em>och är värt att leva i.</em></h1>
-          <p className="fp-lead">Vad skulle hända om vi tog lika stort ansvar för livets möjligheter som för samhällets problem?</p>
-          <p>Här finns idéer om frihet, omsorg, trygghet och ett samhälle som kan lära och förändras. De har hittills utvecklats av en grundare, med bland annat AI-stöd. Fjärilspartiet är ännu inte ett registrerat parti.</p>
+          <p className="fp-lead">Vi vill förändra samhällets spelregler, inte bara spela bättre inom dem.</p>
+          <p>Vår föreslagna riktning är att angripa problemen vid deras rötter, integrera insikter bortom höger och vänster och förena frihet, omsorg och verklig rådighet. Idéerna har hittills utvecklats av en grundare, med bland annat AI-stöd. Fjärilspartiet är ännu inte ett registrerat parti.</p>
           <div className="fp-actions"><Action href="/vision">Utforska visionen</Action><Action href="/det-har-star-vi-for" secondary>Se de politiska idéerna</Action></div>
         </div>
         <div className="fp-hero-art" aria-hidden="true"><div className="fp-orbit fp-orbit-one"/><div className="fp-orbit fp-orbit-two"/><Logo className="fp-hero-butterfly"/><span>Hjälper Sverige att blomstra.</span></div>
@@ -35,8 +35,17 @@ export default function Home() {
       <p className="fp-section-lead">Ingen av dem är hela svaret. Tillsammans uttrycker de vad idéerna försöker möjliggöra.</p>
       <div className="fp-grid fp-grid-four">{directions.map((d, i) => <TopicCard key={d.title} title={d.title} href={d.href} number={`0${i + 1}`} linkLabel="Fördjupa"><p>{d.text}</p></TopicCard>)}</div>
     </Section>
+    <Section title="Tre förändringar av spelreglerna" tone="green">
+      <p className="fp-section-lead">Det här är föreslagna politiska mål, inte ett antaget partiprogram eller en färdig finansieringsplan.</p>
+      <div className="fp-grid fp-grid-three">
+        <TopicCard title="En annan penningordning" href="/vision#ekonomin"><p>Vi vill att en realekonomisk och ekologisk budgetordning på sikt ska ersätta överordnad saldostyrning, och att direkt offentlig penningfinansiering ska bli ett ordinarie tillgängligt demokratiskt instrument under rättsliga och ekonomiska skydd.</p></TopicCard>
+        <TopicCard title="Grundtrygghet utan prestationskrav" href="/det-har-star-vi-for#grundtrygghet"><p>Vi vill skilja rätten till en värdig existens från kravet att sälja sitt arbete. Hur tryggheten bäst utformas är en öppen reformfråga.</p></TopicCard>
+        <TopicCard title="Fraktal maktdelning" href="/vision#samhallet"><p>Vi vill att beslutanderätt och resurser följs åt på varje nivå. Gemensam makt ska användas där den behövs, med rättighetsskydd och möjlighet att återföra befogenheter.</p></TopicCard>
+      </div>
+      <TextLink href="/det-har-star-vi-for">Politiska mål och öppna konstruktionsfrågor</TextLink>
+    </Section>
     <Section title="Frågor värda att ställa" tone="warm">
-      <p className="fp-section-lead">Det här är öppna frågor om hur samhället fungerar, inte en färdig diagnos av svensk politik. Svaren kan se olika ut beroende på situationen.</p>
+      <p className="fp-section-lead">Systemtänkande är en bärande del av vår ansats: att upptäcka återkopplingar, rotorsaker, makt och samband mellan politikområden. Frågorna hjälper oss att pröva diagnoser och reformer i stället för att ta dem för givna.</p>
       <div className="fp-question-grid">{questions.map(([question, answer]) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}</div>
       <TextLink href="/helhet">Utforska samhällets samband och förmåga att förändras</TextLink>
     </Section>

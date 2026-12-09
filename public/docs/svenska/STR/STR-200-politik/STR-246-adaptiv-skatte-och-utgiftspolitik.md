@@ -2,8 +2,8 @@
 ---
 dokumentid: STR-246
 titel: En möjliggörande ekonomi – resurser, skatter och gemensamma åtaganden
-version: 0.3
-status: Utkast för diskussion – MR-7C, ej antagen politik
+version: 0.4
+status: Utkast för diskussion – MR-7R, föreslagen riktning, ej antagen politik
 senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Grundare
@@ -47,12 +47,12 @@ Ett budgetmässigt balanserat förslag kan ändå skapa brist och fördelningspr
 
 MMT (Modern Monetary Theory) hjälper oss att skilja monetära begränsningar från reella. Sverige har en egen valuta, men statens och Riksbankens befogenheter är olika. Tekniskt möjlig penningutgivning är inte ett anslag, ett behörigt finansieringsbeslut, tillgänglig likviditet, en slutligt genomförd betalning eller en faktisk leverans. Hushåll och kommuner har andra finansiella villkor än staten. Dagens regler om skatter, anslag, upplåning och betalningar består tills de ändras på behörigt sätt. Egen valuta ger inte obegränsad tillgång till utländsk valuta, importerade varor eller reala resurser.
 
-Vi vill undersöka hur demokratiskt beslutade och reellt genomförbara insatser kan hindras mindre av onödigt restriktiva ekonomiska spelregler. Två reformpaket kan utvecklas självständigt:
+Vi vill förändra de ekonomiska spelregler som i onödan hindrar demokratiskt beslutade och reellt genomförbara insatser. Vårt långsiktiga reformmål är att göra direkt offentlig penningfinansiering till ett legitimt, ordinarie tillgängligt instrument och att ersätta överordnad finansiell saldostyrning med funktionell realekonomisk och ekologisk styrning. Det innebär inte obegränsad finansiering eller att finansiell redovisning, skuld, ränta och likviditet upphör att ha betydelse. Två reformpaket kan utvecklas självständigt:
 
 - **Paket I:** trygghet, realekonomiska budgetunderlag, bättre finansieringsberedskap, kreditpluralism och kommunal rådighet inom dagens monetära ordning. B+ (förbättrad befintlig finansieringsordning) är en fullvärdig arbetsreferens. Varje åtgärd måste rättsprövas.
 - **Paket II:** undersök utvidgad rätt till direkt offentlig penningfinansiering som reservinstrument (C-R) eller ordinarie tillgängligt instrument (C-O). Detta förutsätter erforderliga svenska och europeiska rättsändringar. Inget av instrumenten har visats vara nödvändigt eller generellt överlägset B+.
 
-Den föreslagna arbetsriktningen är bred demokratisk rådighet, inte ett redan avgjort val av instrument. Att uttryckligen verka för en framtida rätt till direkt penningfinansiering är också ett öppet politiskt vägval. Vi behöver inte invänta Paket II för att arbeta med Paket I. Fördjupningen STR-252 redovisar alternativen, riskerna och det kvarstående kunskapsbehovet.
+Denna revisionskandidat återtar MR-0:s uttryckliga reformmål om en framtida rätt till direkt penningfinansiering. Bred demokratisk rådighet är det djupare ändamålet. MR-0 föreslog ett ordinarie tillgängligt verktyg; reservinstrumentet är en möjlig etapp eller alternativ slutordning. Denna inriktning pekar mot C-O som långsiktigt mål, inte ett beslut om dess tekniska utformning. C-R eller B+ kan bli slutalternativ om den politiska riktningen omprövas. Varken målet eller instrumentvalet är demokratiskt antagen politik. Vi behöver inte invänta Paket II för att arbeta med Paket I. Fördjupningen STR-252 redovisar alternativen, riskerna och det kvarstående kunskapsbehovet.
 
 ## Resursfrigörelse och regenerativ ekonomi
 
@@ -75,7 +75,7 @@ Illustration: en åtgärd kostar 10 enheter och uppskattas undvika framtida kost
 
 Skatter kan bidra till finansiering, fördelning, stabilisering och att kostnader som annars övervältras på andra beaktas. En rättvis och fungerande beskattning behöver förutsägbara regler, begriplighet, möjlighet till rättelse och rimliga kontrollkostnader. Undersök vilka som i praktiken bär skatten, inte enbart vem som formellt betalar den.
 
-Skatter fyller en finansieringsfunktion inom dagens ordning och kan påverka efterfrågan och resursanvändning. Men de kan inte förutsättas snabbt lösa alla inflationsproblem. Beslutslagg, prisövervältring och fördelning behöver bedömas; vid en utbuds- eller importchock kan andra verktyg vara mer lämpliga.
+Vi vill omorientera beskattningen så att dess främsta uppgifter i en reformerad monetär ordning blir stabilisering, fördelning av resurser och ekonomisk makt, värnande av valutasystemet och minskad skadlig resursanvändning. En miljöskatt får lyckas genom att skattebasen krymper. Detta är ett mål för en förändrad ordning, inte ett påstående om att skatter saknar finansieringsfunktion i dag. Skatter fyller en finansieringsfunktion inom dagens ordning och kan påverka efterfrågan och resursanvändning. Men de kan inte förutsättas snabbt lösa alla inflationsproblem. Beslutslagg, prisövervältring och fördelning behöver bedömas; vid en utbuds- eller importchock kan andra verktyg vara mer lämpliga.
 
 | Idéspår | Frågor att pröva |
 |---|---|

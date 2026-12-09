@@ -2,8 +2,8 @@
 ---
 dokumentid: STR-237
 titel: Framtidskommuner – lokalt lärande och regional samverkan
-version: 2.1
-status: Utkast för diskussion – MR-7C, ej antagen politik
+version: 2.2
+status: Utkast för diskussion – MR-7R, föreslagen riktning, ej antagen politik
 senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Grundare
@@ -47,7 +47,7 @@ När beslut påverkar andra kommuner, regioner eller naturmiljöer ska konsekven
 
 Bioregionalt arbete kan börja med vatten, ekosystem, livsmedelsberedskap eller gemensam resursförvaltning utan att administrativa gränser ritas om. Ekologiska och demokratiska gränser behöver inte sammanfalla. Samiska rättigheter och självbestämmande har en egen grund; de får inte bli beroende av att en föreslagen BAZ-modell införs. STR-236 och STR-239 är tidigare idéunderlag, inte beslut om territorier.
 
-Lokalt självstyre behöver också ekonomisk rådighet. Undersök förutsägbar kommunal grundfinansiering i samspel med hela utjämningssystemet. Exakt utfyllnad till behovsnivå kan minska nyttan av en växande skattebas; partiell avräkning kan lämna krympande kommuner under behovsnivån. Utvärdera likvärdig service, marginalintäkter, rättelse och faktisk likviditet. KGF är en kandidat, inte en garanterad ny bidragsnivå (STR-246, STR-252).
+Vi vill att lokalt självstyre ska innebära verklig rådighet över både beslut och resurser, inte enbart ansvar för uppgifter som andra nivåer definierar och finansierar. Lokalt självstyre behöver också ekonomisk rådighet. Undersök förutsägbar kommunal grundfinansiering i samspel med hela utjämningssystemet. Exakt utfyllnad till behovsnivå kan minska nyttan av en växande skattebas; partiell avräkning kan lämna krympande kommuner under behovsnivån. Utvärdera likvärdig service, marginalintäkter, rättelse och faktisk likviditet. KGF är en kandidat, inte en garanterad ny bidragsnivå (STR-246, STR-252).
 
 ## 4. Vad en första kontakt skulle behöva innebära
 

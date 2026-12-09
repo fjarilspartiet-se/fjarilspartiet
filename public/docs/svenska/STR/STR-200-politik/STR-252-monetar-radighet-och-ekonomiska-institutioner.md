@@ -2,8 +2,8 @@
 ---
 dokumentid: STR-252
 titel: Pengarna ska tjäna livet – monetär rådighet och ekonomiska institutioner
-version: 0.1
-status: Utkast för diskussion – MR-7C, öppna reformalternativ, ej antagen politik
+version: 0.2
+status: Utkast för diskussion – MR-7R, föreslagen riktning, ej antagen politik
 senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Grundare
@@ -28,7 +28,7 @@ Tänk att det finns människor som behöver en bostad, människor som vill bygga
 
 Om resurserna saknas måste vi hushålla, prioritera eller utveckla kapaciteten. Om hindret är institutionellt behöver vi kunna pröva institutionen. Att skilja dessa situationer åt är en viktig del av ekonomisk frihet. Pengar är ett samhälleligt verktyg, inte ett mått på allt som har värde.
 
-Detta är en fördjupning till STR-246, inte ett konkurrerande policyankare eller en färdig lagstiftningsutredning. Den bygger på Fjärilspartiets MR-undersökning (MR-0–MR-6E6c) och syntesen MR-7A. Undersökningen har gett upphov till flera reformalternativ men också motexempel och öppna frågor. Inga av alternativen nedan är antagen partipolitik. Den föreslagna arbetsriktningen är bred demokratisk rådighet, med direkt penningfinansiering som en seriös långsiktig kandidat. Den ursprungliga visionen om att uttryckligen verka för en sådan rätt är fortfarande ett legitimt politiskt alternativ.
+Detta är en fördjupning till STR-246, inte ett konkurrerande policyankare eller en färdig lagstiftningsutredning. Den bygger på Fjärilspartiets MR-undersökning (MR-0–MR-6E6c) och syntesen MR-7A. Undersökningen har gett upphov till flera reformalternativ men också motexempel och öppna frågor. Inga av alternativen nedan är antagen partipolitik. Den föreslagna politiska riktningen i denna version återtar MR-0:s mål: Sverige ska kunna använda direkt offentlig penningfinansiering för demokratiskt beslutade ändamål, inom rättsliga och ekonomiska skydd. MR-0 avsåg ett ordinarie tillgängligt verktyg, inte endast nödlägen. Reservinstrumentet och den förbättrade befintliga ordningen ska jämföras på egna meriter. Målet pekar mot C-O, men är inte ett beslut om dess tekniska utformning eller en slutsats om ekonomisk överlägsenhet. En annan slutordning förutsätter ett nytt politiskt vägval.
 
 ## 1. Pengar, befogenhet och faktisk leverans
 
@@ -52,7 +52,7 @@ Skatteintäkter, anslag, upplåning och kassahållning har betydelse i dagens sv
 
 **Paket I – realekonomisk och demokratisk reform inom dagens monetära ordning.** Utveckla en sammanhållen real resursbudget, grundtrygghet, kommunal finansiering, finansieringsberedskap och granskning. Pröva förbättringar i upplåning och kassahantering (B+), utan att anta att finansiering alltid finns till ett visst pris. Varje konkret åtgärd måste prövas mot gällande nationell rätt och EU-rätt. Paketet förutsätter inte en framtida rätt till direkt penningfinansiering.
 
-**Paket II – utvidgad monetär rådighet.** Undersök möjligheten att demokratiskt besluta om ytterligare finansieringsinstrument, efter erforderliga grundlags-, fördrags- och lagändringar. Två modeller för direkt offentlig penningfinansiering kvarstår:
+**Paket II – utvidgad monetär rådighet.** Verka för att skapa den rättsliga möjligheten till direkt offentlig penningfinansiering inom demokratiskt beslutade ramar, efter erforderliga grundlags-, fördrags- och lagändringar. Två modeller för direkt offentlig penningfinansiering kvarstår:
 
 | Alternativ | Tänkbar funktion | Fråga som måste lösas |
 |---|---|---|
@@ -65,6 +65,8 @@ B+ hör till Paket I; C-R och C-O till Paket II. C-R behöver inte vara en över
 EUF-fördragets artikel 123 förbjuder som huvudregel centralbankskrediter till offentliga organ och direkta köp av deras skuldinstrument. Sveriges egen valuta upphäver inte detta förbud. Paket II förutsätter därför ny rättsgrund; ett svenskt politiskt beslut är inte tillräckligt. EU:s sekundärrätt kan utvecklas där fördragen medger det. En fördragsreform skulle kunna prövas i en nationellt orienterad variant (EU-A) eller i en variant som också undersöker en gemensam emissionsordning för euroområdet (EU-B). Ingen av dem är färdigförhandlad eller rättsligt verifierad. Om Paket II aldrig blir möjligt har Paket I fortfarande ett eget värde.
 
 ## 3. Real resursbudget och stabilisering
+
+Det långsiktiga målet är att ersätta överordnad finansiell saldostyrning med funktionell realekonomisk och ekologisk styrning. En gemensam resursbudget som kompletterar dagens finansiella budget är ett första steg, inte slutmålet. Riksdagen ska alltjämt fatta budgetbeslut och redovisa inkomster, utgifter, skuld, ränta, likviditet och risker. Varken centralt detaljstyrd produktion eller obegränsad köpkraft följer av målet. Exakta indikatorer, regler, mandat och genomförande är öppna.
 
 Det är inte tillräckligt att varje förslag för sig ryms inom budgeten. När flera verksamheter behöver samma kompetens, mark eller material under samma period måste deras anspråk prövas tillsammans. Redovisa lager och flöden, tillgänglig kapacitet, befintlig drift, nya åtaganden, osäkra framtida tillskott och faktiskt levererade tjänster. Använd jämförbara enheter och perioder. En real resursbudget kompletterar den finansiella budgeten; den är inte ett mandat för staten att detaljplanera människors liv eller företagens alla beslut.
 
@@ -98,7 +100,7 @@ Krisberedskap bör utgå från i förväg beslutade mandat, separata skydd för 
 
 ## 7. Ekonomisk subsidiaritet
 
-Kommuner och regioner behöver både mandat och resurser för sina uppgifter. En nationell finansieringsmodell ska inte bli ett instrument för detaljstyrning av lokala val. Samtidigt behöver likvärdig grundläggande service kunna bäras även där skattebasen är svag.
+Vi vill omfördela beslutanderätt och resurser så att människor, kommuner och regioner faktiskt kan bära sina uppgifter. Fraktal styrning innebär här att funktionell subsidiaritet tillämpas återkommande på flera nivåer, med minsta tillräckliga samordning, rättighetsskydd och prövbar återföring av befogenheter. Kommuner och regioner behöver både mandat och resurser för sina uppgifter. En nationell finansieringsmodell ska inte bli ett instrument för detaljstyrning av lokala val. Samtidigt behöver likvärdig grundläggande service kunna bäras även där skattebasen är svag.
 
 Kommunal grundfinansiering (KGF) är ett undersökningsalternativ, inte en utlovad ny bidragsrätt. Full utfyllnad till ett behovsgolv kan minska den marginalintäkt en kommun får behålla när skattebasen förbättras. Partiell avräkning kan stärka incitamentet men lämna en kommun med krympande skattebas under behovsnivån. Pröva därför KGF tillsammans med hela utjämningen, inte som en isolerad formel. Inga behovsvikter, avräkningsandelar eller belopp är fastställda. Rättssäkerhet, förutsägbarhet, rättelse, återkrav och faktisk likviditet måste ingå i jämförelsen. Lokal rådighet är inte lokal obegränsad penningutgivning.
 

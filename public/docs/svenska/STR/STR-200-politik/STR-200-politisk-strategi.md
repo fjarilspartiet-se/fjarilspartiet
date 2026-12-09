@@ -2,8 +2,8 @@
 ---
 dokumentid: STR-200
 titel: Politisk helhet – från värderingar till möjliga reformer
-version: 2.1
-status: Utkast för diskussion – MR-7C, ej antagen politik
+version: 2.2
+status: Utkast för diskussion – MR-7R, föreslagen riktning, ej antagen politik
 senast-uppdaterad: 2026-12-09
 ansvarig: Björn Kenneth Holmström
 roll: Grundare
@@ -37,6 +37,10 @@ relaterade-dokument:
 Ett samhälle kan vara framgångsrikt på många sätt. Det kan vara tryggt utan att bli slutet, fritt utan att överge den som behöver hjälp, rikt utan att slösa med naturen, och föränderligt utan att ständigt göra om det som fungerar. Dessa är riktningar att diskutera, inte ett påstående om att en enda modell kan uppfylla dem alla.
 
 STR-101 föreslår en gemensam grund. Det här dokumentet sammanför de politiska idéunderlagen efter H8-E1–E5. De är framtagna av ett initiativ med en aktiv grundare och AI-stöd. De beskriver inte beslut som en partiorganisation, kommun eller stat har fattat. Ingen nationell reform, budget eller tidtabell är fastslagen här.
+
+## Politisk riktning och prövbara medel
+
+Vi vill förändra de strukturer som återskapar undvikbar otrygghet, resursförbrukning och maktkoncentration. Vår föreslagna riktning är att frigöra grundtryggheten från prestationskrav, omorientera den monetära ordningen mot verkliga behov och resurser, och förena fraktal maktdelning med minsta tillräckliga gemensamma samordning. Det är politiska mål; de är inte påståenden om att någon viss modell redan har visats fungera. STR-246 och STR-252 skiljer reformmålen från de öppna konstruktionsfrågorna.
 
 ## 1. Vad de olika dokumenten bär
 

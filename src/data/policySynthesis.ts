@@ -87,7 +87,7 @@ export const policyCases: PolicyCase[] = [
   {
     id: 'ekonomi', label: 'Ekonomisk rådighet', title: 'Pengarna ska tjäna livet',
     question: 'Hur kan samhället använda sin verkliga kapacitet för människors behov utan att fastna i onödiga ekonomiska hinder?',
-    approaches: ['Förbättra grundtrygghet, finansieringsberedskap och kommunal rådighet inom dagens regler.', 'Pröva en gemensam real resursbudget som komplement till den finansiella.', 'Undersök nya monetära instrument under demokratiskt beslutade villkor, där erforderlig svensk och europeisk rätt ändras.'],
+    approaches: ['Förbättra grundtrygghet, finansieringsberedskap och kommunal rådighet inom dagens regler.', 'Utveckla en gemensam real resursbudget inom dagens regler; den långsiktiga riktningen är att ersätta överordnad saldostyrning, inte avskaffa finansiell redovisning.', 'Verka på sikt för en rättsligt reglerad möjlighet till direkt offentlig penningfinansiering. Reservinstrument och ordinarie instrument måste jämföras med en stark förbättrad befintlig ordning.'],
     chain: ['Tydligare kunskap om verkliga hinder', 'Möjligen bättre val av finansiering, resurser och institutioner', 'Mer utrymme för trygghet, skapande och ekologisk återhämtning'],
     conditions: 'Behörigt mandat, faktisk kapacitet, finansiering, fördelningsanalys, oberoende granskning och fungerande rättelse.',
     limits: ['Betalningsmöjlighet skapar inte nödvändiga varor.', 'Flera reformer kan konkurrera om samma resurser.', 'Valuta-, ränte- och kreditrisker kan förskjutas snarare än försvinna.', 'En ny institution kan själv bli en källa till maktkoncentration.'],
